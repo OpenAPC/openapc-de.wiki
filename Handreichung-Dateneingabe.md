@@ -103,7 +103,7 @@ Derzeit findet folgende Lizenz Anwendung:
 
 ### Contributor
 
-Alle Beiträgerinnen und -beiträger werden namentlich genannt.
+Alle Beiträgerinnen und Beiträger werden namentlich genannt.
 
 ### Nachnutzung
 
