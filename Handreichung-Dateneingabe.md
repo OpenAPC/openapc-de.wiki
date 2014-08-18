@@ -52,7 +52,7 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 
 Jede Variable bildet eine Spalte und jede Beobachtung bildet eine Zeile.
 
-Wenn ein Wert nicht vorhanden ist, bitte dies mit `NA` kenntlich machen.
+Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
 
 ### Veröffentlichung
 
