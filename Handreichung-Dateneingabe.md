@@ -93,7 +93,7 @@ Nach dem Pull Request werden die Daten in das Ausgangsrepository aufgenommen. Du
 Weitere Anreicherungsschritte umfassen:
 
 - PMID und PMCID mittels Europe PubMed Central Anfrage
-- Abgleich mit dem Web of Science und Speicherung der Datenbankindentnummer `UT`
+- Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `UT`
 
 ### Lizenz
 
