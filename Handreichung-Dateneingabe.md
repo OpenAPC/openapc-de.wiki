@@ -74,7 +74,7 @@ $ cd unibiAPC/data
 $ mkdir YOURfolder
 ```
 
-Kopiere die `csv`-Tabelle in den Ordner `YOURfolder` und lade Sie in GitHub hoch.
+Kopiere die `csv`-Tabelle in den Ordner `YOURfolder` und lade sie in GitHub hoch.
 
 ```
 $ git add unibiAPC/data/YOURfolder/
