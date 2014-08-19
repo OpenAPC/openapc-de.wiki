@@ -28,11 +28,11 @@ Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um
 
 Folgende Variablen sind obligatorisch:
 
-`Ìnstitution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
+`Institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
 
 `Period` &mdash; Jahr der Rechnungsbezahlung
 
-`ÈURO`  &mdash; Kosten in EURO je Artikel inklusive Steuer
+`EURO`  &mdash; Kosten in EURO je Artikel inklusive Steuer
 
 `DOI`  &mdash; Digital Object Identifier. 
 
@@ -40,9 +40,9 @@ Folgende Variablen sind obligatorisch:
 
 `Journal` &mdash; Zeitschrift
 
-`ÌSSN.1`  &mdash; ISSN
+`ISSN.1`  &mdash; ISSN
 
-`ÌSSN.2` &mdash; ISSN alternative / elektronische Ausgabe
+`ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
 
 Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
 
