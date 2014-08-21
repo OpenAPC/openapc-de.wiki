@@ -1,0 +1,1 @@
+Mit freundlicher Unterstützung der Arbeitsgruppe [Elektronisches Publizieren](http://www.dini.de/ag/e-pub/) der [Deutschen Initiative für Netzwerkinformation (DINI)](http://dini.de/).
