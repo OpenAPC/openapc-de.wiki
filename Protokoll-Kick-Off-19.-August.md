@@ -26,7 +26,7 @@ To Do: Verfassen einer Empfehlung für Entscheidungsträgerinnen und -träger.
 
 `EURO` &mdash; Rechnungsbetrag inklusive Rabatte und Steuern. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer `README` während der Datenbereitstellung erläutert werden
 
-`Publisher`, `Journal`, `ISSN.1`, `ISSN.2` &mdash; Wenn über CrossRef registrierte DOI vorhanden ist, werden diese Angabe im Gesamtdatensatz zugunsten der CrossRef Ansetzung überschrieben.
+`Publisher`, `Journal`, `ISSN.1`, `ISSN.2` &mdash; Wenn eine über CrossRef registrierte DOI im Datensatz dokumentiert ist, werden diese Angaben zugunsten der durch CrossRef verwendeten Ansetzungsformen überschrieben.
 
 ### zusätzliche Felder
 
