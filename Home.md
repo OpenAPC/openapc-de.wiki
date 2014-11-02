@@ -1,1 +1,1 @@
-Handreichung Dateneingabe
+[Handreichung](https://github.com/njahn82/unibiAPC/wiki/Handreichung-Dateneingabe)
