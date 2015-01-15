@@ -4,7 +4,7 @@
 
 Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. Um Abbildungen zu aktualisieren:
 
-```
+```{r}
 require(knitr)
 require(ggplot2)
 
