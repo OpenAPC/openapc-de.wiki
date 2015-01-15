@@ -8,8 +8,17 @@
 [Protokoll 19. August 2014](https://github.com/njahn82/unibiAPC/wiki/Protokoll-Kick-Off-19.-August)
 
 ### Dissemination
+(bitte ergänzen)
+
+**Beiträge über das Vorhaben** 
 
 * [Marco Tullney: Transparenz für Kosten von Open-Access-Publikationen, TIBBlog, 27.08.2014](http://blogs.tib.eu/wp/tib/2014/08/27/transparenz-fuer-kosten-von-open-access-publikationen/)
 * [Marco Tullney: Zahlungen für Open-Access-Artikel aus dem Publikationsfonds veröffentlicht, TIBBlog, 15.09.2014
 ](http://blogs.tib.eu/wp/tib/2014/09/15/zahlungen-fuer-open-access-artikel-aus-dem-publikationsfonds-veroeffentlicht/)
-* 
+* [Heinz Pampel: Offenlegung von Open-Access-Publikationsgebühren in Deutschland, wisspub, 7.11.2014](http://wisspub.net/2014/11/07/offenlegung-von-open-access-publikationsgebuhren-in-deutschland/)
+* [Uli Herb: Die Kosten des wissenschaftlichen Publizierens, telepolis, 20. November 2014](http://www.heise.de/tp/artikel/43/43350/1.html)
+
+**Vorträge mit Bezug zum Vorhaben**
+
+* [Heinz Pampel: Open-Access-Publikationsfonds – strategisches Instrument der Informationsinfrastruktur. Jülich – Helmholtz Open Science Workshop 2014. Jülich, 30.09.2014](http://de.slideshare.net/heinzpampel/openaccesspublikationsfonds-strategisches-instrument-der-informationsinfrastruktur)
+* [Dirk Pieper: OpenAPC, ](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
