@@ -2,7 +2,7 @@
 
 ### Dokumentationen
 
-[Handreichung Dateingabe](https://github.com/njahn82/unibiAPC/wiki/Handreichung-Dateneingabe)
+[Handreichung Dateneingabe](https://github.com/njahn82/unibiAPC/wiki/Handreichung-Dateneingabe)
 
 ### Protokolle 
 
