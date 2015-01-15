@@ -22,4 +22,5 @@
 **Vorträge mit Bezug zum Vorhaben**
 
 * [Heinz Pampel: Open-Access-Publikationsfonds – strategisches Instrument der Informationsinfrastruktur. Jülich – Helmholtz Open Science Workshop 2014. Jülich, 30.09.2014](http://de.slideshare.net/heinzpampel/openaccesspublikationsfonds-strategisches-instrument-der-informationsinfrastruktur)
-* [Dirk Pieper: OpenAPC, ](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
+* [Dirk Pieper: OpenAPC, Open Science Days 2014, 14.10.2014](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
+* [Dirk Pieper: Perspective of a Customer:Handling APCs at an Academic Institution, APE, 20.01.2014](http://ape2015.eu/html/full_programm_2.html)
