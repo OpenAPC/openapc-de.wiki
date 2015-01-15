@@ -1,6 +1,15 @@
 ## Projektwiki Offenlegung von Publikationsgebühren für Open Access Zeitschriften
 
-### [Überblick(README)](https://github.com/njahn82/unibiAPC/blob/master/README.md)
+### [Überblick (README)](https://github.com/njahn82/unibiAPC/blob/master/README.md)
+
+Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. Um Abbildungen zu aktualisieren:
+
+```
+require(knitr)
+require(ggplot2)
+
+knit("README.Rmd")
+```
 
 ### Dokumentationen
 
