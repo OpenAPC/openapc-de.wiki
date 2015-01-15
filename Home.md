@@ -2,7 +2,7 @@
 
 ### [Überblick (README)](https://github.com/njahn82/unibiAPC/blob/master/README.md)
 
-Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. Um Abbildungen zu aktualisieren:
+Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. Um Abbildungen in `R` zu aktualisieren:
 
 ```{r}
 require(knitr)
