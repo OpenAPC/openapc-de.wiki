@@ -133,6 +133,9 @@ Im Rahmen des Vorhabens "Total Cost of Ownership" haben folgende britische Unive
 - [University of Liverpool](http://dx.doi.org/10.6084/m9.figshare.1083499),
 - [Imperial](http://dx.doi.org/10.6084/m9.figshare.1086122),
 - [University of Cambridge](http://dx.doi.org/10.6084/m9.figshare.987118),
-- [Queen's University Belfast](http://dx.doi.org/10.6084/m9.figshare.997733).
+- [Queen's University Belfast](http://dx.doi.org/10.6084/m9.figshare.997733),
+- [University of Portsmouth](http://dx.doi.org/10.6084/m9.figshare.1297137).
 
 https://www.jisc-collections.ac.uk/News/Releasing-open-data-about-Total-Cost-of-Ownership/
+
+Weitere britische Daten mit Visualisierungen: http://apc.ooz.cottagelabs.com/ ([Erläuterungen](http://jiscmonitor.jiscinvolve.org/wp/2014/11/11/apc-aggregation-data-model-and-analytical-usage-by-richard-jones/))
