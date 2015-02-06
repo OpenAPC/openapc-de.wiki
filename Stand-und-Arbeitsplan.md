@@ -146,7 +146,7 @@ Insbesondere JISC und der Wellcome Trust sind international sichtbare Treiber f�
 
 Die Ziele für die Weiterentwicklung des Vorhabens bis zum 30. Juni 2015 sind:
 
-1. Zugänglichmachung von Publikationsgebühren, die die beteiligten Einrichtungen im Jahr 2014 gefördert haben
+1) Zugänglichmachung von Publikationsgebühren, die die beteiligten Einrichtungen im Jahr 2014 gefördert haben
 
 Insgesamt haben bereits fünf Einrichtungen begonnen, ihre finanzierten Publikationsgebühren für die Rechnungsperiode 2014 unter einer offenen Lizenz verfügbar zu machen. 
 
@@ -169,20 +169,20 @@ Tabelle 4: Verteilung gemeldete Gebühren nach Rechnungsperiode
 
 Zu fragen wäre, wann sämtliche Datensätze für 2014 zur Verfügung stünden und ob das bisherige Verfahren der Meldung nutzbar ist. Idealerweise lässt sich ein gemeinsamer Stichtag finden.
 
-2. Unterstützung der Antragstellung im DFG-Programm ["Open Access Publizieren"](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) 
+2) Unterstützung der Antragstellung im DFG-Programm ["Open Access Publizieren"](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) 
 
 Ein harmonisierter und offen zugänglicher Datensatz soll für die Beantwortung des Berichtspunkts, "ob und in welcher Höhe Ihre Hochschule Autorinnen und Autoren bei der Finanzierung von Publikationskosten unterstützt", nachnutzbar sein.
 
 Hier wäre zu fragen, ob die im Gesamtdatensatz enthaltene Variablen für die Beantwortung des Berichtspunkts geeignet sind oder der Datensatz ggf. um weitere Variablen erweitert werden muss. Wie lassen sich wissenschaftspolitische Anforderungen wie die Nutzung von offenen Lizenzen über den Datensatz beantworten? Gibt es bereits Benchmarks, die sich aus dem Datensatz heraus umsetzen lassen?
 
 
-3.  Konsolidierung und bessere Dokumentation der Datenbereinigung, -anreicherung und -analyseschritte.
+3)  Konsolidierung und bessere Dokumentation der Datenbereinigung, -anreicherung und -analyseschritte.
 
 Die Entwicklung erfolgt weiterhin skriptbasiert, um die automatisierten Prozesse der Datenkonsolidierung und -anreicherung zu erproben. Jedoch ist es sinnvoll, sich mit verwandten Initiativen abzustimmen, um Mehrarbeit zu vermeiden. So beteiligen wir uns an der Weiterentwicklung des R-Clients für CrossRef [rcrossref](https://github.com/ropensci/rcrossref) von [rOpenSci](http://ropensci.org)
 
 Gäbe es Ihrerseits Vorschläge, wie sich die automatischen Routinen im Sinne einer verbesserten Nachnutzung reformulieren lassen? Auf welche automatischen Analyseverfahren möchten Sie zurückgreifen? Mittels welcher Quellen sollte der Datensatz mit zusätzlichen Informationen angereichert werden?
 
-4. Internationalisierung der Projektdarstellung und Dokumentationen im Wiki.
+4) Internationalisierung der Projektdarstellung und Dokumentationen im Wiki.
 
 Das GitHub Projekt läuft derzeit über einen persönlichen Account. Unter <https://github.com/openapc> ist eine *GitHub Organisation* eingerichtet, in die das Repository überführt werden soll.
 
@@ -190,7 +190,7 @@ Im gleichen Schritt wäre es sinnvoll, die Dokumentationen im Wiki ins Englische
 
 **Für die gemeinsame Bearbeitung der Punkte 3 und 4 wäre sicherlich ein *Hackathon* im Umfang von zwei Tagen hilfreich.**
 
-5. Dissemination
+5) Dissemination
 
 Neben der Webdarstellung soll das Vorhaben auf Fachtagungen vorgestellt werden.
 
