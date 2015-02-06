@@ -15,7 +15,8 @@ knit("README.Rmd")
 
 [Handreichung Dateneingabe](https://github.com/njahn82/unibiAPC/wiki/Handreichung-Dateneingabe)
 
-### Protokolle 
+[Stand und Arbeitsplanung (6. Februar 2015)]()
+### Virtuelle Treffen 
 
 [Protokoll 19. August 2014](https://github.com/njahn82/unibiAPC/wiki/Protokoll-Kick-Off-19.-August)
 
