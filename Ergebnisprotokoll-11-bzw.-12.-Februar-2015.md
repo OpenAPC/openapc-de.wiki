@@ -1,6 +1,6 @@
 # Ergebnisprotokoll 11 bzw. 12. Februar 2015
 
-- Vorstellung Stand und Arbeitsplan](../Stand-und-Arbeitsplan)
+- Vorstellung [Stand und Arbeitsplan](../Stand-und-Arbeitsplan)
 
 ## Stand Meldung Publikationskosten 2014
 
