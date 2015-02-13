@@ -40,6 +40,6 @@
 Abstracts können im Wiki gesammelt und daran mitgeschrieben werden
 
 - ELAG (Najko)
-- LIBER (Dirk, Daniel)
+- LIBER (Dirk)
 - Poster Bibliothekartag (alle)
 - Open-Access-Tage: erster Aufschlag für Workshop durch Bielefeld; Daniel regt Panelvortrag an
