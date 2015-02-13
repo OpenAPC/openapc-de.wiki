@@ -13,17 +13,17 @@ knit("README.Rmd")
 
 ### Dokumentationen
 
-[Handreichung Dateneingabe](https://github.com/njahn82/unibiAPC/wiki/Handreichung-Dateneingabe)
+[Handreichung Dateneingabe](../wiki/Handreichung-Dateneingabe)
 
-[Stand und Arbeitsplanung (6. Februar 2015)](https://github.com/njahn82/unibiAPC/wiki/Stand-und-Arbeitsplan)
+[Stand und Arbeitsplanung (6. Februar 2015)](../wiki/Stand-und-Arbeitsplan)
 ### Virtuelle Treffen 
 
-[Protokoll 19. August 2014](https://github.com/njahn82/unibiAPC/wiki/Protokoll-Kick-Off-19.-August)
+[Protokoll 19. August 2014](../wiki/Protokoll-Kick-Off-19.-August)
 
 ### Dissemination
 (bitte ergänzen)
 
-* [Ankündigungen](https://github.com/njahn82/unibiAPC/wiki/Ank%C3%BCndigungen)
+* [Ankündigungen](../wiki/Ank%C3%BCndigungen)
 
 **Beiträge über das Vorhaben** 
 
