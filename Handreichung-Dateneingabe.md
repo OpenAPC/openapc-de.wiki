@@ -32,7 +32,7 @@ Folgende Variablen sind obligatorisch:
 
 `Period` &mdash; Jahr der Rechnungsbezahlung
 
-`EURO`  &mdash; Kosten in EURO je Artikel inklusive Steuer
+`EURO`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, die den Hauhalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
 
 `DOI`  &mdash; Digital Object Identifier. 
 
