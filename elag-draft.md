@@ -1,19 +1,20 @@
-**This is the draft for ELAG. Please contribute. Deadline is Saturday, 14.2. 5pm Berlin time.**
+**submitted to ELAG**
+**Workshop Title:** Hacking article processing charges
 
-Workshop Title: Hacking article processing charges
+**Name:** Najko Jahn, Bielefeld University Library <najko.jahn@uni-bielefeld.de>
 
-Name: Najko Jahn, Bielefeld University Library <najko.jahn@uni-bielefeld.de>
+**Audience:** 
 
-Audience: Any programming experience is recommended, but not required. Participants are encouraged to bring a Laptop with VirtualBox installed with them. Organisers will provide an VM-image of the required resources.
+Any programming experience is recommended, but not required. Participants are encouraged to bring a Laptop with VirtualBox installed with them.
 
-Short description (up to 250 words):
+**Short description (up to 250 words):**
 
-Handling article processing charges (APC) is an emerging tasks at libraries. Beyond the payment, libraries are also confronted with the general wish from researchers, funders and society to contribute to a transparent market for Open Access publishing. Therefore, sharing datasets on what has been charged for each article as Open Data is becoming an important aspect of APC handling workflows.
+Managing article processing charges (APC) is an emerging task for libraries. Beyond  financial contributions, they are faced with the increasing demand from researchers, funders and society to contribute to market transparency for Open Access publishing. This can be achieved by releasing data on charges paid by the library as Open Data.
 
-After a short introduction to fee-based Open Access publishing and the role of libraries, participants will set up a data pipeline for making reporting on fee-based Open Access publishing transparent and reproducible. As tools, we use GitHub for data documentation and dissemination. We will create automatic reports on fee-based Open Access publishing. The analytic steps will be implemented in R and reports will be generated with pandoc. However, participants are encouraged to contribute their programming experiences and tools. 
+After a short introduction to fee-based Open Access and the role of libraries, participants will set up a data pipeline for making reporting on APC paid transparent and reproducible. We will look how much information from bibliographic sources can be re-used to create normalized reports on total expenditure on APC. Based on this data, analytic steps will be implemented in R and dynamic reports will be generated with pandoc. However, participants are strongly encouraged to contribute their programming experiences and tools. 
 
-As dataset, we use "Fees paid by German Research Institutions", comprising metadata on 1,600 articles with total expenditure of 2 million EURO. The dataset provides disambiguated data elements for monitoring APC expenditure across institutions per article and can be downloaded here: https://github.com/OpenAPC/openapc-de
+As dataset, we will re-use "Fees paid by German Research Institutions", comprising metadata on 1,600 articles with total expenditure of 2 million EURO. The dataset provides disambiguated data elements for monitoring APC expenditure across institutions per article and can be downloaded here: <https://github.com/OpenAPC/openapc-de>
 
-Workshop outcomes: 
+**Workshop outcomes:**
 
-Participants will gain a first understanding of how to release the article processing charges that libraries have paid as Open Data. They will get to know useful tools for APC reporting. In the end, requirements for APC reporting are collected and shared as executable papers.
+Participants will gain a first understanding of how to collect, process and disseminate APCs paid as Open Data. They will discuss useful tools  and will learn to report on APCs so that it is re-usable by others.
