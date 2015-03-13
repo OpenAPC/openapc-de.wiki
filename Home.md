@@ -19,7 +19,7 @@ knit("README.Rmd")
 ### Virtuelle Treffen 
 
 [Protokoll 19. August 2014](../wiki/Protokoll-Kick-Off-19.-August)
-
+[Protokoll 11. - 12. Februar 2015](../wiki/Ergebnisprotokoll-11-bzw.-12.-Februar-2015)
 ### Dissemination
 (bitte ergänzen)
 
