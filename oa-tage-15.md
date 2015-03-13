@@ -1,10 +1,25 @@
 **Einreichung erfolgt am Sonntag, 15. März um 20Uhr**
 
+*Workshop*
+
+*Titel*: Geschäftsprozesse für die Unterstützung des kostenpflichtigen Open-Access-Publizierens: Anforderungen und Umsetzung
+
+*Moderation*: Kai Karin Geschuhn, Adriana Sikora (MPDL), Najko Jahn, Dirk Pieper (UB Bielefeld)
+
+
+Der Workshop soll dem Erfahrungsaustausch über das Management von Open-Access-Publikationsgebühren an wissenschaftlichen Einrichtungen und Verlagen dienen. Kurze Impulse rücken das Thema in den internationalen Kontext und stellen den praktischen Umgang mit *article processing charges* am Beispiel der Universitätsbibliothek Bielefeld sowie der Max Planck Digital Library zur Diskussion. Hierbei stehen die organisatorische Ausgestaltung, Berichtsprozesse, Verlagsmodelle für die zentrale Rechenschaftslegung und Verstetigungsstrategien im Vordergrund.
+
+Im Anschluss an die jeweiligen Impulse sind die Teilnehmerinnen und Teilnehmer aufgefordert, ihre Erfahrungen einzubringen. Diese werden im Workshop gesammelt und anschließend zusammengeführt. 
+
+---
+
+
 *Vortrag* 
 
 *Titel*: OpenAPC - Open-Access-Publikationskosten als Open Data
 
 *Referent*: Najko Jahn, Universitätsbibliothek Bielefeld
+
 
 Die Förderung des kostenpflichtigen Open-Access-Publizieren ist seit einigen Jahren gängige Praxis an wissenschaftlichen Einrichtungen in Deutschland. Hierbei hat sich herausgestellt, dass die Verstetigung der institutionellen Support-Strukturen nicht nur eine finanzielle Herausforderung ist. Vielmehr wirken sich die Rahmenbedingungen des kostenpflichtigen Open-Access-Publizieren auch auf die Berichtsprozesse der wissenschaftlichen Einrichtungen aus. So mahnen zum einen maßgebliche Wissenschaftsorganisationen die Preistransparenz für das öffentlich finanzierte Open-Access-Publizieren an. Zum anderen müssen zusätzliche Berichtspflichten erfüllt werden, wenn sich Forschungsförderer an der Finanzierung des Open Access beteiligen.
 
