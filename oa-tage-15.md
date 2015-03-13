@@ -1,3 +1,5 @@
+**Einreichung erfolgt am Sonntag, 15. März um 20Uhr**
+
 *Vortrag* 
 
 *Titel*: OpenAPC - Open-Access-Publikationskosten als Open Data
