@@ -42,4 +42,4 @@ Abstracts können im Wiki gesammelt und daran mitgeschrieben werden
 - ELAG (Najko) [Entwurf](../wiki/elag-draft) **Mittlerweile akzeptiert**
 - LIBER (Dirk) **Mittlerweile akzeptiert**
 - Poster Bibliothekartag (alle) **nicht erfolgt**
-- Open-Access-Tage: erster Aufschlag für Workshop durch Bielefeld; Daniel regt [Panelvortrag](../wiki/oa-tage-15) an. 
+- Open-Access-Tage: erster Aufschlag für [Workshop](../wiki/oa-tage-15) durch Bielefeld; Daniel regt [Panelvortrag](../wiki/oa-tage-15) an. 
