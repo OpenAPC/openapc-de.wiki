@@ -1,5 +1,7 @@
 **Einreichung erfolgt am Sonntag, 15. März um 20Uhr**
 
+---
+
 *Workshop*
 
 *Titel*: Geschäftsprozesse für die Unterstützung des kostenpflichtigen Open-Access-Publizierens: Anforderungen und Umsetzung
