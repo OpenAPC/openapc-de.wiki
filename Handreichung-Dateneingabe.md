@@ -36,6 +36,8 @@ Folgende Variablen sind obligatorisch:
 
 `DOI`  &mdash; Digital Object Identifier. 
 
+Wenn Veröffentlichungen nicht über eine in CrossRef-registrierte DOI verfügen, sind folgende Felder ebenfalls aufzuführen
+
 `Publisher` &mdash; Verlag
 
 `Journal` &mdash; Zeitschrift
