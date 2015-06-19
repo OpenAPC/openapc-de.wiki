@@ -2,7 +2,7 @@
 
 ### [Überblick (README)](../blob/master/README.md)
 
-Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. In der [README.Rmd](../master/README.Rmd) findet sich also auch der Quellcode für die Erstellung der Abbildungen anhand des Datensatzes. Um Abbildungen in `R` zu aktualisieren:
+Die Readme ist als dynamisches `RMarkdown` Dokument verfasst. In der [README.Rmd](../blob/master/README.Rmd) findet sich also auch der Quellcode für die Erstellung der Abbildungen anhand des Datensatzes. Um Abbildungen in `R` zu aktualisieren:
 
 ```{r}
 require(knitr)
