@@ -37,6 +37,7 @@ knit("README.Rmd")
 
 **Vorträge mit Bezug zum Vorhaben**
 
+* [Marco Tullney: OpenAPC. Open-Access-Publikationskosten als Open Data. Zürich, Open-Access-Tage 2015](http://doi.org/10.5281/zenodo.30657)
 * [Heinz Pampel: Open-Access-Publikationsfonds – strategisches Instrument der Informationsinfrastruktur. Jülich – Helmholtz Open Science Workshop 2014. Jülich, 30.09.2014](http://de.slideshare.net/heinzpampel/openaccesspublikationsfonds-strategisches-instrument-der-informationsinfrastruktur)
 * [Dirk Pieper: OpenAPC, Open Science Days 2014, 14.10.2014](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
 * [Dirk Pieper: Perspective of a Customer:Handling APCs at an Academic Institution, APE, 20.01.2014](http://ape2015.eu/html/full_programm_2.html)
