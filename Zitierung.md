@@ -1,4 +1,18 @@
-# längere Beschreibung
+# Versionsnummern für korrekte Zitierung 
+
+**von Marco Tullney**
+
+## Zusammenfassung
+
+- Es gibt jetzt konkret benannte Versionen (Releases) aus dem OpenAPC-Projekt: <https://github.com/OpenAPC/openapc-de/releases>
+- Releases können einfach heruntergeladen werden: <https://github.com/OpenAPC/openapc-de/releases/tag/v1.0.3>
+- Sie können zur Identifikation des gesamten Datensatzes oder einer bestimmten Datei zu einem bestimmten Zeitpunkt genutzt werden: <https://github.com/OpenAPC/openapc-de/tree/v1.0.4>, <https://github.com/OpenAPC/openapc-de/blob/v1.0.4/data/unihannover/unihannover.csv>
+- Versionsschema folgt grob dem Schema des semantic versioning: <http://semver.org/>
+
+Es gibt eine Ergänzung der Informationen auf Github, um die Zitation der Daten zu erläutern: "How to cite" unter <https://github.com/OpenAPC/openapc-de/blob/master/README.md>
+
+
+## Details
 
 Die im OpenAPC-Projekt gesammelten Daten wachsen und werden zunehmend sehr positiv referenziert. Einige von uns werden die Daten bereits zitiert haben - in Anträgen an die DFG, in Auswertungen oder Projektplänen. Es gab bisher zwei Möglichkeiten der Zitation:
 
