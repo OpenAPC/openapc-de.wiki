@@ -5,8 +5,6 @@ Die Arbeitsplanung, die bis Frühjahr 2016 gedacht ist, umfasst 1) organisatoris
 
 # Stand der Datenmeldung
 
-
-
 ## Überblick 
 
 Der Datensatz enthält Kosteninformationen sowohl für reine Open-Access-Veröffentlichungen als auch für hybride Artikel.
@@ -210,7 +208,7 @@ Eine Einreichung für einen Workshop zur Initiative im Rahmen des Bibliothekskon
 
 ## Einbindung im INTACT-Vorhaben
 
-Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren](http://gepris.dfg.de/gepris/projekt/274983645), welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das [Institute for Interdisciplinary Studies of Science](https://www.uni-bielefeld.de/i2sos/) der Universität Bielefeld und die [Max Planck Digital Library (MPDL)](https://www.mpdl.mpg.de/).
+Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens [INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren](http://gepris.dfg.de/gepris/projekt/274983645), welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das [Institute for Interdisciplinary Studies of Science](https://www.uni-bielefeld.de/i2sos/) der Universität Bielefeld und die [Max Planck Digital Library (MPDL)](https://www.mpdl.mpg.de/).
 
 Im Zuge dessen konnte ein wissenschaftlicher Mitarbeiter, [Christoph Broschinski](http://www.ub.uni-bielefeld.de/~cbroschinski/), für den Ausbau der Initiative gewonnen werden. Laut Arbeitsprogramm sind folgende Aktivitäten bis Ende April beabsichtigt:
 
