@@ -78,7 +78,7 @@ Abbildung: Streuung Publikationsgebühr je Jahr
 
 Tabelle: Publikationsgebühren je Verlag
 
-## Verteilung nach Zeitschriftentitel
+## Verteilung nach Zeitschriftentiteln
 
 Publikationsgebühren je Zeitschriftentitel
 
@@ -185,11 +185,11 @@ Zur Kommunikationen tragen ein [Blog](http://openapc.github.io/) und eine [öffe
 
 Anforderungen anzuregen und gemeinsam zu diskutieren, ist auch über den [GitHub Issue Tracker](https://github.com/OpenAPC/openapc-de/issues) möglich.
 
-## Internationalsierung
+## Internationalisierung
 
-Die Blogbeiträge zielen auf internationale Sichtbarkeit. Die Arbeiten zur Übersetzung der Handreichung im Wiki konnte bisher nicht abgeschlossen werden.
+Die Blogbeiträge zielen auf internationale Sichtbarkeit. Die Arbeiten zur Übersetzung der Handreichung im Wiki konnten bisher nicht abgeschlossen werden.
 
-Sie auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
+Siehe auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
 
 ## Dissemination
 
@@ -198,7 +198,7 @@ Sie auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
 - [InfoCamp Chur](http://infocamp.ch/sessions-und-vortraege-auf-dem-infocamp-2015/)
 - [LIBER](http://www.liber2015.org.uk/wp-content/uploads/2015/03/1.2-Dirk-Pieper-Open-APC-Data-in-Germany.pdf)
 - [Munin Conference](http://site.uit.no/muninconf/)
-- [Open Access Tage](http://dx.doi.org/10.4119/UNIBI/UB.2014.18)
+- [Open-Access-Tage](https://open-access.net/community/open-access-tage/open-access-tage-2015-zuerich/programm#c1974)
 
 Eine Kurzdarstellung der Initiative wurde dem DINI-Vorstand mit der Bitte um Veröffentlichungen auf den Webseiten zur Verfügung gestellt. 
 
@@ -210,17 +210,17 @@ Eine Einreichung für einen Workshop zur Initiative im Rahmen des Bibliothekskon
 
 ## Einbindung im INTACT-Vorhaben
 
-Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens ½INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren](http://gepris.dfg.de/gepris/projekt/274983645), welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das [Institute for Interdisciplinary Studies of Science](https://www.uni-bielefeld.de/i2sos/) der Universität Bielefeld und die [Max Planck Digital Library (MPDL)](https://www.mpdl.mpg.de/).
+Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren](http://gepris.dfg.de/gepris/projekt/274983645), welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das [Institute for Interdisciplinary Studies of Science](https://www.uni-bielefeld.de/i2sos/) der Universität Bielefeld und die [Max Planck Digital Library (MPDL)](https://www.mpdl.mpg.de/).
 
 Im Zuge dessen konnte ein wissenschaftlicher Mitarbeiter, [Christoph Broschinski](http://www.ub.uni-bielefeld.de/~cbroschinski/), für den Ausbau der Initiative gewonnen werden. Laut Arbeitsprogramm sind folgende Aktivitäten bis Ende April beabsichtigt:
 
 ### Organisation Datenmeldung der Kosteninformation 2015
 
-Um den Berichtsprozess für die DFG-Förderlinie [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) zu unterstützen, möchten wir im Laufe des frühjahrs den Datensatz um die Zahlungen des Jahres 2015 aktualisiert haben.
+Um den Berichtsprozess für die DFG-Förderlinie [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) zu unterstützen, möchten wir im Laufe des Frühjahrs den Datensatz um die Zahlungen des Jahres 2015 aktualisiert haben.
 
 Die Datenmeldung kann entweder direkt über GitHub oder auch per Mail erfolgen. Gerne bereiten wir auch die Datentabelle vor, wenn sie uns die DOIs mitteilen.
 
-**Bitte schicken Sie ihre Daten ausschließlich an <openapc@uni-bielefeld.de>**
+**Bitte schicken Sie Ihre Daten ausschließlich an <openapc@uni-bielefeld.de>**
 
 Zu fragen wäre, wann sämtliche Datensätze für 2014 zur Verfügung stünden und ob das bisherige Verfahren der Meldung nutzbar ist. Idealerweise lässt sich ein gemeinsamer Stichtag finden.
 
