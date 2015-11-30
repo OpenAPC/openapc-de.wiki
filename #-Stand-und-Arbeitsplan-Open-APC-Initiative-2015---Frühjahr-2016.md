@@ -1,4 +1,3 @@
-# Stand und Arbeitsplan Open APC Initiative 2015 / Frühjahr 2016
 
 Das Dokument fasst den derzeitigen Stand sowie die weiteren Planungen der Open APC Initiative zusammen. Die Initiative hat sich zum Ziel gesetzt, zur Preistransparenz des Open-Access-Publizieren beizutragen. Unter ihrem Dach stellen Hochschulen und außeruniversitäre Forschungseinrichtungen in Zusammenarbeit mit der [DINI AG Elektronisches Publizieren](http://www.dini.de/ag/e-pub/) ihre Ausgaben für Open-Access-Publikationsgebühren als Open Data zur Nachnutzung bereit.
 
