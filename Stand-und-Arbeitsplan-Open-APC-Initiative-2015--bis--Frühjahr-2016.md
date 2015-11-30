@@ -181,13 +181,13 @@ Zusammenfassung [Versionsnummern für korrekte Zitierung ](../wiki/Zitierung).
 
 Der Umzug der initialen Datensammlung unter dem Dach der [Open APC Initiative](https://github.com/OpenAPC/openapc-de) ist abgeschlossen.
 
-Zur Kommunikationen tragen ein [Blog](http://openapc.github.io/) und eine [öffentliche Emailliste](https://lists.uni-bielefeld.de/mailman2/cgi/unibi/listinfo/open-apc) bei. Blogbeiträge, die im Englischen verfasst sind, stellen Neuzugänge oder Aktualisierungen vor.
+Zur Kommunikationen tragen ein [Blog](http://openapc.github.io/) und eine [öffentliche Emailliste](https://lists.uni-bielefeld.de/mailman2/cgi/unibi/listinfo/open-apc) bei. Blogbeiträge stellen Neuzugänge oder Aktualisierungen vor.
 
-Anforderungen anzuregen und gemeinsam zu diskutieren ist auch über den [GitHub Issue Tracker](https://github.com/OpenAPC/openapc-de/issues) möglich.
+Anforderungen anzuregen und gemeinsam zu diskutieren, ist auch über den [GitHub Issue Tracker](https://github.com/OpenAPC/openapc-de/issues) möglich.
 
 ## Internationalsierung
 
-Die Blogbeiträge zielen auf internationale Sichtbarkeit und sind im Englischen verfasst. Die Arbeiten zur Übersetzung der Handreichung im Wiki konnte bisher nicht abgeschlossen werden.
+Die Blogbeiträge zielen auf internationale Sichtbarkeit. Die Arbeiten zur Übersetzung der Handreichung im Wiki konnte bisher nicht abgeschlossen werden.
 
 Sie auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
 
@@ -200,7 +200,7 @@ Sie auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
 - [Munin Conference](http://site.uit.no/muninconf/)
 - [Open Access Tage](http://dx.doi.org/10.4119/UNIBI/UB.2014.18)
 
-Eine Kurzdarstellung der Initiative wurde dem DINI-Vorstand mit der Bitte um Veröffentlichungen auf den Webseiten zur verfügung gestellt. 
+Eine Kurzdarstellung der Initiative wurde dem DINI-Vorstand mit der Bitte um Veröffentlichungen auf den Webseiten zur Verfügung gestellt. 
 
 Eine Einreichung für einen Workshop zur Initiative im Rahmen des Bibliothekskongress wurde abgelehnt.
 
@@ -210,7 +210,7 @@ Eine Einreichung für einen Workshop zur Initiative im Rahmen des Bibliothekskon
 
 ## Einbindung im INTACT-Vorhaben
 
-Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren, welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das "Institute for Interdisciplinary Studies of Science" (ISoS) der Universität Bielefeld und der Max Planck Digital Library (MPDL).
+Die Open APC Initiative ist seit Oktober 2015 Teil des Vorhabens ½INTACT - Transparente Infrastruktur für Open-Access-Publikationsgebühren](http://gepris.dfg.de/gepris/projekt/274983645), welches durch die DFG bis September 2018 gefördert wird. Die INTACT-Projektpartner sind die Universitätsbibliothek Bielefeld, das [Institute for Interdisciplinary Studies of Science](https://www.uni-bielefeld.de/i2sos/) der Universität Bielefeld und die [Max Planck Digital Library (MPDL)](https://www.mpdl.mpg.de/).
 
 Im Zuge dessen konnte ein wissenschaftlicher Mitarbeiter, [Christoph Broschinski](http://www.ub.uni-bielefeld.de/~cbroschinski/), für den Ausbau der Initiative gewonnen werden. Laut Arbeitsprogramm sind folgende Aktivitäten bis Ende April beabsichtigt:
 
@@ -220,19 +220,19 @@ Um den Berichtsprozess für die DFG-Förderlinie [Open Access Publizieren](http:
 
 Die Datenmeldung kann entweder direkt über GitHub oder auch per Mail erfolgen. Gerne bereiten wir auch die Datentabelle vor, wenn sie uns die DOIs mitteilen.
 
-**Bitte schicken Sie ihre Daten ausschließlich an <openapc@uni-bielefeld.de>. Najko wird voraussichtlich im ersten Halbjahr 2016 beurlaubt sein.**
+**Bitte schicken Sie ihre Daten ausschließlich an <openapc@uni-bielefeld.de>**
 
 Zu fragen wäre, wann sämtliche Datensätze für 2014 zur Verfügung stünden und ob das bisherige Verfahren der Meldung nutzbar ist. Idealerweise lässt sich ein gemeinsamer Stichtag finden.
 
 ### Präsentation
 
-Zur besseren Sichtbarkeit der Kosteninformationen sollen Präsentationswerkzeuge aus dem Bereich Open Government nachgenutzt werden. Mit [Offener Haushalt](http://offenerhaushalt.de/) existert ein interessantes Tool der Open Knowledge Foundation, das wir derzeit für Open APC erproben. Damit soll die Einbindung der Visualsierungen in die Webseiten der Fonds ebenfalls ermöglicht werden.
+Zur besseren Sichtbarkeit der Kosteninformationen sollen Präsentationswerkzeuge aus dem Bereich Open Government nachgenutzt werden. Mit [Offener Haushalt](http://offenerhaushalt.de/) existiert ein interessantes Tool der Open Knowledge Foundation, das wir derzeit für Open APC erproben. Damit soll die Einbindung der Visualisierungen in die Webseiten der Fonds ebenfalls ermöglicht werden.
 
 Gibt es weitere Anforderungen, die wir möglicherweise bis zum Frühjahr für Sie umsetzen könnten?
 
 ### Workshop
 
-Ergänzend zu einer Videokonferenz im Frühjahr beabsichtigen wir einen eintägigen Open APC Workshop im Frühjahr zur Koordininerung und zum Austausch.
+Ergänzend zu einer Videokonferenz im Frühjahr beabsichtigen wir einen eintägigen Open APC Workshop im Frühjahr zur Koordinierung und zum Austausch.
 
 ### Unterstützung durch die DINI
 
