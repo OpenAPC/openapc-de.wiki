@@ -4,3 +4,8 @@
 * [[Stand und Arbeitsplanung 6. Februar 2015|2015-02-06 Stand-und-Arbeitsplan]]
 * [[Community Call, Protokoll 11.-12. Februar 2015|Ergebnisprotokoll-11-bzw.-12.-Februar-2015]]
 * [[Stand und Arbeitsplanung 2015 bis Frühjahr 2016|Stand-und-Arbeitsplan-Open-APC-Initiative-2015--bis--Frühjahr-2016]]
+
+## Einreichungen zu Veranstaltungen
+
+* [[ELAG workshop: Hacking article processing charges (2015)|elag-draft]]
+* [[Open-Access-Tage 2015|oa-tage-15]]
