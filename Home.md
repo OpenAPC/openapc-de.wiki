@@ -1,4 +1,4 @@
-## Projektwiki Offenlegung von Publikationsgebühren für Open Access Zeitschriften
+## Projektwiki Offenlegung von Artikelkosten (APC) in Open-Access-Zeitschriften
 
 ### [Überblick (README)](../blob/master/README.md)
 
