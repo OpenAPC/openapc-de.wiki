@@ -8,6 +8,6 @@
 |CrossRef   |`license_ref`  |License of the article     |http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | http://www.crossref.org/AccessIndicators.xsd | `//ai:license_ref` |
 |CrossRef   |`indexed_in_CrossRef`  |Is the article metadata registered with CrossRef? (logical)    |http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | | |
 |EuropePMC    |`pmid`  |PubMed ID                 | https://europepmc.org/RestfulWebService| | | `resultList/result/pmid`|
-|EuropePMC    |`pmcid` |PubMed Central ID         | https://europepmc.org/RestfulWebService | | | `resultList/result/pmid` |
+|EuropePMC    |`pmcid` |PubMed Central ID         | https://europepmc.org/RestfulWebService | | | `resultList/result/pmcid` |
 |Web of Science |`ut` |Web of Science record ID             | http://wokinfo.com/products_tools/products/related/amr/  | | | |
 |DOAJ           |`DOAJ` |Is the journal indexed in the DOAJ? (logical)    | https://doaj.org/csv | | | |
