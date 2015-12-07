@@ -12,7 +12,8 @@ Das Ziel des Vorhabens ist es,
 ### Dokumentationen
 
 * [Handreichung Dateneingabe](../wiki/Handreichung-Dateneingabe)
-* [Protokolle Community Calls und Arbeitstreffen](Protokolle/InterneProtokolle)
+* [Mitmachen](Dokumentation/Mitmachen.md)
+* [Protokolle Community Calls und Arbeitstreffen](Protokolle/InterneProtokolle.md)
 
 ### Überblick: README
 
@@ -41,7 +42,7 @@ Ergänzungen bitte an openapc@uni-bielefeld.de
 
 * [Dirk Pieper: Collecting data on fee-based Open Access publishing. Tromsø, 10th Munin Conference, 01.12.2015](http://site.uit.no/muninconf/?page_id=519)
 * [Marco Tullney: OpenAPC. Open-Access-Publikationskosten als Open Data. Zürich, Open-Access-Tage 2015, 08.09.2015](http://doi.org/10.5281/zenodo.30657)
-* [Adriana Sikora: APC-Handling: MPDL-Werkstattbericht und Perspektiven. Zürich, Open-Access-Tage 2015, 08.09.2015] (https://open-access.net/community/open-access-tage/open-access-tage-2015-zuerich/programm/)
+* [Adriana Sikora: APC-Handling: MPDL-Werkstattbericht und Perspektiven. Zürich, Open-Access-Tage 2015, 08.09.2015](https://open-access.net/community/open-access-tage/open-access-tage-2015-zuerich/programm/)
 * [Heinz Pampel: Open-Access-Publikationsfonds – strategisches Instrument der Informationsinfrastruktur. Jülich – Helmholtz Open Science Workshop 2014. Jülich, 30.09.2014] (http://de.slideshare.net/heinzpampel/openaccesspublikationsfonds-strategisches-instrument-der-informationsinfrastruktur)
 * [Dirk Pieper: OpenAPC, Open Science Days 2014, 14.10.2014] (http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
 * [Dirk Pieper: Perspective of a Customer: Handling APCs at an Academic Institution, APE, 20.01.2014](http://ape2015.eu/html/full_programm_2.html)
