@@ -46,7 +46,7 @@ Folgende Variablen sind obligatorisch:
 
 `ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
 
-Wenn Veröffentlichungen nicht über eine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
+Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
 
 Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
 
