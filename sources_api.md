@@ -1,5 +1,5 @@
-|Source     |variable  |description                     | api docu| format |  namespace | node
-|:--------------|:---------|:-----------------------------------------------|:----||:----||:----||:----|
+|Source     |variable  |description                     | api docu| format |  namespace | node |
+|:--------------|:---------|:-----------------------------------------------|:----|:----|:----|:----|
 |CrossRef   |`publisher` |Title of Publisher             | http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | http://www.crossref.org/qrschema/3.0 | `//crm-item[@name='publisher-name']` |
 |CrossRef   |`journal_full_title` |Full Title of Journal  | http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | http://www.crossref.org/xschema/1.1 | `//journal_metadata//full_title` |
 |CrossRef   |`issn` |International Standard Serial Numbers (collapsed) | http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | http://www.crossref.org/xschema/1.1 | `//journal_metadata//issn` |
