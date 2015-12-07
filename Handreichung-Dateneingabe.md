@@ -18,7 +18,7 @@ Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um
 ## Datenschema
 
 Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
-Eine Übersicht Open APC Datenschemas findet man [hier] (https://github.com/OpenAPC/openapc-de/wiki/schema).
+Eine Übersicht des Open APC Datenschemas findet man [hier] (https://github.com/OpenAPC/openapc-de/wiki/schema).
 
 Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
 
