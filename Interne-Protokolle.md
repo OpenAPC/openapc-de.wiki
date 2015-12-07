@@ -1,5 +1,6 @@
 # Protokolle
 
 * [[Community Call, Protokoll 19. August 2014|Protokoll-Kick-Off-19.-August]]
-* [[Stand und Arbeitsplanung (6. Februar 2015|2015-02-06 Stand-und-Arbeitsplan]]
+* [[Stand und Arbeitsplanung 6. Februar 2015|2015-02-06 Stand-und-Arbeitsplan]]
 * [[Community Call, Protokoll 11.-12. Februar 2015|Ergebnisprotokoll-11-bzw.-12.-Februar-2015]]
+* [[Stand und Arbeitsplanung 2015 bis Frühjahr 2016|Stand-und-Arbeitsplan-Open-APC-Initiative-2015--bis--Frühjahr-2016]]
