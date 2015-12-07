@@ -26,6 +26,10 @@ Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um
 
 ## Datenfelder
 
+Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
+
+Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
+
 ### Pflichtfelder
 
 Folgende Variablen sind obligatorisch:
@@ -55,10 +59,6 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 `base.url` &mdash; Homepage des Services
 
 `record.id` &mdash; Identnummer des Eintrags
-
-Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
-
-Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
 
 ### Veröffentlichung
 
