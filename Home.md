@@ -51,3 +51,29 @@ Das Ziel des Vorhabens ist es,
 * [Heinz Pampel: Open-Access-Publikationsfonds – strategisches Instrument der Informationsinfrastruktur. Jülich – Helmholtz Open Science Workshop 2014. Jülich, 30.09.2014](http://de.slideshare.net/heinzpampel/openaccesspublikationsfonds-strategisches-instrument-der-informationsinfrastruktur)
 * [Dirk Pieper: OpenAPC, Open Science Days 2014, 14.10.2014](http://pubman.mpdl.mpg.de/pubman/item/escidoc:2062425/component/escidoc:2062471/open_apc.pdf)
 * [Dirk Pieper: Perspective of a Customer:Handling APCs at an Academic Institution, APE, 20.01.2014](http://ape2015.eu/html/full_programm_2.html)
+
+
+## Verwandte Initiativen
+
+### Wellcome Trust
+
+Der [Wellcome Trust hat im März 2014](http://blog.wellcome.ac.uk/2014/03/28/the-cost-of-open-access-publishing-a-progress-report/) einen Datensatz über seine finanzierten Artikel offengelegt. Mittels Auslagerung der Datenbereinigungsschritte an Dritte („Crowdsourcing“) gelang es innerhalb weniger Wochen, eine belastbare Basis über die Kosten je Artikel zu schaffen. Besonders beachtenswert ist die Verwendung von Publikations- und Repositorien-Identifier (DOI bzw PubMed Central ID), damit Nachweis, Zugang und Nachnutzung der finanzierten Artikel sichergestellt ist. Dieser Ansatz soll zugleich der Disambiguierung der bibliographischen Angaben dienen.
+
+Tabelle:
+https://docs.google.com/spreadsheets/d/1RXMhqzOZDqygWzyE4HXi9DnJnxjdp0NOhlHcB5SrSZo
+
+### JISC Collections
+
+Im Rahmen des Vorhabens "Total Cost of Ownership" haben folgende britische Universitäten detaillierte Informationen auf Artikelebene bereitgestellt:
+
+- [University of Warwick](http://dx.doi.org/10.6084/m9.figshare.1063704), 
+- [University of Sussex](http://dx.doi.org/10.6084/m9.figshare.1066953), 
+- [University of Liverpool](http://dx.doi.org/10.6084/m9.figshare.1083499),
+- [Imperial](http://dx.doi.org/10.6084/m9.figshare.1086122),
+- [University of Cambridge](http://dx.doi.org/10.6084/m9.figshare.987118),
+- [Queen's University Belfast](http://dx.doi.org/10.6084/m9.figshare.997733),
+- [University of Portsmouth](http://dx.doi.org/10.6084/m9.figshare.1297137).
+
+https://www.jisc-collections.ac.uk/News/Releasing-open-data-about-Total-Cost-of-Ownership/
+
+Weitere britische Daten mit Visualisierungen: http://apc.ooz.cottagelabs.com/ ([Erläuterungen](http://jiscmonitor.jiscinvolve.org/wp/2014/11/11/apc-aggregation-data-model-and-analytical-usage-by-richard-jones/))
