@@ -1,3 +1,5 @@
+## Data sources used for Open APC
+
 |Source     |variable  |description                     | api docu| format |  namespace | node |
 |:--------------|:---------|:-----------------------------------------------|:----|:----|:----|:----|
 |CrossRef   |`publisher` |Title of Publisher             | http://www.crosscite.org/cn/ | `application/vnd.crossref.unixsd+xml` | http://www.crossref.org/qrschema/3.0 | `//crm-item[@name='publisher-name']` |
@@ -11,3 +13,15 @@
 |EuropePMC    |`pmcid` |PubMed Central ID         | https://europepmc.org/RestfulWebService | | | `resultList/result/pmcid` |
 |Web of Science |`ut` |Web of Science record ID             | http://wokinfo.com/products_tools/products/related/amr/  | | | |
 |DOAJ           |`DOAJ` |Is the journal indexed in the DOAJ? (logical)    | https://doaj.org/csv | | | |
+
+## Possible problem areas
+
+### CrossRef
+
+- different namespace versions. (http://www.crossref.org/xschema/1.0 is used for Springer articles before 2012)
+- need to check doi agency first
+- linking resource types are supported by api.crossref.org (see [rcrossref issue](https://github.com/ropensci/rcrossref/issues/85)).
+
+### DOAJ
+
+- csv file will be updated every 30 minutes. No versioning so far in order to detect discarded journals.
