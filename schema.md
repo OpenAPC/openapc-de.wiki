@@ -33,3 +33,8 @@ To suggest new metadata fields, please use the [Open APC issue tracker](https://
 
 - lower case
 - use underscore to seperate words
+
+## Related Work
+
+- [JISC Collection Template (xlsx)](https://www.jisc-collections.ac.uk/Jisc-Monitor/APC-data-collection/)
+- [CASRAI profile Open Access APC report](http://dictionary.casrai.org/Open_Access_APC_Report)
