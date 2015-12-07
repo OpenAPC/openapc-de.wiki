@@ -55,7 +55,7 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht. Die [Registrierung](https://github.com/join) ist kostenfrei. 
 
-> **Abkürzung: Schicke die Tabelle an najko.jahn at uni-bielefeld.de**
+> **Abkürzung: Schicke die Tabelle an openapc at uni-bielefeld.de**
 
 Fork Ausgangsrepository: ([Einführung Fork](https://help.github.com/articles/fork-a-repo))
 
