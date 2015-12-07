@@ -1,12 +1,3 @@
-## Ziel 
-
-Das Ziel des Vorhabens ist es, 
-
-- einen einrichtungsübergreifenden Datensatz über die Ausgaben der deutschen Wissenschaftseinrichtungen für Veröffentlichungen in reinen Open-Access-Zeitschriften unter verbindlichen Lizenzbedingungen zu veröffentlichen,
-
-- die Berichterstattung der Kosten transparent und nachvollziehbar zu gestalten,
-
-- eine Community-of-Practice für den Umgang mit Publikationskosten an wissenschaftlichen Informationsinfrastrukturen zu bilden.
 
 ## Mindestanforderung
 
@@ -23,6 +14,12 @@ Das Ziel des Vorhabens ist es,
 Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrichtungen im Rahmen der Publikationsfonds auf. Dies gilt insbesondere für Universitäten, die zusätzliche Förderungen durch die DFG im Rahmen des Programms [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) erhalten.
 
 Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren in einer Tabelle disambiguiert. Durch die Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) sollen weitere Variablen wie Datum der Einreichung, Volltextversionen oder Lizenz sukzessive ergänzt werden.
+
+## Datenfelder
+
+Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
+
+Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
 
 ### Pflichtfelder
 
@@ -54,15 +51,11 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 
 `record.id` &mdash; Identnummer des Eintrags
 
-Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
-
-Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
-
 ### Veröffentlichung
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht. Die [Registrierung](https://github.com/join) ist kostenfrei. 
 
-> **Abkürzung: Schicke die Tabelle an najko.jahn at uni-bielefeld.de**
+> **Abkürzung: Schicke die Tabelle an openapc at uni-bielefeld.de**
 
 Fork Ausgangsrepository: ([Einführung Fork](https://help.github.com/articles/fork-a-repo))
 
@@ -106,7 +99,7 @@ Derzeit findet folgende Lizenz Anwendung:
 
 > Datasets are made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual contents of the database are licensed under the Database Contents License: http://opendatacommons.org/licenses/dbcl/1.0/
 
-### Contributor
+### [Contributor] (https://github.com/OpenAPC/openapc-de#contributors)
 
 Alle Beiträgerinnen und Beiträger werden namentlich genannt.
 
@@ -118,28 +111,3 @@ Mögliche weitere Kandidaten:
 - Standardisierte Reportingskripte mittels R
 - Sichtbarmachung mittels des [Europe PMC External Link Service](http://blog.europepmc.org/2013/07/new-europe-pmc-external-links-service.html)
 
-## Verwandte Initiativen
-
-
-### Wellcome Trust
-
-Der [Wellcome Trust hat im März 2014](http://blog.wellcome.ac.uk/2014/03/28/the-cost-of-open-access-publishing-a-progress-report/) einen Datensatz über seine finanzierten Artikel offengelegt. Mittels Auslagerung der Datenbereinigungsschritte an Dritte („Crowdsourcing“) gelang es innerhalb weniger Wochen, eine belastbare Basis über die Kosten je Artikel zu schaffen. Besonders beachtenswert ist die Verwendung von Publikations- und Repositorien-Identifier (DOI bzw PubMed Central ID), damit Nachweis, Zugang und Nachnutzung der finanzierten Artikel sichergestellt ist. Dieser Ansatz soll zugleich der Disambiguierung der bibliographischen Angaben dienen.
-
-Tabelle:
-https://docs.google.com/spreadsheets/d/1RXMhqzOZDqygWzyE4HXi9DnJnxjdp0NOhlHcB5SrSZo
-
-### JISC Collections
-
-Im Rahmen des Vorhabens "Total Cost of Ownership" haben folgende britische Universitäten detaillierte Informationen auf Artikelebene bereitgestellt:
-
-- [University of Warwick](http://dx.doi.org/10.6084/m9.figshare.1063704), 
-- [University of Sussex](http://dx.doi.org/10.6084/m9.figshare.1066953), 
-- [University of Liverpool](http://dx.doi.org/10.6084/m9.figshare.1083499),
-- [Imperial](http://dx.doi.org/10.6084/m9.figshare.1086122),
-- [University of Cambridge](http://dx.doi.org/10.6084/m9.figshare.987118),
-- [Queen's University Belfast](http://dx.doi.org/10.6084/m9.figshare.997733),
-- [University of Portsmouth](http://dx.doi.org/10.6084/m9.figshare.1297137).
-
-https://www.jisc-collections.ac.uk/News/Releasing-open-data-about-Total-Cost-of-Ownership/
-
-Weitere britische Daten mit Visualisierungen: http://apc.ooz.cottagelabs.com/ ([Erläuterungen](http://jiscmonitor.jiscinvolve.org/wp/2014/11/11/apc-aggregation-data-model-and-analytical-usage-by-richard-jones/))
