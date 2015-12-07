@@ -45,6 +45,12 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 
 `ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
 
+Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
+
+`base.url` &mdash; Homepage des Services
+
+`record.id` &mdash; Identnummer des Eintrags
+
 ### Veröffentlichung
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht. Die [Registrierung](https://github.com/join) ist kostenfrei. 
