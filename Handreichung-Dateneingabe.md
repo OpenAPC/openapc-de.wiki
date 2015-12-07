@@ -1,12 +1,3 @@
-## Ziel 
-
-Das Ziel des Vorhabens ist es, 
-
-- einen einrichtungsübergreifenden Datensatz über die Ausgaben der deutschen Wissenschaftseinrichtungen für Veröffentlichungen in reinen Open-Access-Zeitschriften unter verbindlichen Lizenzbedingungen zu veröffentlichen,
-
-- die Berichterstattung der Kosten transparent und nachvollziehbar zu gestalten,
-
-- eine Community-of-Practice für den Umgang mit Publikationskosten an wissenschaftlichen Informationsinfrastrukturen zu bilden.
 
 ## Mindestanforderung
 
