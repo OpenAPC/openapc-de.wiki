@@ -9,7 +9,7 @@
 
 - Eine Ansprechpartnerin, ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
 
-## Datensatz
+## [Datenschema] (https://github.com/OpenAPC/openapc-de/wiki/schema)
 
 Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrichtungen im Rahmen der Publikationsfonds auf. Dies gilt insbesondere für Universitäten, die zusätzliche Förderungen durch die DFG im Rahmen des Programms [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) erhalten.
 
@@ -44,12 +44,6 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 `ISSN.1`  &mdash; ISSN
 
 `ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
-
-Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
-
-`base.url` &mdash; Homepage des Services
-
-`record.id` &mdash; Identnummer des Eintrags
 
 ### Veröffentlichung
 
