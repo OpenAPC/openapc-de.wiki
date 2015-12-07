@@ -12,8 +12,8 @@ Das Ziel des Vorhabens ist es,
 ### Dokumentationen
 
 * [Handreichung Dateneingabe](../wiki/Handreichung-Dateneingabe)
-* [Mitmachen](Dokumentation/Mitmachen.md)
-* [Protokolle Community Calls und Arbeitstreffen](Protokolle/InterneProtokolle.md)
+* [Mitmachen](../wiki/Dokumentation/Mitmachen)
+* [Protokolle Community Calls und Arbeitstreffen](../wiki/Protokolle/InterneProtokolle)
 
 ### Überblick: README
 
