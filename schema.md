@@ -1,6 +1,8 @@
 ## Open APC schema
 
-|field     |field_old  |description            | source | input_required |
+The schema provides guidance on how to contribute to the Open APC initiative. Every line describes a column in our dataset. Where input is not required, we automatically fetch and add the information, if available. Discontinued columns were removed from the dataset.
+
+|column     |column_old  |description            | source | input_required |
 |:--------------|:---------|:-----------------|:--------------------| :----|
 | institution | Institution | Top-level organisation which covered the fee, e.g. Bielefeld University | none| mandatory |
 | period | Period | Year of APC payment (YYYY) | none | mandatory |
@@ -17,6 +19,17 @@
 | pmid | pmid | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
 | pmcid | pmcid | id for articles available in Europe PubMed Central full text collection | Europe PMC | no |
 | ut | wos_ut | Web of Science unique item id | Web of Science | no |
+| url | -- | URL to article if no DOI is available | none | optional |  
 | doaj | DOAJ | Is the journal indexed in the Directory of Open Access Journals (DOAJ) ? | DOAJ | no |
 | -- | base_url | Base URL of repository or CRIS that stores additional metadata | | discontinued |
 | -- | repo_id | ID of the institutional metadata record | | discontinued |
+
+
+## Suggesting new metadata fields
+
+To suggest new metadata fields, please use the [Open APC issue tracker](https://github.com/openapc/openapc-de/issues).
+
+## Column naming conventions
+
+- lower case
+- use underscore to seperate words
