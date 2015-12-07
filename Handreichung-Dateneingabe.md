@@ -36,7 +36,7 @@ Folgende Variablen sind obligatorisch:
 
 `DOI`  &mdash; Digital Object Identifier. 
 
-### Freie Angaben
+### Optionale Felder
 
 `Publisher` &mdash; Verlag
 
@@ -52,7 +52,7 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 
 `record.id` &mdash; Identnummer des Eintrags
 
-Wenn Veröffentlichungen nicht über eine in CrossRef-registrierte DOI verfügen, sind freien Angaben ebenfalls als Pflichtfelder anzugeben. 
+Wenn Veröffentlichungen nicht über eine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
 
 Jede Variable bildet eine Spalte und jede Beobachtung bildet eine Zeile.
 
