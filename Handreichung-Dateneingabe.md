@@ -24,6 +24,8 @@ Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrich
 
 Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren in einer Tabelle disambiguiert. Durch die Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) sollen weitere Variablen wie Datum der Einreichung, Volltextversionen oder Lizenz sukzessive ergänzt werden.
 
+## Datenfelder
+
 ### Pflichtfelder
 
 Folgende Variablen sind obligatorisch:
