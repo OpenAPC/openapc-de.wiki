@@ -9,13 +9,13 @@
 
 - Eine Ansprechpartnerin, ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
 
-## [Datenschema] (https://github.com/OpenAPC/openapc-de/wiki/schema)
+## Datensatz
 
 Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrichtungen im Rahmen der Publikationsfonds auf. Dies gilt insbesondere für Universitäten, die zusätzliche Förderungen durch die DFG im Rahmen des Programms [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) erhalten.
 
 Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren in einer Tabelle disambiguiert. Durch die Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) sollen weitere Variablen wie Datum der Einreichung, Volltextversionen oder Lizenz sukzessive ergänzt werden.
 
-## Datenfelder
+## [Datenschema] (https://github.com/OpenAPC/openapc-de/wiki/schema)
 
 Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
 
