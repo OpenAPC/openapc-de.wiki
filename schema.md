@@ -1,7 +1,7 @@
 ## Open APC schema
 
 |field     |field_old  |description            | source | input_required |
-|:--------------|:---------|:-----------------|:--------------------|
+|:--------------|:---------|:-----------------|:--------------------| :----|
 | institution | Institution | Top-level organisation which covered the fee, e.g. Bielefeld University | none| mandatory |
 | period | Period | Year of APC payment (YYYY) | none | mandatory |
 | euro | EURO | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
