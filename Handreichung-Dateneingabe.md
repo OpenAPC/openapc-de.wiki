@@ -38,6 +38,8 @@ Folgende Variablen sind obligatorisch:
 
 ### Optionale Felder
 
+Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
+
 `Publisher` &mdash; Verlag
 
 `Journal` &mdash; Zeitschrift
@@ -46,15 +48,13 @@ Folgende Variablen sind obligatorisch:
 
 `ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
 
-Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
-
 Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
 
 `base.url` &mdash; Homepage des Services
 
 `record.id` &mdash; Identnummer des Eintrags
 
-Jede Variable bildet eine Spalte und jede Beobachtung bildet eine Zeile.
+Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
 
 Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
 
