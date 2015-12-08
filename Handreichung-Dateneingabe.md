@@ -1,13 +1,10 @@
 
 ## Mindestanforderung
 
-- Die Daten beinhalten die Ausgaben je Artikel einer akademischen Einrichtung für die Veröffentlichung in kostenpflichtigen Open-Access-Zeitschriften.
-
-- Die Daten sollen mittels [csv](http://de.wikipedia.org/wiki/CSV_(Dateiformat)) in einem maschinenlesbaren, plattformübergreifenden Format zur Verfügung gestellt werden.
-
-- Es ist sichergestellt, dass die Daten unter einer [Open-Data-Commons](http://opendatacommons.org/)-Lizenz öffentlich verfügbar und nachnutzbar sind.
-
-- Eine Ansprechpartnerin, ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
+* Die Daten beinhalten die Ausgaben je Artikel einer akademischen Einrichtung für die Veröffentlichung in kostenpflichtigen Open-Access-Zeitschriften.
+* Die Daten sollen mittels [csv](http://de.wikipedia.org/wiki/CSV_(Dateiformat)) in einem maschinenlesbaren, plattformübergreifenden Format zur Verfügung gestellt werden.
+* Es ist sichergestellt, dass die Daten unter einer [Open-Data-Commons](http://opendatacommons.org/)-Lizenz öffentlich verfügbar und nachnutzbar sind.
+* Eine Ansprechpartnerin, ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
 
 ## Datensatz
 
@@ -15,29 +12,31 @@ Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrich
 
 Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren in einer Tabelle disambiguiert. Durch die Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) sollen weitere Variablen wie Datum der Einreichung, Volltextversionen oder Lizenz sukzessive ergänzt werden.
 
-## [Datenschema] (https://github.com/OpenAPC/openapc-de/wiki/schema)
+## Datenschema
 
-Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte und pro Artikel wird eine Zeile verwendet.
+Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
 
-Wenn ein Wert nicht verfügbar ist, bitte dies mit `NA` kenntlich machen.
+Sie finden eine [[Übersicht|schema]] des Open-APC-Datenschemas im Wiki und ein Muster für die Datenablieferung im Ordner [/data/template](https://github.com/OpenAPC/openapc-de/tree/master/data/template).
+
+Wenn ein Wert nicht verfügbar ist, machen Sie dies bitte mit `NA` kenntlich.
 
 ### Pflichtfelder
 
 Folgende Variablen sind obligatorisch:
 
-`Institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
+`institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
 
-`Period` &mdash; Jahr der Rechnungsbezahlung
+`period` &mdash; Jahr der Rechnungsbezahlung
 
-`EURO`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, die den Hauhalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
+`euro`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, die den Hauhalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
 
-`DOI`  &mdash; Digital Object Identifier. 
+`doi`  &mdash; Digital Object Identifier. 
 
 ### Optionale Felder
 
 Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
 
-`Publisher` &mdash; Verlag
+`publisher` &mdash; Verlag
 
 `Journal` &mdash; Zeitschrift
 
@@ -51,11 +50,22 @@ Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B R
 
 `record.id` &mdash; Identnummer des Eintrags
 
-### Veröffentlichung
+## Veröffentlichung
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht. Die [Registrierung](https://github.com/join) ist kostenfrei. 
 
-> **Abkürzung: Schicke die Tabelle an openapc at uni-bielefeld.de**
+> Bei Fragen und Problemen können Sie sich an openapc at uni-bielefeld.de wenden.
+
+### GitHub-Workflow: Hinzufügen einer neuen Institution
+
+Um Daten einer weiteren Institution hinzuzufügen, sind die folgenden Schritte nötig:
+
+1. Kopie des Open-APC-Repository erstellen
+2. einen neuen Ordner für die Institution anlegen
+3. Daten in diesem Ordner ablegen
+4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
+5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+
 
 Fork Ausgangsrepository: ([Einführung Fork](https://help.github.com/articles/fork-a-repo))
 
@@ -84,7 +94,18 @@ $ git push origin master
 
 Um die Dateien in das Ausgangsrepository hinzuzufügen, nutze die [Pull Request](https://help.github.com/articles/using-pull-requests) Funktionalität.
 
-### Anreicherung
+
+### GitHub-Workflow: Aktualisieren Ihrer Daten
+
+Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänzen, sind die folgenden Schritte nötig:
+
+1. Lokales Repository auf den aktuellen Stand des Open-APC-Repository bringen
+2. Daten im Ordner der eigenen Institution verändern
+4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
+5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+
+
+## Anreicherung
 
 Nach dem Pull Request werden die Daten in das Ausgangsrepository aufgenommen. Durch [DOI Content Negotiation](http://crosscite.org/cn/) werden Verlags- und Zeitschriftentitelansetzung normalisiert und die ISSNs hinzugefügt. Wenn kein Nachweis in CrossRef besteht, gilt die Ausgangsbezeichnung.
 
@@ -93,21 +114,20 @@ Weitere Anreicherungsschritte umfassen:
 - PMID und PMCID mittels Europe PubMed Central Anfrage
 - Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `UT`
 
-### Lizenz
+## Lizenz
 
 Derzeit findet folgende Lizenz Anwendung:
 
 > Datasets are made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual contents of the database are licensed under the Database Contents License: http://opendatacommons.org/licenses/dbcl/1.0/
 
-### [Contributor] (https://github.com/OpenAPC/openapc-de#contributors)
+## Contributor
 
-Alle Beiträgerinnen und Beiträger werden namentlich genannt.
+Alle Beiträgerinnen und Beiträger werden [namentlich](https://github.com/OpenAPC/openapc-de#contributors) genannt.
 
-### Nachnutzung
+## Nachnutzung
 
 Anwendungsbeispiele wie [Visualisierungen](http://njahn82.github.io/unibiAPC/#unide) oder Beispielauswertungen sollen die Nachnutzung motivieren. 
 Mögliche weitere Kandidaten:
 
 - Standardisierte Reportingskripte mittels R
 - Sichtbarmachung mittels des [Europe PMC External Link Service](http://blog.europepmc.org/2013/07/new-europe-pmc-external-links-service.html)
-
