@@ -16,7 +16,7 @@ Der Datensatz besteht aus verteilten Tabellen der beitragenden Einrichtungen. Um
 
 Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
 
-Sie finden eine [Übersicht|schema] des Open-APC-Datenschemas im Wiki und ein Muster für die Datenablieferung im Ordner [/data/template](https://github.com/OpenAPC/openapc-de/tree/master/data/template).
+Sie finden eine [[Übersicht|schema]] des Open-APC-Datenschemas im Wiki und ein Muster für die Datenablieferung im Ordner [/data/template](https://github.com/OpenAPC/openapc-de/tree/master/data/template).
 
 Wenn ein Wert nicht verfügbar ist, machen Sie dies bitte mit `NA` kenntlich.
 
@@ -36,7 +36,7 @@ Folgende Variablen sind obligatorisch:
 
 Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
 
-`Publisher` &mdash; Verlag
+`publisher` &mdash; Verlag
 
 `Journal` &mdash; Zeitschrift
 
@@ -122,7 +122,7 @@ Derzeit findet folgende Lizenz Anwendung:
 
 ## Contributor
 
-Alle Beiträgerinnen und Beiträger werden [namentlich] (https://github.com/OpenAPC/openapc-de#contributors) genannt.
+Alle Beiträgerinnen und Beiträger werden [namentlich](https://github.com/OpenAPC/openapc-de#contributors) genannt.
 
 ## Nachnutzung
 
