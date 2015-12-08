@@ -13,7 +13,7 @@ The schema provides guidance on how to contribute to the Open APC initiative. Ev
 | journal_full_title | journal_full_title | Full name of periodical that contains the article | CrossRef | optional |
 | issn | issn | International Standard Serial Number. If more than one are available, collapse with `;` | CrossRef | optional |
 | issn_print | issn_print | International Standard Serial Number - print version | CrossRef | optional |
-| issn_electronic | issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
+| issn_electronic | issn_electronic | International Standard Serial Number - electronic version | CrossRef | optional |
 | license_ref | license_ref | License under which the research paper has been published | CrossRef | no |
 | indexed_in_crossref | indexed_in_CrossRef | checks if the contribution is registered with the DOI agency CrossRef | CrossRef | no |
 | pmid | pmid | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
