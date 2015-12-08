@@ -5,12 +5,12 @@ Die Arbeitsplanung, die bis Frühjahr 2016 gedacht ist, umfasst 1) organisatoris
 
 # Stand der Datenmeldung
 
-## Überblick 
+## Überblick
 
 Der Datensatz enthält Kosteninformationen sowohl für reine Open-Access-Veröffentlichungen als auch für hybride Artikel.
 
 - 28 Universitäten und AUF nehmen teil
-- 4 494 568€ für  3 633 Artikel 
+- 4 494 568€ für  3 633 Artikel
 - Durchschnittsgebühr ist 1 237.2€ und der Median 1 203€.
 - 544 Zeitschriftentitel aus 103 Verlagen.
 
@@ -53,7 +53,7 @@ Tabelle: Gemeldete Ausgabe je Artikel und Jahr
 
 Die folgende Abbildung legt die Verteilung der Ausgaben pro Artikel je Periode dar und unterscheidet zwischen hybriden Artikeln und solchen, die in reinen Open-Access-Journalen erschienen sind.
 
-![plot of chunk unnamed-chunk-4](figure/unnamed-chunk-4-1.png) 
+![plot of chunk unnamed-chunk-4](figure/unnamed-chunk-4-1.png)
 
 Abbildung: Streuung Publikationsgebühr je Jahr
 
@@ -121,7 +121,7 @@ Im Bereich des Datenmodells wurden die Variablen differenziert sowie Lizenzinfor
 |DOAJ           |`DOAJ` |Is the journal indexed in the DOAJ? (logical)    |
 
 
-### Lizenzinformationen 
+### Lizenzinformationen
 
 Während des letzten Treffens wurde insbesondere angeregt, die automatische Aggregation von Lizenzinformationen mittels CrossRef oder EuropePMC zu erproben. Für CrossRef wurde die Anforderung bereits umgesetzt. Allerdings melden nicht alle Verlage über CrossRef die Lizenzen.
 
@@ -166,7 +166,7 @@ Nach Verlag:
 ### Fachzuordnung
 
 Die Zuordnung zu Fächern fand experimentell auf Ebene des Zeitschriftentitels mittels eines Abgleichs mit der EZB statt. Die Arbeiten sind noch nicht abgeschlossen.
-    
+
 ## Berichtsprozesse
 
 Die Blogbeiträge sind ebenso wie dieser Bericht in R Markdown verfasst, um beispielhaft zu demonstrieren, wie sich der Datensatz auswerten und für automatisierte Reports nachnutzen lässt.
@@ -198,11 +198,16 @@ Siehe auch Stand [Ticket #48](https://github.com/OpenAPC/openapc-de/issues/48).
 - [Munin Conference](http://site.uit.no/muninconf/)
 - [Open-Access-Tage](https://open-access.net/community/open-access-tage/open-access-tage-2015-zuerich/programm#c1974)
 
-Eine Kurzdarstellung der Initiative wurde dem DINI-Vorstand mit der Bitte um Veröffentlichungen auf den Webseiten zur Verfügung gestellt. 
+Eine Kurzdarstellung der Initiative wurde dem DINI-Vorstand mit der Bitte um Veröffentlichungen auf den Webseiten zur Verfügung gestellt.
 
 Eine Einreichung für einen Workshop zur Initiative im Rahmen des Bibliothekskongress wurde abgelehnt.
 
 ## Ergebnisse Hack Day an der TIB/UB Hannover
+
+- Wiki-Struktur überarbeitet
+- Python-Skript zur zukünftigen automatischen Vorabanreicherung erweitert
+- Schema-Definition in Version 2 erarbeitet
+- Quellen-Dokumentation erweitert
 
 # Arbeitsschritte bis Frühjahr 2016
 
@@ -234,13 +239,6 @@ Ergänzend zu einer Videokonferenz im Frühjahr beabsichtigen wir einen eintägi
 
 ### Unterstützung durch die DINI
 
-Es besteht die Möglichkeit, dass die DINI im Frühjahr zur Nutzung von Open APC aufruft. 
+Es besteht die Möglichkeit, dass die DINI im Frühjahr zur Nutzung von Open APC aufruft.
 
 Wer möchte sich am Verfassen einer diesbezüglichen Vorlage beteiligen?
-
-
-
-
-
-
-
