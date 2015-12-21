@@ -1,6 +1,6 @@
 # Ergebnisprotokoll Community Call Dezember 2015
 
-Auf Basis der Vorstellung des [Stands und Arbeitsplans Open APC Initiative 2015 bis Frühjahr 2016]()../wiki/Stand-und-Arbeitsplan-Open-APC-Initiative-2015--bis--Frühjahr-2016.md].
+Auf Basis der Vorstellung des [Stands und Arbeitsplans Open APC Initiative 2015 bis Frühjahr 2016](../wiki/Stand-und-Arbeitsplan-Open-APC-Initiative-2015--bis--Frühjahr-2016.md).
 
 ## Stand Datenmeldungen
 
