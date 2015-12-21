@@ -46,6 +46,8 @@ Es besteht ein Abgrenzungsproblem zwischen `period` und dem Publikationsjahr, da
 
 Im Sinne der Transparenz wurde angeregt, Selbstdarstellungen in Form der README beizusteuern. Insbesondere sei die Frage nach welchen Kriterien gefördert wird relevant, um die Ausgaben zu interpretieren.
 
+Die ANgabe des Hybrid-Status ist obligatorisch, um Open-Access-Zeitschriften von toll-access Zeitschriften im Datensatz zu unterscheiden.
+
 Bis zum 15. Januar besteht die Gelegenheit, Änderungswünsche anzumerken (siehe [Wiki](../wiki/Mitmachen)). 
 
 ## Meldeprozess
@@ -62,5 +64,10 @@ Die Verbesserung der Außendarstellung durch die Nachnutzung von OffenerHaushalt
 
 ## Workshop
 
-Die UB Bielefeld verschickt einen Foodle-Link zur Terminabstimmung. 
+Der Foodle-Link zur Terminabstimmung lautet:
+
+<https://terminplaner.dfn.de/foodle.php?id=7xn8jbvysahen3ih>
+
+Der Workshop im Rahmen des INTACT-Projekts soll mittags-mittags stattfinden. Am ersten Tag wird schwerpunkmäßig Open APC behandelt, am zweiten Tag werden Workflows innerhalb der Einrichtungen sowie in Beziehung zu Verlagen im Vordergrund stehen. Rechtzeitig vor dem Workshop wird das Programm sowie ein Fragebogen zu den Workflows versendet werden.
+
 
