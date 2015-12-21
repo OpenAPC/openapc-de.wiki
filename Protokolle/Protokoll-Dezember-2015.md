@@ -52,7 +52,7 @@ Bis zum 15. Januar besteht die Gelegenheit, Änderungswünsche anzumerken (siehe
 
 ## Meldeprozess
 
-Es wurde angemerkt, dass Wiki übersichtlicher zu gestalten, um neuen Einrichtungen die Datenmeldung zu erleichtern. Mit der Neustrukturierung wurde während des Hack Days an der TIB Hannover begonnen. 
+Es wurde gebeten, das Wiki übersichtlicher zu gestalten, um neuen Einrichtungen die Datenmeldung zu erleichtern. Mit der Neustrukturierung wurde während des Hack Days an der TIB Hannover begonnen. 
 
 Die Meldung solle auch weiterhin per Mail möglich sein, da GitHub sehr voraussetzungsreich ist. Die Dateien per Mail unbedingt an <openapc@uni-bielefeld.de> schicken.
 
