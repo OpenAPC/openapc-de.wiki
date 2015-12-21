@@ -18,7 +18,7 @@ Die UB Bielefeld schreibt sämtliche Betreiber von OA-Publikationsfonds an, die 
 
 ## Datenschema
 
-Zur Diskussion steht ein aktualisiertes Datenschema. 
+Zur Diskussion steht ein aktualisiertes Datenschema. Felder, die als `mandatory` gekennzeichnet sind, müssen mitgeliefert werden. `optional` bezieht sich auf solche Artikel, für die keine DOI bei CrossRef registriert wurde. Felder mit `no` werden ausschließlich automatisch ergänzt, um den bibliographischen Pflegeaufwand möglichst gering zu halten.
 
 |column     |column_old  |description            | source | input_required |
 |:--------------|:---------|:-----------------|:--------------------| :----|
@@ -46,7 +46,7 @@ Es besteht ein Abgrenzungsproblem zwischen `period` und dem Publikationsjahr, da
 
 Im Sinne der Transparenz wurde angeregt, Selbstdarstellungen in Form der README beizusteuern. Insbesondere sei die Frage nach welchen Kriterien gefördert wird relevant, um die Ausgaben zu interpretieren.
 
-Die ANgabe des Hybrid-Status ist obligatorisch, um Open-Access-Zeitschriften von toll-access Zeitschriften im Datensatz zu unterscheiden.
+Die Angabe des Hybrid-Status ist obligatorisch, um Open-Access-Zeitschriften von toll-access Zeitschriften im Datensatz zu unterscheiden.
 
 Bis zum 15. Januar besteht die Gelegenheit, Änderungswünsche anzumerken (siehe [Wiki](../wiki/Mitmachen)). 
 
