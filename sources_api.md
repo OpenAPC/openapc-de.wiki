@@ -18,7 +18,7 @@
 
 ### CrossRef
 
-- different namespace versions. (http://www.crossref.org/xschema/1.0 is used for Springer articles before 2012)
+- different namespace versions. (http://www.crossref.org/xschema/1.0 is used for articles before 2012)
 - need to check doi agency first
 - linking resource types are supported by api.crossref.org (see [rcrossref issue](https://github.com/ropensci/rcrossref/issues/85)).
 
