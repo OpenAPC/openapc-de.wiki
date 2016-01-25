@@ -44,9 +44,9 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 
 `issn` &mdash; ISSN 
 
-`issn_print` &mdash; ISSN print Ausgabe
+`issn_print` &mdash; ISSN der print Ausgabe
 
-`issn_electronic` &mdash; ISSN elektronische Ausgabe
+`issn_electronic` &mdash; ISSN der elektronische Ausgabe
 
 Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
 
