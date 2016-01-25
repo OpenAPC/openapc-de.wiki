@@ -52,7 +52,7 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 
 `indexed_in_crossref` &mdash; Registriegung der DOI bei CrossRef? Angabe: FALSE 
 
-Bei Veröffentlichungen, die über **keine DOI*** verfügen, sind ist folgendes Feld ebenfalls anzugeben. 
+Bei Veröffentlichungen, die über **keine DOI** verfügen, ist folgendes Feld ebenfalls anzugeben. 
 
 `url` &mdash; URL zum Artikel, wenn keine DOI vorhanden ist.
 
