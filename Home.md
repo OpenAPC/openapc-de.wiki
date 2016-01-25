@@ -9,12 +9,6 @@ Das Ziel des Vorhabens ist es,
 * die Berichterstattung der Kosten transparent und nachvollziehbar zu gestalten,
 * eine Community-of-Practice für den Umgang mit Publikationskosten an wissenschaftlichen Informationsinfrastrukturen zu bilden.
 
-### Dokumentationen
-
-* [[Handreichung Dateneingabe|Handreichung-Dateneingabe]]
-* [[Mitmachen|Mitmachen]]
-* [[Protokolle Community Calls und Arbeitstreffen|Interne Protokolle]]
-
 ### Überblick: README
 
 Die [README](../blob/master/README.md) ist als dynamisches `RMarkdown` Dokument verfasst. In der [README.Rmd](../blob/master/README.Rmd) findet sich also auch der Quellcode für die Erstellung der Abbildungen anhand des Datensatzes. Um Abbildungen in `R` zu aktualisieren:
