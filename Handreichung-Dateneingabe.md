@@ -30,7 +30,7 @@ Folgende Variablen sind obligatorisch:
 
 `euro`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, die den Hauhalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
 
-`doi`  &mdash; Digital Object Identifier. 
+`doi`  &mdash; Digital Object Identifier 
 
 `is_hybrid`  &mdash; Wurde der Artikel in einer kostenpflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
 
