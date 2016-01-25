@@ -54,7 +54,7 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 
 Bei Veröffentlichungen, die über **keine DOI** verfügen, ist folgendes Feld ebenfalls anzugeben. 
 
-`url` &mdash; URL zum Artikel, wenn keine DOI vorhanden ist.
+`url` &mdash; URL zum Artikel
 
 ## Veröffentlichung
 
