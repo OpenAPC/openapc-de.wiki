@@ -42,17 +42,19 @@ Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen,
 
 `journal_full_title` &mdash; Titel der Zeitschrift
 
-`issn` &mdash; ISSN 
+`issn` &mdash; International Standard Serial Numbers 
 
 `issn_print` &mdash; ISSN der print Ausgabe
 
 `issn_electronic` &mdash; ISSN der elektronische Ausgabe
 
-Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
+`license_ref` &mdash; Lizenzangabe
 
-`base.url` &mdash; Homepage des Services
+`indexed_in_crossref` &mdash; Registriegung der DOI bei CrossRef? Angabe: FALSE 
 
-`record.id` &mdash; Identnummer des Eintrags
+Bei Veröffentlichungen, die über **keine DOI*** verfügen, sind ist folgendes Feld ebenfalls anzugeben. 
+
+`url` &mdash; URL zum Artikel, wenn keine DOI vorhanden ist.
 
 ## Veröffentlichung
 
