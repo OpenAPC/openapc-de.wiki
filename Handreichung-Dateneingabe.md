@@ -32,17 +32,21 @@ Folgende Variablen sind obligatorisch:
 
 `doi`  &mdash; Digital Object Identifier. 
 
+`is_hybrid`  &mdash; Wurde der Artikel in einer kostenpflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
+
 ### Optionale Felder
 
 Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
 
 `publisher` &mdash; Verlag
 
-`Journal` &mdash; Zeitschrift
+`journal_full_title` &mdash; Titel der Zeitschrift
 
-`ISSN.1`  &mdash; ISSN
+`issn` &mdash; ISSN 
 
-`ISSN.2` &mdash; ISSN alternative / elektronische Ausgabe
+`issn_print` &mdash; ISSN print Ausgabe
+
+`issn_electronic` &mdash; ISSN elektronische Ausgabe
 
 Wenn zusätzlich ein Nachweis in einem offen zugänglichen Nachweissystem, z.B Repository, CRIS oder Hochschulbibliographie, besteht:
 
