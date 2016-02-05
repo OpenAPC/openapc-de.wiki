@@ -36,23 +36,13 @@ Folgende Variablen sind obligatorisch:
 
 ### Optionale Felder
 
-Bei Veröffentlichungen, die über keine in CrossRef-registrierte DOI verfügen, sind die optionalen Felder ebenfalls anzugeben. 
+Bei Veröffentlichungen, die über keine **keine DOI** verfügen, sind die folgenden optionalen Felder ebenfalls anzugeben. 
 
 `publisher` &mdash; Verlag
 
 `journal_full_title` &mdash; Titel der Zeitschrift
 
-`issn` &mdash; International Standard Serial Numbers 
-
-`issn_print` &mdash; ISSN der print Ausgabe
-
-`issn_electronic` &mdash; ISSN der elektronische Ausgabe
-
-`license_ref` &mdash; Lizenzangabe
-
-`indexed_in_crossref` &mdash; Registriegung der DOI bei CrossRef? Angabe: FALSE 
-
-Bei Veröffentlichungen, die über **keine DOI** verfügen, ist folgendes Feld ebenfalls anzugeben. 
+`issn` &mdash; International Standard Serial Numbers
 
 `url` &mdash; URL zum Artikel
 
