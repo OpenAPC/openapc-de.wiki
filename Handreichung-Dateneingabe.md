@@ -32,7 +32,7 @@ Folgende Variablen sind obligatorisch:
 
 `doi`  &mdash; Digital Object Identifier 
 
-`is_hybrid`  &mdash; Wurde der Artikel in einer kostenpflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
+`is_hybrid`  &mdash; Wurde der Artikel in einer subskriptionspflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
 
 ### Optionale Felder
 
