@@ -1,4 +1,4 @@
-Präsentationen des Open APC/ ESAC Workshops vom 7.-8. April 2016 in Bielefeld
+
 
 Stand der Open-APC-Entwicklungsarbeiten	(Christoph Broschinski, UB Bielefeld)
 
