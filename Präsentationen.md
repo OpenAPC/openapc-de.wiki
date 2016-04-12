@@ -1,0 +1,23 @@
+Präsentationen des Open APC/ ESAC Workshops vom 7.-8. April 2016 in Bielefeld
+
+Stand der Open-APC-Entwicklungsarbeiten	(Christoph Broschinski, UB Bielefeld)
+
+Open APC im Vergleich mit internationalen APC-Datensammlungen (Dirk Pieper, UB Bielefeld)
+
+Current Status of the “FP7 Post-Grant Open Access Pilot” within OpenAIRE2020 (Pablo de Castro, LIBER)
+
+Open APC goes OLAP: Neue Analyse- und Präsentationsmöglichkeiten (Christoph Broschinski, UB Bielefeld)
+
+Open Access Analytics: Bibliometrische Analyse von Open Access Publikationen (Michael Wohlgemuth,I²SoS)
+
+Stand der ESAC-Initiative und erste Erfahrung mit Offsetting-Modellen an der MPDL (Kai Geschuhn, MPDL)
+
+Überblick APC-Management in der MPDL: Bestandsaufnahme und Herausforderungen (Adriana Sikora, Kai Geschuhn, Michael Schlachter, MPDL)
+
+         
+
+
+
+
+
+
