@@ -1,6 +1,6 @@
 
 
-Stand der Open-APC-Entwicklungsarbeiten	(Christoph Broschinski, UB Bielefeld)
+[Stand der Open-APC-Entwicklungsarbeiten](http://www.ub.uni-bielefeld.de/~cbroschinski/presentations/slidy/2016_04_07_Open_APC_ESAC_Workshop_Stand_der_OpenAPC_Entwicklungsarbeiten.xhtml#%281%29) (Christoph Broschinski, UB Bielefeld)
 
 Open APC im Vergleich mit internationalen APC-Datensammlungen (Dirk Pieper, UB Bielefeld)
 
