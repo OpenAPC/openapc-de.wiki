@@ -2,7 +2,7 @@
 
 [Stand der Open-APC-Entwicklungsarbeiten](http://www.ub.uni-bielefeld.de/~cbroschinski/presentations/slidy/2016_04_07_Open_APC_ESAC_Workshop_Stand_der_OpenAPC_Entwicklungsarbeiten.xhtml#%281%29) (Christoph Broschinski, UB Bielefeld)
 
-Open APC im Vergleich mit internationalen APC-Datensammlungen (Dirk Pieper, UB Bielefeld)
+[Open APC im Vergleich mit internationalen APC-Datensammlungen](https://github.com/OpenAPC/openapc-materials/blob/master/presentations/openapc_esac_workshop_2016_04_07/2016-04-07_intact_workshop_bie.pptx) (Dirk Pieper, UB Bielefeld)
 
 Current Status of the “FP7 Post-Grant Open Access Pilot” within OpenAIRE2020 (Pablo de Castro, LIBER)
 
