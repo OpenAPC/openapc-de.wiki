@@ -10,9 +10,9 @@
 
 Open Access Analytics: Bibliometrische Analyse von Open Access Publikationen (Michael Wohlgemuth,I²SoS)
 
-[Stand der ESAC-Initiative und erste Erfahrung mit Offsetting-Modellen an der MPDL](https://github.com/OpenAPC/openapc-materials/blob/master/presentations/openapc_esac_workshop_2016_04_07/mpdl_geschuhn_intact_workshop_bielefeld_7%26amp%3B8april2016.pptx) (Kai Geschuhn, MPDL)
+[Stand der ESAC-Initiative und erste Erfahrung mit Offsetting-Modellen an der MPDL](https://github.com/OpenAPC/openapc-materials/blob/master/presentations/openapc_esac_workshop_2016_04_07/mpdl_geschuhn_intact_workshop_bielefeld_7%26amp%3B8april2016.pptx?raw=true) (Kai Geschuhn, MPDL)
 
-[Überblick APC-Management in der MPDL: Bestandsaufnahme und Herausforderungen](https://github.com/OpenAPC/openapc-materials/blob/master/presentations/openapc_esac_workshop_2016_04_07/Bielefeld_Workshop_20160408.pptx) (Adriana Sikora, Kai Geschuhn, Michael Schlachter, MPDL)
+[Überblick APC-Management in der MPDL: Bestandsaufnahme und Herausforderungen](https://github.com/OpenAPC/openapc-materials/blob/master/presentations/openapc_esac_workshop_2016_04_07/Bielefeld_Workshop_20160408.pptx?raw=true) (Adriana Sikora, Kai Geschuhn, Michael Schlachter, MPDL)
 
          
 
