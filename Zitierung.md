@@ -1,6 +1,6 @@
 # Versionsnummern für korrekte Zitierung 
 
-**von Marco Tullney**
+**von Marco Tullney, mit Ergänzungen von Christoph Broschinski**
 
 ## Zusammenfassung
 
@@ -16,7 +16,7 @@ Es gibt eine Ergänzung der Informationen auf Github, um die Zitation der Daten 
 
 Die im OpenAPC-Projekt gesammelten Daten wachsen und werden zunehmend sehr positiv referenziert. Einige von uns werden die Daten bereits zitiert haben - in Anträgen an die DFG, in Auswertungen oder Projektplänen. Es gab bisher zwei Möglichkeiten der Zitation:
 
-* Github-URL, z.B. für den gerade aktuellen Stand der 2014er-Daten aus der Uni Regensburg: https://github.com/OpenAPC/openapc-de/blob/master/data/unireg/unireg14.csv
+* Github-URL, z.B. für den gerade aktuellen Stand der 2014er-Daten aus der Uni Regensburg: https://github.com/OpenAPC/openapc-de/blob/master/data/unireg/unireg14.csvim Moment 2, w
 
 * durch Bielefeld registrierten DOI: http://dx.doi.org/10.4119/UNIBI/UB.2014.18 - verweist auf eine regelmäßig aktualisierte Kopie der Daten von Github
 
@@ -30,29 +30,26 @@ Konkret benannte Versionen (Releases) sind auf Github verfügbar: https://github
 
 Da die Versionen als tags in Github realisiert sind, können sie sowohl zur Identifikation des gesamten Datensatzes oder einer bestimmten Datei zu einem bestimmten Zeitpunkt genutzt werden: https://github.com/OpenAPC/openapc-de/tree/v1.0.4, https://github.com/OpenAPC/openapc-de/blob/v1.0.4/data/unihannover/unihannover.csv
 
-Die Versionsnummern folgen grob dem Konzept des semantic versioning (http://semver.org/):
+Die Versionsnummern folgen grob dem Konzept des semantic versioning (http://semver.org/). Bis zur letzten Version unter der Hauptversionsnummer 1 (Version [1.2.002](https://github.com/OpenAPC/openapc-de/tree/1.2.002) vom 23. Dezember 2015) galten dabei folgende Regelungen:
+
 
 * aa.bb.cc, mit 
 
-  * aa: major release number: im Moment 1, (Erhöhung z.B. wenn das Datenschema inkompatibel geändert wird)
+    * aa: Hauptversion (_major release number_): Erhöhung z.B. wenn das Datenschema inkompatibel geändert wird
 
-  * bb: minor release number, bei substantiellen Neuerungen (Erhöhung z.B. bei der Aufnahme von Hybrid-APC)
+    * bb: Nebenversion (_minor release number_), bei substantiellen Neuerungen (Erhöhung z.B. bei der Aufnahme von Hybrid-APC)
 
-  * cc: patch number, nach Erweiterungen, Aktualisierungen etc. (Erhöhung bei Aufnahme neuer Datenquellen, neuer Auswertungen)
+    * cc: Revision (_patch number_), nach Erweiterungen, Aktualisierungen etc. (Erhöhung bei Aufnahme neuer Datenquellen, neuer Auswertungen)
   
-Die ersten Versionen folgen den ersten Schritten nach Start der Datensammlung:
+Seit dem Umstieg auf Hauptversionsnummer 2 (Version [2.0.0](https://github.com/OpenAPC/openapc-de/tree/v2.0.0) vom 27. Januar 2016, bedingt durch die Umstellung des Kerndatensatzes auf das neue [OpenAPC-Datenschema](https://github.com/OpenAPC/openapc-de/wiki/schema)) gelten folgende Regeln für die semantische Versionierung:
 
-1.0.0 (https://github.com/OpenAPC/openapc-de/releases/tag/v1.0.0) - die erste Fassung mit Bielefelder Daten
+* aa.bb.cc, mit 
 
-1.0.1 (https://github.com/OpenAPC/openapc-de/releases/tag/v1.0.1) - die zweite Fassung, Regensburg ist erstmals dabei
+    * aa: Hauptversion: Erhöhung bei inkompatiblen Änderungen am Datenschema (wie vorher)
 
-1.0.2 (https://github.com/OpenAPC/openapc-de/releases/tag/v1.0.2) - Daten wurden bereinigt und zusammengeführt
+    * bb: Nebenversion: Erhöhung bei Erstaufnahme einer neuen Institution in den Kerndatensatz
 
-1.0.3 (https://github.com/OpenAPC/openapc-de/releases/tag/v1.0.3) - Hannover ist erstmals dabei
-
-Die zweite Versionsnummer ist gestiegen, als hybride APC aufgenommen worden sind:
-
-1.1.1 (https://github.com/OpenAPC/openapc-de/releases/tag/v1.1.1)
+    * cc: Revision: Erhöhung bei substantieller Aufnahme neuer Daten von bestehenden Institutionen (kleinere Korrekturen werden üblicherweise nicht neu versioniert)
 
 
 ## DOI
