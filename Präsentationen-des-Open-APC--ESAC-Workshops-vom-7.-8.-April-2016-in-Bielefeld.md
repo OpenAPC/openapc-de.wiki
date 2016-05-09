@@ -8,7 +8,7 @@
 
 [Open APC goes OLAP: Neue Analyse- und Präsentationsmöglichkeiten](http://www.ub.uni-bielefeld.de/~cbroschinski/presentations/slidy/2016_04_07_Open_APC_ESAC_Workshop_Neue_Analyse_und_Praesentationsmoeglichkeiten.xhtml) (Christoph Broschinski, UB Bielefeld)
 
-Open Access Analytics: Bibliometrische Analyse von Open Access Publikationen (Michael Wohlgemuth,I²SoS)
+[Open Access Analytics: Bibliometrische Analyse von Open Access Publikationen](https://uni-bielefeld.sciebo.de/index.php/s/VQYSLTCoCKibPDO) (Michael Wohlgemuth,I²SoS)
 
 [Stand der ESAC-Initiative und erste Erfahrung mit Offsetting-Modellen an der MPDL](https://uni-bielefeld.sciebo.de/index.php/s/VNrLuv8Z9UNgo3w) (Kai Geschuhn, MPDL)
 
