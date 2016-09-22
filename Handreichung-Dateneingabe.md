@@ -55,7 +55,7 @@ Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](http
 Um Daten einer weiteren Institution hinzuzufügen, sind die folgenden Schritte nötig:
 
 1. Kopie des Open-APC-Repository erstellen
-2. einen neuen Ordner für die Institution anlegen
+2. Neuen Ordner für die Institution im Verzeichnis `data` anlegen
 3. Daten in diesem Ordner ablegen
 4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
 5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
@@ -66,25 +66,28 @@ Fork Ausgangsrepository: ([Einführung Fork](https://help.github.com/articles/fo
 Erstelle eine lokale Kopie:
 
 ```
-$ git clone https://github.com/YOURUsername/unibiAPC.git
+$ git clone https://github.com/YOURUsername/openapc-de.git
 ```
 
-Füge die APC Tabelle hinzu:
+Neuen Ordner für die Institution hinzufügen:
 
 ```
-$ cd unibiAPC/data
+$ cd openapc-de/data
 $ mkdir YOURfolder
 ```
+Die `csv`-Tabelle(n) in den Ordner `YOURfolder` kopieren:
 
-Kopiere die `csv`-Tabelle in den Ordner `YOURfolder` und lade sie in GitHub hoch.
+$ cp YOURdata.csv openapc-de/data
+
+Add/Commit durchführen und in GitHub hochladen:
 
 ```
-$ git add unibiAPC/data/YOURfolder/
-$ git commit -m "APC fees paid at my Uni from 2012 until 2014"
+$ git add openapc-de/data/YOURfolder/
+$ git commit -m "APC fees paid at my Institution from 2012 until 2014"
 $ git push origin master
 ```
 
-Überführe die Dateien in das Ausgangsrepository
+Dateien in das Ausgangsrepository überführen
 
 Um die Dateien in das Ausgangsrepository hinzuzufügen, nutze die [Pull Request](https://help.github.com/articles/using-pull-requests) Funktionalität.
 
