@@ -100,7 +100,7 @@ Um die Dateien im letzten Schritt 7 in das OpenAPC-Ausgangsrepository hinzuzufü
 
 Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänzen, sind die folgenden Schritte nötig:
 
-1. Lokales Repository auf den aktuellen Stand des Open-APC-Repository bringen
+1. Lokales Repository auf den aktuellen Stand des Open-APC-Repository bringen (Details dazu [hier](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced))
 2. Daten im Ordner der eigenen Institution verändern
 4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
 5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
@@ -108,12 +108,15 @@ Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänz
 
 ## Anreicherung
 
-Nach dem Pull Request werden die Daten in das Ausgangsrepository aufgenommen. Durch [DOI Content Negotiation](http://crosscite.org/cn/) werden Verlags- und Zeitschriftentitelansetzung normalisiert und die ISSNs hinzugefügt. Wenn kein Nachweis in CrossRef besteht, gilt die Ausgangsbezeichnung.
+Nach dem Pull Request (bzw. der Einreichung per Mail) werden die Daten vom OpenAPC-Projekt zunächst normalisiert und angereichert. Üblicherweise wird dazu zu jeder hochgeladenen CSV-Datei eine angereicherte Variante in ihrem Verzeichnis abgelegt, gekennzeichnet durch das Suffix `_enriched` im Dateinamen. Nach der Anreicherung werden die Daten in den OpenAPC-Datensatz aufgenommen, der anschließend eine neue Versionsnummer erhält.
 
-Weitere Anreicherungsschritte umfassen:
+Die Anreicherungsschritte umfassen:
 
-- PMID und PMCID mittels Europe PubMed Central Anfrage
-- Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `UT`
+- Verlags- und Zeitschriftentitelansetzung, Hinzufügen von ISSN- und Lizenzinformationen (CrossRef)
+- Bestimmung von PMID und PMCID (Europe PubMed Central)
+- Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `ut`
+- Abfrage, ob die Zeitschrift im DOAJ verzeichnet ist
+- Hinzufügen einer möglich Linking-ISSN 
 
 ## Lizenz
 
@@ -127,8 +130,9 @@ Alle Beiträgerinnen und Beiträger werden [namentlich](https://github.com/OpenA
 
 ## Nachnutzung
 
-Anwendungsbeispiele wie [Visualisierungen](http://njahn82.github.io/unibiAPC/#unide) oder Beispielauswertungen sollen die Nachnutzung motivieren. 
-Mögliche weitere Kandidaten:
+Neben der dynamisch aktualisierten Startseite des [GitHub-Repositorys](https://github.com/OpenAPC/openapc-de) (basierend auf [R Markdown](https://github.com/OpenAPC/openapc-de/blob/master/README.Rmd)) betreibt OpenAPC außerdem einen [OLAP-Server](http://olap.intact-project.org) zur zielgerichteten Datenabfrage sowie darauf aufbauend eine Website mit [Treemap-Visualisierungen](http://treemaps.intact-project.org/) der gesammelten APC-Daten.  
+
+Mögliche weitere Anwendungsfälle:
 
 - Standardisierte Reportingskripte mittels R
 - Sichtbarmachung mittels des [Europe PMC External Link Service](http://blog.europepmc.org/2013/07/new-europe-pmc-external-links-service.html)
