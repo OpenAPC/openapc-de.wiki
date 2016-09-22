@@ -4,7 +4,7 @@ The schema provides guidance on how to contribute to the Open APC initiative. Ev
 
 ## Mandatory and optional columns
 
-Only the first 5 columns are mandatory in all cases. The 4 columns marked as _optional_ (publisher, journal_full_title, issn and url) are required **only** if at least one of the articles listed in your contribution does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
+Only the first 5 columns are mandatory in all cases. The 4 columns marked as optional are required **only** if at least one of the articles listed in your contribution does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
 
 |column     |column_old  |description            | source | input_required |
 |:--------------|:---------|:-----------------|:--------------------| :----|
