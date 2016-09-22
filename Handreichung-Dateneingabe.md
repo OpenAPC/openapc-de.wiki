@@ -16,9 +16,7 @@ Der Datensatz wird aus den verteilten Tabellen der beitragenden Einrichtungen zu
 
 Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
 
-Sie finden eine [[Übersicht|schema]] des Open-APC-Datenschemas im Wiki und ein Muster für die Datenablieferung im Ordner [/data/template](https://github.com/OpenAPC/openapc-de/tree/master/data/template).
-
-Wenn ein Wert nicht verfügbar ist, machen Sie dies bitte mit `NA` kenntlich.
+Eine Übersicht des Open-APC-Datenschemas ist [[hier|schema]] zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
 
 ### Pflichtfelder
 
