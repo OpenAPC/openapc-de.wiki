@@ -12,6 +12,8 @@ Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrich
 
 Der Datensatz wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) oder dem [DOAJ](https://doaj.org) werden weitere Felder automatisch ausgefüllt.
 
+Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht.
+
 ## Datenschema
 
 Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
@@ -44,32 +46,34 @@ Bei Veröffentlichungen, die über keine **keine DOI** verfügen, sind die folge
 
 `url` &mdash; URL zum Artikel
 
-## Veröffentlichung
+## Einreichung
 
-Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht. Die [Registrierung](https://github.com/join) ist kostenfrei. 
+Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stellen:
 
-> Bei Fragen und Problemen können Sie sich an openapc at uni-bielefeld.de wenden.
+1. Per Mail an `openapc at uni-bielefeld.de`
+2. Per Pull Request direkt auf GitHub. Dieser Vorgang wird im Folgenden genauer erläutert. 
 
 ### GitHub-Workflow: Hinzufügen einer neuen Institution
 
-Um Daten einer weiteren Institution hinzuzufügen, sind die folgenden Schritte nötig:
+Um Daten erstmalig für eine Institution hinzuzufügen, sind die folgenden Schritte nötig:
 
-1. Kopie des Open-APC-Repository erstellen
-2. Neuen Ordner für die Institution im Verzeichnis `data` anlegen
-3. Daten in diesem Ordner ablegen
-4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
-5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+1. [Registrierung](https://github.com/join) auf GitHub (kostenfrei) - der Nutzername sei im Folgenden als `YOURUsername` bezeichnet
+2. Einen [Fork](https://help.github.com/articles/fork-a-repo) des Original-OpenAPC-Repositorys unter ihrem Benutzerkonto erstellen
+3. Lokale Kopie (clone) des Forks auf ihrem Rechner anlegen
+4. Neuen Ordner für die Institution im Verzeichnis `data` anlegen
+5. Dateien in diesem Ordner ablegen
+6. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
+7. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
 
+Nach der Registrierung und dem Fork führen sie die Schritte 3-6 auf ihrem lokalen Rechner folgendermaßen durch:
 
-Fork Ausgangsrepository: ([Einführung Fork](https://help.github.com/articles/fork-a-repo))
-
-Erstelle eine lokale Kopie:
+Erstellen einer lokale Kopie:
 
 ```
 $ git clone https://github.com/YOURUsername/openapc-de.git
 ```
 
-Neuen Ordner für die Institution hinzufügen:
+Neuen Ordner für ihre Institution hinzufügen:
 
 ```
 $ cd openapc-de/data
@@ -77,7 +81,9 @@ $ mkdir YOURfolder
 ```
 Die `csv`-Tabelle(n) in den Ordner `YOURfolder` kopieren:
 
+```
 $ cp YOURdata.csv openapc-de/data
+```
 
 Add/Commit durchführen und in GitHub hochladen:
 
@@ -87,9 +93,7 @@ $ git commit -m "APC fees paid at my Institution from 2012 until 2014"
 $ git push origin master
 ```
 
-Dateien in das Ausgangsrepository überführen
-
-Um die Dateien in das Ausgangsrepository hinzuzufügen, nutze die [Pull Request](https://help.github.com/articles/using-pull-requests) Funktionalität.
+Um die Dateien im letzten Schritt 7 in das OpenAPC-Ausgangsrepository hinzuzufügen, muss ein [Pull Request](https://help.github.com/articles/using-pull-requests) gestellt werden.
 
 
 ### GitHub-Workflow: Aktualisieren Ihrer Daten
