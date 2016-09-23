@@ -116,7 +116,7 @@ Die Anreicherungsschritte umfassen:
 - Bestimmung von PMID und PMCID (Europe PubMed Central)
 - Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `ut`
 - Abfrage, ob die Zeitschrift im DOAJ verzeichnet ist
-- Hinzufügen einer möglich Linking-ISSN 
+- Hinzufügen einer möglichen Linking-ISSN 
 
 ## Lizenz
 
