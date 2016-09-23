@@ -51,39 +51,39 @@ There are two ways to provide OpenAPC with your data:
 1. Sending a mail to `openapc at uni-bielefeld.de`
 2. Initiating a _pull request_ on GitHub. This process works as follows:
 
-### GitHub-Workflow: Hinzufügen einer neuen Institution
+### GitHub workflow: Adding a new institution
 
-Um Daten erstmalig für eine Institution hinzuzufügen, sind die folgenden Schritte nötig:
+The following steps are required if an institution wants to add data for the first time:
 
-1. [Registrierung](https://github.com/join) auf GitHub (kostenfrei) - der Nutzername sei im Folgenden als `YOURUsername` bezeichnet
-2. Einen [Fork](https://help.github.com/articles/fork-a-repo) des Original-OpenAPC-Repositorys unter ihrem Benutzerkonto erstellen
-3. Lokale Kopie (clone) des Forks auf ihrem Rechner anlegen
-4. Neuen Ordner für die Institution im Verzeichnis `data` anlegen
-5. Dateien in diesem Ordner ablegen
-6. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
-7. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+1. [Register](https://github.com/join) a user account on GitHub if you don't have one already
+2. Create a [fork](https://help.github.com/articles/fork-a-repo) of the original OpenAPC repository
+3. Clone the fork on your local machine
+4. Create a new folder for your institution in the `data` directory
+5. Copy the data you want to add (tables, README) into the folder
+6. Push your changes back to GitHub
+7. Create a pull request and wait for the OpenAPC maintainer to accept it.
 
-Nach der Registrierung und dem Fork führen sie die Schritte 3-6 auf ihrem lokalen Rechner folgendermaßen durch:
+Steps 3 &mdash; 6 can be executed on your machine as follows (requires a command line as it is part of Linux/MacOS)
 
-Erstellen einer lokale Kopie:
+Create local clone:
 
 ```
 $ git clone https://github.com/YOURUsername/openapc-de.git
 ```
 
-Neuen Ordner für ihre Institution hinzufügen:
+Add a new instituional folder:
 
 ```
 $ cd openapc-de/data
 $ mkdir YOURfolder
 ```
-Die `csv`-Tabelle(n) in den Ordner `YOURfolder` kopieren:
+Add your `csv`-table(s) and an optional README file to the folder:
 
 ```
 $ cp YOURdata.csv openapc-de/data
 ```
 
-Add/Commit durchführen und in GitHub hochladen:
+Add/commit the data and push it back to GitHub:
 
 ```
 $ git add openapc-de/data/YOURfolder/
@@ -91,10 +91,9 @@ $ git commit -m "APC fees paid at my Institution from 2012 until 2014"
 $ git push origin master
 ```
 
-Um die Dateien im letzten Schritt 7 in das OpenAPC-Ausgangsrepository hinzuzufügen, muss ein [Pull Request](https://help.github.com/articles/using-pull-requests) gestellt werden.
+Finally create a [pull request](https://help.github.com/articles/using-pull-requests) to make it possible for OpenAPC to include your new data.
 
-
-### GitHub-Workflow: Aktualisieren Ihrer Daten
+### GitHub workflow: Updating your data
 
 Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänzen, sind die folgenden Schritte nötig:
 
