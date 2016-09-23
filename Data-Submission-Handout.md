@@ -3,7 +3,7 @@
 
 * The data contains an academic institution's expenditures on a per-article basis for publishing in fee-based Open Access journals
 * The data should be made available in a machine-readable, platform independent format ([CSV](https://en.wikipedia.org/wiki/Comma-separated_values)).
-* The data is provided under an [Open-Data-Commons](http://opendatacommons.org/) license to ensure public access and reusability.
+* The data is provided under an [Open Data Commons](http://opendatacommons.org/) license to ensure public access and reusability.
 * A contact person is designated at the contributing institution.
 
 ## Data set
@@ -12,44 +12,44 @@ The data set is composed of the contributing institutions's distributed tables. 
 
 The data set is made available on [GitHub](https://github.com/).
 
-## Datenschema
+## Data schema
 
-Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
+Every schema field is represented by a table column and every article conforms to a single table row. 
 
-Eine Übersicht des Open-APC-Datenschemas ist [[hier|schema]] zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
+The OpenAPC data schema is described [[here|schema]]. [This contribution](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) from Leipzig University is an example of a table which conforms to the schema.
 
-### Pflichtfelder
+### Mandatory fields
 
-Folgende Variablen sind obligatorisch:
+These variables must be present in every contribution:
 
-`institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
+`institution` &mdash; Top-level organisation which covered the fee
 
-`period` &mdash; Jahr der Rechnungsbezahlung
+`period` &mdash; Year of APC payment
 
-`euro`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, die den Hauhalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
+`euro`  &mdash; The final amount that was paid in Euro, including VAT and all additional fees. The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions are encouraged to give details on such circumstances in a README file which can be added to their individual data folders (see below).
 
 `doi`  &mdash; Digital Object Identifier 
 
-`is_hybrid`  &mdash; Wurde der Artikel in einer subskriptionspflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
+`is_hybrid`  &mdash; Should be TRUE if the article was published in a subscription-based Journal ('hybrid journal'), FALSE if the journal was fully Open Access.
 
-### Optionale Felder
+### Optional fields
 
-Bei Veröffentlichungen, die über keine **keine DOI** verfügen, sind die folgenden optionalen Felder ebenfalls anzugeben. 
+If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
 
-`publisher` &mdash; Verlag
+`publisher` &mdash; The publisher
 
-`journal_full_title` &mdash; Titel der Zeitschrift
+`journal_full_title` &mdash; Title of the journal
 
-`issn` &mdash; International Standard Serial Numbers
+`issn` &mdash; International Standard Serial Number
 
-`url` &mdash; URL zum Artikel
+`url` &mdash; A URL linking to the article full text 
 
-## Einreichung
+## Submission
 
-Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stellen:
+There are two ways to provide OpenAPC with your data:
 
-1. Per Mail an `openapc at uni-bielefeld.de`
-2. Per Pull Request direkt auf GitHub. Dieser Vorgang wird im Folgenden genauer erläutert. 
+1. Sending a mail to `openapc at uni-bielefeld.de`
+2. Initiating a _pull request_ on GitHub. This process works as follows:
 
 ### GitHub-Workflow: Hinzufügen einer neuen Institution
 
