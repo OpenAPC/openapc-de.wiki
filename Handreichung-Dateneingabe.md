@@ -82,7 +82,7 @@ $ mkdir YOURfolder
 Die `csv`-Tabelle(n) in den Ordner `YOURfolder` kopieren:
 
 ```
-$ cp YOURdata.csv openapc-de/data
+$ cp YOURdata.csv openapc-de/data/YOURfolder
 ```
 
 Add/Commit durchführen und in GitHub hochladen:
