@@ -8,7 +8,7 @@
 
 ## Data set
 
-The complete OpenAPC data set is composed of all the contributing institutions's distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
+The complete OpenAPC data set is composed of all the contributing institutions' distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
 
 The data set is made available on [GitHub](https://github.com/).
 
