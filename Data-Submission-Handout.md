@@ -80,7 +80,7 @@ $ mkdir YOURfolder
 Add your `csv`-table(s) and an optional README file to the folder:
 
 ```
-$ cp YOURdata.csv openapc-de/data
+$ cp YOURdata.csv openapc-de/data/YOURfolder
 ```
 
 Add/commit the data and push it back to GitHub:
