@@ -109,27 +109,22 @@ After receiving your files (Either by pull request or by mail), OpenAPC will nor
 
 The enrichment process consists of the following steps:
 
-- Verlags- und Zeitschriftentitelansetzung, Hinzufügen von ISSN- und Lizenzinformationen (CrossRef)
-- Bestimmung von PMID und PMCID (Europe PubMed Central)
-- Abgleich mit dem Web of Science und Speicherung der Datenbankidentnummer `ut`
-- Abfrage, ob die Zeitschrift im DOAJ verzeichnet ist
-- Hinzufügen einer möglich Linking-ISSN 
+- Journal and publisher names, ISSNs and license information are imported from CrossRef
+- PMID and PMCID are imported from Europe PubMed Central
+- The article is looked up in Web of Science, if found, the WoS identifier `ut` is stored
+- The journal is looked up in the DOAJ
+- A possible Linking ISSN (ISSN-l) is added
 
-## Lizenz
+## License
 
-Derzeit findet folgende Lizenz Anwendung:
+At the moment the following license is applied to all OpenAPC data:
 
 > Datasets are made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual contents of the database are licensed under the Database Contents License: http://opendatacommons.org/licenses/dbcl/1.0/
 
-## Contributor
+## Contributors
 
-Alle Beiträgerinnen und Beiträger werden [namentlich](https://github.com/OpenAPC/openapc-de#contributors) genannt.
+All contributors to OpenAPC will be mentioned [by name](https://github.com/OpenAPC/openapc-de#contributors).
 
-## Nachnutzung
+## Reuse
 
-Neben der dynamisch aktualisierten Startseite des [GitHub-Repositorys](https://github.com/OpenAPC/openapc-de) (basierend auf [R Markdown](https://github.com/OpenAPC/openapc-de/blob/master/README.Rmd)) betreibt OpenAPC außerdem einen [OLAP-Server](http://olap.intact-project.org) zur zielgerichteten Datenabfrage sowie darauf aufbauend eine Website mit [Treemap-Visualisierungen](http://treemaps.intact-project.org/) der gesammelten APC-Daten.  
-
-Mögliche weitere Anwendungsfälle:
-
-- Standardisierte Reportingskripte mittels R
-- Sichtbarmachung mittels des [Europe PMC External Link Service](http://blog.europepmc.org/2013/07/new-europe-pmc-external-links-service.html)
+In addition to the dynamically generated [repository front page](https://github.com/OpenAPC/openapc-de) (based on [R Markdown](https://github.com/OpenAPC/openapc-de/blob/master/README.Rmd)) OpenAPC also operates an [OLAP server](http://olap.intact-project.org) for advanced data querying and a site providing [treemap visualisations](http://treemaps.intact-project.org/) of the OpenAPC data.
