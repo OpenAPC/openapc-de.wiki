@@ -2,7 +2,7 @@
 
 ### Dokumentation
 
-* [[Handreichung Dateneingabe|Handreichung-Dateneingabe]]
+* [[Handreichung Dateneingabe|Handreichung-Dateneingabe]] ([[english|Data-Submission-Handout]])
 * [[Mitmachen|Mitmachen]]
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
