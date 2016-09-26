@@ -8,7 +8,7 @@
 
 ## Data set
 
-The data set is composed of the contributing institutions's distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
+The complete OpenAPC data set is composed of all the contributing institutions's distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
 
 The data set is made available on [GitHub](https://github.com/).
 
@@ -48,14 +48,14 @@ If the article does **not have a DOI assigned**, these 4 fields have to be given
 
 There are two ways to provide OpenAPC with your data:
 
-1. Sending a mail to `openapc at uni-bielefeld.de`
-2. Initiating a _pull request_ on GitHub. This process works as follows:
+1. By sending a mail to `openapc at uni-bielefeld.de`
+2. By initiating a _pull request_ on GitHub. This process works as follows:
 
 ### GitHub workflow: Adding a new institution
 
 The following steps are required if an institution wants to add data for the first time:
 
-1. [Register](https://github.com/join) a user account on GitHub if you don't have one already
+1. [Register](https://github.com/join) a user account on GitHub (if you don't have one already)
 2. Create a [fork](https://help.github.com/articles/fork-a-repo) of the original OpenAPC repository
 3. Clone the fork on your local machine
 4. Create a new folder for your institution in the `data` directory
@@ -63,7 +63,7 @@ The following steps are required if an institution wants to add data for the fir
 6. Push your changes back to GitHub
 7. Create a pull request and wait for the OpenAPC maintainer to accept it.
 
-Steps 3 &mdash; 6 can be executed on your machine as follows (requires a command line as it is part of Linux/MacOS)
+Steps 3 &mdash; 6 can be executed on your machine as follows (requires a command line environment and a git client):
 
 Create local clone:
 
@@ -95,19 +95,19 @@ Finally create a [pull request](https://help.github.com/articles/using-pull-requ
 
 ### GitHub workflow: Updating your data
 
-Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänzen, sind die folgenden Schritte nötig:
+The following steps are required to add or update data:
 
-1. Lokales Repository auf den aktuellen Stand des Open-APC-Repository bringen (Details dazu [hier](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced))
-2. Daten im Ordner der eigenen Institution verändern
-4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
-5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+1. Sync your fork and your local repository to mirror the current state of the OpenAPC repository ([details](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced))
+2. Make changes to the content of your institutional data folder
+3. Add, commit and push your changes back to GitHub
+5. Create a pull request and wait for the OpenAPC maintainer to accept it.
 
 
-## Anreicherung
+## Enrichment
 
-Nach dem Pull Request (bzw. der Einreichung per Mail) werden die Daten vom OpenAPC-Projekt zunächst normalisiert und angereichert. Üblicherweise wird dazu zu jeder hochgeladenen CSV-Datei eine angereicherte Variante in ihrem Verzeichnis abgelegt, gekennzeichnet durch das Suffix `_enriched` im Dateinamen. Nach der Anreicherung werden die Daten in den OpenAPC-Datensatz aufgenommen, der anschließend eine neue Versionsnummer erhält.
+After receiving your files (Either by pull request or by mail), OpenAPC will normalise your data and enrich it. For every contributed data file an enriched version will be created and added to your data folder, usually marked by adding an `_enriched` suffix to the file name. The enriched data will then be integrated into the OpenAPC core data set, increasing its revision number. 
 
-Die Anreicherungsschritte umfassen:
+The enrichment process consists of the following steps:
 
 - Verlags- und Zeitschriftentitelansetzung, Hinzufügen von ISSN- und Lizenzinformationen (CrossRef)
 - Bestimmung von PMID und PMCID (Europe PubMed Central)
