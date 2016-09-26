@@ -71,7 +71,7 @@ Create local clone:
 $ git clone https://github.com/YOURUsername/openapc-de.git
 ```
 
-Add a new instituional folder:
+Add a new institutional folder:
 
 ```
 $ cd openapc-de/data
