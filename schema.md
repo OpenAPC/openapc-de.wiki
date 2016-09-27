@@ -15,7 +15,7 @@ Only the first 5 columns are mandatory in all cases. The 4 columns marked as opt
 | is_hybrid | is_hybrid | Has the article been published in a toll access journal?| none | mandatory |
 | publisher | publisher | Name of publication house that has charged the fee | CrossRef | optional |
 | journal_full_title | journal_full_title | Full name of periodical that contains the article | CrossRef | optional |
-| issn | issn | International Standard Serial Number. If more than one are available, collapse with `;` | CrossRef | optional |
+| issn | issn | International Standard Serial Number | CrossRef | optional |
 | issn_print | issn_print | International Standard Serial Number - print version | CrossRef | no |
 | issn_electronic | issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
 | issn_l | issn_l | Linking International Standard Serial Number | ISSN International Centre | no
