@@ -26,8 +26,8 @@ Ergänzungen bitte an openapc@uni-bielefeld.de
 
 #### Beiträge über das Vorhaben
 
-* Jahn N, Tullney M. A study of institutional spending on open access publication fees in Germany. PeerJ. 2016;4: e2323.<http://doi.org/10.7717/peerj.2323>
-* Jahn N, Tullney M. Neue Marktkonzentration? Eine Analyse der Open-Access-Kosten in Deutschland. Forschung & Lehre. 2016;23(10):886-887.<http://www.forschung-und-lehre.de/wordpress/?p=22067>
+* Jahn N, Tullney M. A study of institutional spending on open access publication fees in Germany. *PeerJ*. 2016;4: e2323.<http://doi.org/10.7717/peerj.2323>
+* Jahn N, Tullney M. Neue Marktkonzentration? Eine Analyse der Open-Access-Kosten in Deutschland. *Forschung & Lehre*. 2016;23(10):886-887.<http://www.forschung-und-lehre.de/wordpress/?p=22067>
 * [Marco Tullney: Transparenz für Kosten von Open-Access-Publikationen, TIBBlog, 27.08.2014](http://blogs.tib.eu/wp/tib/2014/08/27/transparenz-fuer-kosten-von-open-access-publikationen/)
 * [Marco Tullney: Zahlungen für Open-Access-Artikel aus dem Publikationsfonds veröffentlicht, TIBBlog, 15.09.2014
 ](http://blogs.tib.eu/wp/tib/2014/09/15/zahlungen-fuer-open-access-artikel-aus-dem-publikationsfonds-veroeffentlicht/)
