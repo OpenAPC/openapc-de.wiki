@@ -23,7 +23,7 @@ These tests are independent of other lines in the file:
 
 ### Interdependent tests
 These are consistency tests which check a line against all other lines.
-* (duplicate) Two entry may not share the same content in the **doi** column (except for NA)
+* (duplicate) Two entries may not share the same content in the **doi** column (except for NA)
 * (consistency*) If two entries share the same content in either the **issn**, **issn_print** or **issn_electronic** columns, the columns **publisher**, **journal_full_title**, **is_hybrid** and **issn_l** must also be identical.
 
 The tests marked with a (*) are not entirely accurate and will return false positives in some cases (a journal's  title, publisher or hybrid status is not always consistent over the course of time). In this case an ISSN can be whitelisted to skip some of those tests.
