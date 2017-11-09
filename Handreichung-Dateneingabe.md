@@ -12,6 +12,8 @@ Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrich
 
 Der Datensatz wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) oder dem [DOAJ](https://doaj.org) werden weitere Felder automatisch ausgefüllt.
 
+OpenAPC  erfasst  aus  Gründen  der  Einheitlichkeit  ausschließlich  APC-Gebühren, die für Zeitschriftenartikel entrichtet wurden. Andere Publikationstypen wie Konferenzbeiträge oder Buchkapitel werden nicht aufgenommen.
+
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht.
 
 ## Datenschema
@@ -28,7 +30,7 @@ Folgende Variablen sind obligatorisch:
 
 `period` &mdash; Jahr der Rechnungsbezahlung
 
-`euro`  &mdash; Rechnungsbetrag inklusive Rabatte und Steuern, der den Haushalt der bezahlenden Einrichtung belastet. Besondere Vereinbarungen mit Verlagen, etwa Vorauszahlmodelle mit Rabatten, werden im Datensatz nicht gesondert erfasst. Diese können aber in der Selbstdarstellung des Publikationsfonds in Form einer README als Teil der Datenbereitstellung erläutert werden
+`euro`  &mdash; Rechnungsbetrag, der den Haushalt der bezahlenden Einrichtung belastet.
 
 `doi`  &mdash; Digital Object Identifier 
 
@@ -45,6 +47,14 @@ Bei Veröffentlichungen, die über keine **keine DOI** verfügen, sind die folge
 `issn` &mdash; International Standard Serial Numbers
 
 `url` &mdash; URL zum Artikel
+
+## Zusammensetzung der gemeldeten Kosten
+
+Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete Betrag gemäß folgender Regeln zusammensetzen:
+* Alle gemeldeten APC-Kosten sind grundsätzlich als Nettobeträge aufzufassen, modifizierende Faktoren wie Steuern oder Rabatte sollten bereits eingerechnet sein. Diese Einflüsse werden im Datensatz nicht gesondert erfasst, können aber in der Selbstdarstellung der Institution in Form einer README als Teil der Datenbereitstellung näher erläutert werden ([Beispiel](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+* Das Nettoprinzip bezieht sich auschließlich auf die APC-Kosten selbst. Zusätzliche Kostenpunkte wie _submission fees_ oder _page/colour charges_ sollten nicht im gemeldeten Betrag enthalten sein.
+* Es werden nur solche Artikel aufgenommen, die dem "klassischen" APC-Modell entsprechen, d.h. OA-Publikation gegen direkte Zahlung eines Geldbetrags. Artikel aus alternativen Abrechnungsmodellen (z.B. RSC Vouchers/Offsetting-Verträge), bei denen ein Kostenbetrag lediglich a posteriori kalkuliert wurde, sollten keine Berücksichtigung finden.
+* Es sollten nur Artikel mit einem positiven APC-Betrag gemeldet werden, also keine "Freiartikel" mit einem Betrag von 0€, die beispielsweise im Rahmen von Rabatten, für Reviewtätigkeiten oder als Kompensation gewährt werden.
 
 ## Einreichung
 
