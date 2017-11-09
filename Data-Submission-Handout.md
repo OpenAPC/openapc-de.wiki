@@ -10,7 +10,9 @@
 
 The complete OpenAPC data set is composed of all the contributing institutions' distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
 
-The data set is made available on [GitHub](https://github.com/).
+To maintain comparability, OpenAPC only accepts APC expenditures paid for journal articles, other publication types like book chapters or conference proceedings are excluded from the data set.
+
+The data is made available on [GitHub](https://github.com/).
 
 ## Data schema
 
@@ -26,7 +28,7 @@ These variables must be present in every contribution:
 
 `period` &mdash; Year of APC payment
 
-`euro`  &mdash; The final amount that was paid in Euro, including VAT and all additional fees. The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions are encouraged to give details on such circumstances in a README file which can be added to their individual data folders (see below).
+`euro`  &mdash; The final amount that was paid in Euro, including VAT and all additional fees.
 
 `doi`  &mdash; Digital Object Identifier 
 
@@ -42,7 +44,17 @@ If the article does **not have a DOI assigned**, these 4 fields have to be given
 
 `issn` &mdash; International Standard Serial Number
 
-`url` &mdash; A URL linking to the article full text 
+`url` &mdash; A URL linking to the article full text
+
+## Definition of costs
+
+The amount reported in the `euro` field should be calclulated according to the following policy:
+* All reported publication fees are net values, modifiers like taxes or discounts should already be included. The OpenAPC dataset does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+* Only the APC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract oder paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
+* The article cost should not be zero. 
+
+As the field name implies, the currency of the reported amount should be Euro (€). If your institution's accounting is based on another currency you can either convert the values yourself (preferable) or add the denomination and leave the process to us. However, in this case results might be slightly inaccurate as we will have to work with average exchange rates for the reported period. If you have information on the exact date of payment for each article you might want to add this information to the `period` column (YYYY-MM-DD) instead of just the year so we can apply exchange rates on a daily basis.
 
 ## Submission
 
