@@ -28,7 +28,7 @@ These variables must be present in every contribution:
 
 `period` &mdash; Year of APC payment
 
-`euro`  &mdash; The final amount that was paid in Euro, including VAT and all additional fees.
+`euro`  &mdash; The final amount that was paid in Euro. See below for details on how to calculate this number.
 
 `doi`  &mdash; Digital Object Identifier 
 
