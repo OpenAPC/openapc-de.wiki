@@ -48,9 +48,11 @@ If the article does **not have a DOI assigned**, these 4 fields have to be given
 
 ## Definition of costs
 
-The amount reported in the `euro` field should be calclulated according to the following policy:
-* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. The OpenAPC dataset does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+The amount reported in the `euro` field should be calculated according to the following policy:
+* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. The OpenAPC data set does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+* There's one exception to this principle: If article costs were split between multiple institutions, only one of them should report the full sum to OpenAPC.
 * Only the APC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
 * Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract oder paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
 * The article cost should not be zero. 
 
