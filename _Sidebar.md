@@ -7,6 +7,7 @@
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
 * [[Datenschema (englisch)|schema]]
+* [[Diskussion: Daten aus DEAL-Verträgen|Mindestanforderungen-für-Daten-aus-Transformationsverträgen-(Diskussionsgrundlage)]]
 
 ### Technisches
 
