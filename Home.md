@@ -26,6 +26,7 @@ Ergänzungen bitte an openapc@uni-bielefeld.de
 
 #### Beiträge über das Vorhaben
 
+* Pieper, Dirk. (2019, June). The Impact of Springer Compact Agreements on OA Transformation from a Data Analysis Perspective. Zenodo. <http://doi.org/10.5281/zenodo.3259869>
 * Pieper D, Broschinski C. OpenAPC: a contribution to a transparent and reproducible monitoring of fee-based open access publishing across institutions and nations. Insights the UKSG journal. 2018;31. <https://doi.org/10.1629/uksg.439>
 * Jahn N, Tullney M. A study of institutional spending on open access publication fees in Germany. *PeerJ*. 2016;4: e2323. <https://doi.org/10.7717/peerj.2323>
 * Jahn N, Tullney M. Neue Marktkonzentration? Eine Analyse der Open-Access-Kosten in Deutschland. *Forschung & Lehre*. 2016;23(10):886-887.<http://www.forschung-und-lehre.de/wordpress/?p=22067>
