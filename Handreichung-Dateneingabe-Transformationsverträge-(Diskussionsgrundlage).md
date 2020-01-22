@@ -13,7 +13,7 @@ Dies steht im Einklang mit aktuellen Empfehlungen ([Expert Group to the European
 
 Der Datensatz für Transformationsverträge wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt  Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) oder dem [DOAJ](https://doaj.org/) werden weitere Felder automatisch ausgefüllt.
 
-Wie auf den [Open-Access-Tagen 2019](https://zenodo.org/record/3472208#.XihMkSNCe70)) diskutiert, werden die Daten aus den DEAL-Wiley-Hybridzeitschriften im Datensatz für Transformationsverträge verzeichnet, die Daten für DEAL-Wiley-Open-Access-Zeitschriften im OpenAPC-Kerndatensatz. Dies trägt dem Umstand Rechnung, dass APCs und PAR Fees unterschiedlich sind. Verbindendes Element ist jedoch, dass sie jeweils (Durchschnitts-) Kosten pro Artikel repräsentieren. 
+Wie auf den [Open-Access-Tagen 2019](https://zenodo.org/record/3472208#.XihMkSNCe70) diskutiert, werden die Daten aus den DEAL-Wiley-Hybridzeitschriften im Datensatz für Transformationsverträge verzeichnet, die Daten für DEAL-Wiley-Open-Access-Zeitschriften im OpenAPC-Kerndatensatz. Dies trägt dem Umstand Rechnung, dass APCs und PAR Fees unterschiedlich sind. Verbindendes Element ist jedoch, dass sie jeweils (Durchschnitts-) Kosten pro Artikel repräsentieren. 
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfügbar gemacht.
 
