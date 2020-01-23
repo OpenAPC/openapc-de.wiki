@@ -7,7 +7,7 @@
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
 * [[Datenschema (englisch)|schema]]
-* [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]]
+* [[Handreichung Dateneingabe Transformationsverträge | Handreichung-Dateneingabe-Transformationsverträge]]
 
 ### Technisches
 
