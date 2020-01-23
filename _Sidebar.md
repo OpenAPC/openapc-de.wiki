@@ -7,7 +7,7 @@
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
 * [[Datenschema (englisch)|schema]]
-* [[Handreichung Dateneingabe Transformationsverträge (Diskussionsgrundlage) | Handreichung Dateneingabe (Diskussionsgrundlage]]
+* [[Handreichung Dateneingabe Transformationsverträge (Diskussionsgrundlage) | Handreichung Dateneingabe (Diskussionsgrundlage)]]
 
 ### Technisches
 
