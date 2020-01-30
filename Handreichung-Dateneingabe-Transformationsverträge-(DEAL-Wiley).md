@@ -15,7 +15,7 @@ Der Datensatz für Transformationsverträge wird aus den verteilten Tabellen der
 
 Wie auf den [Open-Access-Tagen 2019](https://zenodo.org/record/3472208#.XihMkSNCe70) diskutiert, werden die Daten aus den DEAL-Wiley-Hybridzeitschriften im Datensatz für Transformationsverträge verzeichnet, die Daten für DEAL-Wiley-Open-Access-Zeitschriften im OpenAPC-Kerndatensatz. Dies trägt dem Umstand Rechnung, dass APCs und PAR Fees unterschiedlich sind. Verbindendes Element ist jedoch, dass sie jeweils (Durchschnitts-) Kosten pro Artikel repräsentieren. 
 
-Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfügbar gemacht.
+Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfügbar gemacht. Zusätzlich werden die institutionell gemeldeten Kostendaten für DEAL-Wiley-Open-Access-Zeitschriften und DEAL-Wiley-Hybrid-Zeitschriften zusammen in einer speziellen [treemap](https://treemaps.intact-project.org/apcdata/deal-wiley/) visualisiert. 
 
 ## Datenschema
 
