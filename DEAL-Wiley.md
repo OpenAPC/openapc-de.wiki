@@ -1,6 +1,6 @@
 ## Minimal requirements
 
-* The data contains an academic institution's expenditures on a per-article basis for publishing in fee-based Wiley journals
+* The data contains an academic institution's expenditures on a per-article basis for publishing in fee-based Wiley journals under the DEAL Wiley agreement
 * The data should be made available in a machine-readable, platform independent format ([CSV](https://en.wikipedia.org/wiki/Comma-separated_values)).
 * The data is provided under an [Open Data Commons](http://opendatacommons.org/) license to ensure public access and reusability.
 * A contact person is designated at the contributing institution.
@@ -39,7 +39,14 @@ The data schema for articles from transformation agreements corresponds to the w
 
 We assume that there will be no articles without a DOI in transformation agreements, so no additional data need be provided.
 
+### Composition of the costs reported under the DEAL Wiley transformation agreement
+In order to minimize the reporting volume, the data for articles in Wiley OA journals can be transferred to OpenAPC in a csv file or table or via GitHub at the usual times with the data from the Open Access publication funds. To ensure comparability, the amount reported in the field euro should also be composed according to the current OpenAPC rules for articles in Wiley-OA journals (gross amount for the article, no possible additional cost items, no 'free articles').
 
+The actual cost per article in Wiley Hybrid Journals (PAR fees) is calculated by the participating institutions. For this purpose, the prepayment amount based on the subscription expenditure is divided by the number of articles in Wiley-Hybrid-Magazines as shown by MPDL Services GmbH in the corresponding comparative calculation to calculate the average cost per article in Wiley-Hybrid-Magazines (e.g. sum of prepayment 2019 / number of articles in Wiley-Hybrid-Magazines with acceptance date in 2019). This information can also be transferred to OpenAPC together with the above data in a csv file or table or via GitHub. For data in DEAL Wiley Hybrid journals, the field is_hybrid must be set to TRUE so that this data is then automatically written to the data set for transformation contracts.
+
+Due to the different ratio of subscription expenditure to publication figures for each institution, different average costs per article in the data set for transformation contracts become transparent, thus creating the data basis for the discussion of cost distribution models at local and national level.
+
+If at a later date an institution participating in DEAL-Wiley makes voluntary additional payments to MPDL Services GmbH or MPDL Services GmbH arranges refunds at a later date, the average costs per article in Wiley hybrid magazines can be corrected subsequently.
 
 
 
