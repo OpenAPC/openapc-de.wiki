@@ -13,7 +13,7 @@ The data set for transformation agreements is compiled from the distributed tabl
 
 As discussed at the [Open Access Days 2019](https://zenodo.org/record/3472208#.XihMkSNCe70), the data from the DEAL Wiley hybrid journals will be recorded in the data set for transformative agreements, the data for DEAL Wiley Open Access journals in the original OpenAPC data set. This takes into account the fact that APCs and PAR fees are different. The connecting element, however, is that they each represent (average) costs per article.
 
-For visibility and re-use purposes, the data set is made available via GitHub.
+For visibility and re-use purposes, the data set is made available via GitHub. In addition, the institutionally reported cost data for DEAL Wiley OA journals and DEAL Wiley hybrid journals are visualized together in a special [treemap](https://treemaps.intact-project.org/apcdata/deal-wiley/). 
 
 ## Data schema
 
@@ -42,11 +42,11 @@ We assume that there will be no articles without a DOI in transformation agreeme
 ### Composition of the costs reported under the DEAL Wiley transformation agreement
 In order to minimize the reporting volume, the data for articles in Wiley OA journals can be transferred to OpenAPC in a csv file or table or via GitHub at the usual times with the data from the Open Access publication funds. To ensure comparability, the amount reported in the field euro should also be composed according to the current OpenAPC rules for articles in Wiley-OA journals (gross amount for the article, no possible additional cost items, no 'free articles').
 
-The actual cost per article in Wiley Hybrid Journals (PAR fees) is calculated by the participating institutions. For this purpose, the prepayment amount based on the subscription expenditure is divided by the number of articles in Wiley-Hybrid-Magazines as shown by MPDL Services GmbH in the corresponding comparative calculation to calculate the average cost per article in Wiley-Hybrid-Magazines (e.g. sum of prepayment 2019 / number of articles in Wiley-Hybrid-Magazines with acceptance date in 2019). This information can also be transferred to OpenAPC together with the above data in a csv file or table or via GitHub. For data in DEAL Wiley Hybrid journals, the field is_hybrid must be set to TRUE so that this data is then automatically written to the data set for transformation contracts.
+The actual cost per article in Wiley hybrid journals (PAR fees) is calculated by the participating institutions. For this purpose, the prepayment amount based on the subscription expenditure is divided by the number of articles in Wiley hybrid journals as shown by MPDL Services GmbH in the corresponding comparative calculation to calculate the average cost per article in Wiley Hybrid Journals (e.g. sum of prepayment 2019 / number of articles in Wiley Hybrid Journals with acceptance date in 2019). This information can also be transferred to OpenAPC together with the above data in a csv file or table or via GitHub. For data in DEAL Wiley Hybrid journals, the field is_hybrid must be set to TRUE so that this data is then automatically written to the data set for transformation contracts.
 
 Due to the different ratio of subscription expenditure to publication figures for each institution, different average costs per article in the data set for transformation contracts become transparent, thus creating the data basis for the discussion of cost distribution models at local and national level.
 
-If at a later date an institution participating in DEAL-Wiley makes voluntary additional payments to MPDL Services GmbH or MPDL Services GmbH arranges refunds at a later date, the average costs per article in Wiley hybrid magazines can be corrected subsequently.
+If at a later date an institution participating in DEAL Wiley makes voluntary additional payments to MPDL Services GmbH or MPDL Services GmbH arranges refunds at a later date, the average costs per article in Wiley hybrid magazines can be corrected subsequently.
 
 
 
