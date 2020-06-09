@@ -1,16 +1,27 @@
+## Preface
+
+OpenAPC is an Open Data project on Open Access publishing charges, and all data is provided by academic institutions or funders on a voluntary basis. If you are reading this handout because you are considering to contribute data on behalf of your institution for the first time, we would like to thank you in advance - our project could not exist without that kind of dedication! 
+Please take some time to familiarize yourself with the following guidelines. If anything is unclear, do not hesitate to ask (either via the Issue tracker or mail). And most important: Your contribution does not have to be perfect - we have a lot of experience and technical means to fix many issues on our side.
 
 ## Minimal requirements
 
-* The data contains an academic institution's expenditures on a per-article basis for publishing in fee-based Open Access journals
-* The data should be made available in a machine-readable, platform independent format ([CSV](https://en.wikipedia.org/wiki/Comma-separated_values)).
+* The data contains an academic institution's expenditures on Open Access publishing on a per-publication basis.
+* The data should be provided in a machine-readable, platform independent format ([CSV](https://en.wikipedia.org/wiki/Comma-separated_values)).
 * The data is provided under an [Open Data Commons](http://opendatacommons.org/) license to ensure public access and reusability.
 * A contact person is designated at the contributing institution.
 
-## Data set
+## Types of cost data
 
-The complete OpenAPC data set is composed of all the contributing institutions' distributed tables. Journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/) or the [DOAJ](https://doaj.org).
+OpenAPC collects cost data on OA publishing for the following publication types:
 
-To maintain comparability, OpenAPC only accepts APC expenditures paid for journal articles, other publication types like book chapters or conference proceedings are excluded from the data set.
+1. Journal articles (Article Processing Charges, APCs)
+2. Monographs/full books (Book Processing Charges, BPCs)
+ 
+OA charges for other publication types (like single book chapters or conference proceedings) are not collected at the moment.
+
+## Data sets
+
+OpenAPC maintains different data sets for all accepted publication types, they are composed of all the contributing institutions' distributed tables. Journal/book titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/), the [DOAJ](https://doaj.org) or the [DOAB](https://www.doabooks.org/).
 
 The data is made available on [GitHub](https://github.com/).
 
