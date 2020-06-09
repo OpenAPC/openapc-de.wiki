@@ -15,9 +15,9 @@ The following schemas describe the data sets aggregated by the OpenAPC initiativ
 
 This is the original data set OpenAPC started with. It collects cost data on Article Processing Charges (APCs) on a per-publication basis. It consists of 18 metadata fields, with 5 of them being mandatory when contributing data.
 
-### Mandatory and optional columns
+### Mandatory and backup columns
 
-Only the first 5 columns are mandatory in all cases. The 4 columns marked as optional are required **only** if at least one of the articles listed in a contributed table does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
+Only the first 5 columns are mandatory in all cases. The 4 columns marked as backup are required **only** if at least one of the articles listed in a contributed table does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
 
 |column    |description            | source | required? |
 |:--------------|:-----------------|:--------------------| :----|
@@ -26,9 +26,9 @@ Only the first 5 columns are mandatory in all cases. The 4 columns marked as opt
 | euro | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
 | doi | Digital Object Identifier | none | mandatory |
 | is_hybrid | Determines if the article has been published in a hybrid journal (TRUE) or in fully/Gold OA journal (FALSE)| none | mandatory |
-| publisher | Name of the publication house that has charged the fee | CrossRef | optional |
-| journal_full_title | Full name of periodical that contains the article | CrossRef | optional |
-| issn | International Standard Serial Number | CrossRef | optional |
+| publisher | Name of the publication house that has charged the fee | CrossRef | backup |
+| journal_full_title | Full name of periodical that contains the article | CrossRef | backup |
+| issn | International Standard Serial Number | CrossRef | backup |
 | issn_print | International Standard Serial Number - print version | CrossRef | no |
 | issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
 | issn_l  | Linking International Standard Serial Number | ISSN International Centre | no
@@ -37,8 +37,42 @@ Only the first 5 columns are mandatory in all cases. The 4 columns marked as opt
 | pmid  | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
 | pmcid | id for articles available in Europe PubMed Central full text collection | Europe PMC | no |
 | ut | Web of Science unique item id | Web of Science | no |
-| url | URL to article if no DOI is available | none | optional |  
+| url | URL to article if no DOI is available | none | backup |  
 | doaj | Indicates if the journal is indexed in the Directory of Open Access Journals (TRUE/FALSE) | DOAJ | no |
+
+## BPC data set
+
+* Publication type: Books/Monographs (no single chapters)
+* Cost data: per-publication, mandatory
+* [CSV file](https://github.com/OpenAPC/openapc-de/blob/master/data/bpc.csv)
+* [Treemap visualisation](https://treemaps.intact-project.org/apcdata/bpc/)
+
+This data set is the newest addition to OpenAPC and collects data on BPCs (Book Processing Charges). It consists of 13 fields, with 5 being mandatory.
+
+### Mandatory and backup columns
+
+The first 5 columns are **mandatory** in all cases. The *isbn* column is marked as **backup** and is required if the book does not have a DOI assigned. Since the usage of DOIs is usually not as widespread with books as it is with journal articles, we make two additional recommendations when contributing data:
+
+* The *book_title* column is marked **recommended**. It is not strictly necessary, but if you happen to have access to that kind of information in your data, it could be helpful to add it.
+* Books can have a variety of ISBNs, depending on the publication form (hardcover, softcover, PDF, epub...). If your data includes fields for more than one ISBN type, we recommend to include them all. It is not required to name the additional columns accordingly, some generic schema (isbn_1, isbn_2...) will do.
+
+
+
+|column    |description            | source | required? |
+|:--------------|:-----------------|:--------------------| :----|
+| institution  | Top-level organisation which covered the reported costs, e.g. "Bielefeld University" | none| mandatory |
+| period  | Year of BPC payment (YYYY) | none | mandatory |
+| euro | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
+| doi | Digital Object Identifier | none | mandatory |
+| backlist_oa | Was the book published OA in the first place (FALSE) or was it already part of a publisher's backlist and became OA retroactively (TRUE)? | none| mandatory|
+| publisher | Name of the publication house that has charged the fee | CrossRef | no |
+| book_title | Title of the monograph | CrossRef | recommended |
+| isbn | International Standard Book Number | CrossRef | backup |
+| isbn_print | International Standard Book Number - print version | CrossRef | no |
+| isbn_electronic | International Standard Book Number - electronic version | CrossRef | no |
+| license_ref | License under which the book has been published | CrossRef | no |
+| indexed_in_crossref | indicates if the work is registered with the DOI agency CrossRef (TRUE/FALSE)| CrossRef | no |
+| doab | Indicates if the book is listed in the Directory of Open Access Books (TRUE/FALSE) | DOAJ | no |
 
 ## Related Work
 
