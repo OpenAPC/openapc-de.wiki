@@ -1,43 +1,44 @@
-## Open APC schema
+# OpenAPC data schemas
 
-The schema provides guidance on how to contribute to the Open APC initiative. Every line describes a column in our dataset. Where input is not required, we automatically fetch and add the information, if available. Discontinued columns were removed from the dataset.
+The following schemas describe the data sets aggregated by the OpenAPC initiative. Each line conforms to a column in the according CSV file. At the moment, 3 data sets are maintained:
 
-## Mandatory and optional columns
+1. OpenAPC data set (for APCs on a per-publication basis)
+2. BPC data set (for BPCs on a per-publication basis)
+3. Transformative Agreements (TA) data set (for journal articles published under alternative payment models, like Springer Compact or the Wiley DEAL in Germany)
 
-Only the first 5 columns are mandatory in all cases. The 4 columns marked as optional are required **only** if at least one of the articles listed in your contribution does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
+## OpenAPC data set
 
-|column     |column_old  |description            | source | input_required |
-|:--------------|:---------|:-----------------|:--------------------| :----|
-| institution | Institution | Top-level organisation which covered the fee, e.g. Bielefeld University | none| mandatory |
-| period | Period | Year of APC payment (YYYY) | none | mandatory |
-| euro | EURO | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
-| doi | doi | Digital Object Identifier | none | mandatory |
-| is_hybrid | is_hybrid | Has the article been published in a toll access journal?| none | mandatory |
-| publisher | publisher | Name of publication house that has charged the fee | CrossRef | optional |
-| journal_full_title | journal_full_title | Full name of periodical that contains the article | CrossRef | optional |
-| issn | issn | International Standard Serial Number | CrossRef | optional |
-| issn_print | issn_print | International Standard Serial Number - print version | CrossRef | no |
-| issn_electronic | issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
-| issn_l | issn_l | Linking International Standard Serial Number | ISSN International Centre | no
-| license_ref | license_ref | License under which the research paper has been published | CrossRef | no |
-| indexed_in_crossref | indexed_in_CrossRef | checks if the contribution is registered with the DOI agency CrossRef | CrossRef | no |
-| pmid | pmid | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
-| pmcid | pmcid | id for articles available in Europe PubMed Central full text collection | Europe PMC | no |
-| ut | wos_ut | Web of Science unique item id | Web of Science | no |
-| url | -- | URL to article if no DOI is available | none | optional |  
-| doaj | DOAJ | Is the journal indexed in the Directory of Open Access Journals (DOAJ) ? | DOAJ | no |
-| -- | base_url | Base URL of repository or CRIS that stores additional metadata | | discontinued |
-| -- | repo_id | ID of the institutional metadata record | | discontinued |
+* Publication type: Journal articles
+* Cost data: per-publication, mandatory
+* [CSV file](https://github.com/OpenAPC/openapc-de/blob/master/data/apc_de.csv)
+* [Treemap visualisation](https://treemaps.intact-project.org/apcdata/openapc/)
 
+This is the original data set OpenAPC started with. It collects cost data on Article Processing Charges (APCs) on a per-publication basis. It consists of 18 metadata fields, with 5 of them being mandatory when contributing data.
 
-## Suggesting new metadata fields
+### Mandatory and optional columns
 
-To suggest new metadata fields, please use the [Open APC issue tracker](https://github.com/openapc/openapc-de/issues).
+Only the first 5 columns are mandatory in all cases. The 4 columns marked as optional are required **only** if at least one of the articles listed in a contributed table does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
 
-## Column naming conventions
-
-- lower case
-- use underscore to seperate words
+|column    |description            | source | required? |
+|:--------------|:-----------------|:--------------------| :----|
+| institution  | Top-level organisation which covered the reported costs, e.g. "Bielefeld University" | none| mandatory |
+| period  | Year of APC payment (YYYY) | none | mandatory |
+| euro | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
+| doi | Digital Object Identifier | none | mandatory |
+| is_hybrid | Determines if the article has been published in a hybrid journal (TRUE) or in fully/Gold OA journal (FALSE)| none | mandatory |
+| publisher | Name of the publication house that has charged the fee | CrossRef | optional |
+| journal_full_title | Full name of periodical that contains the article | CrossRef | optional |
+| issn | International Standard Serial Number | CrossRef | optional |
+| issn_print | International Standard Serial Number - print version | CrossRef | no |
+| issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
+| issn_l  | Linking International Standard Serial Number | ISSN International Centre | no
+| license_ref | License under which the article has been published | CrossRef | no |
+| indexed_in_crossref | indicates if the contribution is registered with the DOI agency CrossRef (TRUE/FALSE)| CrossRef | no |
+| pmid  | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
+| pmcid | id for articles available in Europe PubMed Central full text collection | Europe PMC | no |
+| ut | Web of Science unique item id | Web of Science | no |
+| url | URL to article if no DOI is available | none | optional |  
+| doaj | Indicates if the journal is indexed in the Directory of Open Access Journals (TRUE/FALSE) | DOAJ | no |
 
 ## Related Work
 
