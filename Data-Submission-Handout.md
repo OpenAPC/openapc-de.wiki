@@ -21,51 +21,30 @@ OA charges for other publication types (like single book chapters or conference 
 
 ## Data sets
 
-OpenAPC maintains different data sets for all accepted publication types, they are composed of all the contributing institutions' distributed tables. Journal/book titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/), the [DOAJ](https://doaj.org) or the [DOAB](https://www.doabooks.org/).
+OpenAPC maintains different data sets for accepted publication types, they are composed of all the contributing institutions' distributed tables. Journal/book titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/), the [DOAJ](https://doaj.org) or the [DOAB](https://www.doabooks.org/).
 
 The data is made available on [GitHub](https://github.com/).
 
 ## Data schema
 
-Every schema field is represented by a table column and every article conforms to a single table row. 
+Your submitted CSV file should conform to a certain data schema to ensure it provides all the information we need. Every schema field is represented by a table column and every publication record conforms to a table row. The schema to use depends on the type of cost data you plan to submit:
 
-The OpenAPC data schema is described [[here|schema]]. [This contribution](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) from Leipzig University is an example of a table which conforms to the schema.
+* [Data schema for articles (APCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#openapc-data-set)
+* [Data schema for books (BPCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set)
 
-### Mandatory fields
+If you want to provide cost data on both publication types, we recommend to submit two different tables.
 
-These variables must be present in every contribution:
-
-`institution` &mdash; Top-level organisation which covered the fee
-
-`period` &mdash; Year of APC payment
-
-`euro`  &mdash; The final amount that was paid in Euro. See below for details on how to calculate this number.
-
-`doi`  &mdash; Digital Object Identifier 
-
-`is_hybrid`  &mdash; Should be TRUE if the article was published in a subscription-based Journal ('hybrid journal'), FALSE if the journal was fully Open Access.
-
-### Optional fields
-
-If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
-
-`publisher` &mdash; The publisher
-
-`journal_full_title` &mdash; Title of the journal
-
-`issn` &mdash; International Standard Serial Number
-
-`url` &mdash; A URL linking to the article full text
+[This contribution](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) from Leipzig University is an example of a table which conforms to the schema.
 
 ## Definition of costs
 
 The amount reported in the `euro` field should be calculated according to the following policy:
-* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. The OpenAPC data set does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
-* There's one exception to this principle: If article costs were split between multiple institutions, only one of them should report the full sum to OpenAPC.
-* Only the APC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* All reported publication fees are gross values, modifiers like taxes or discounts should always be included into the amount. Except for the mandatory `backlist_oa` field in the BPC data set, OpenAPC does not explicitly track special circumstances which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+* Only the APC/BPC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* If costs for a publication were split between multiple institutions, only one of them should report the full amount to OpenAPC.
 * Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
 * Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract oder paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
-* The article cost should not be zero. 
+* The cost should not be zero. 
 
 As the field name implies, the currency of the reported amount should be Euro (€). If your institution's accounting is based on another currency you can either convert the values yourself (preferable) or add the denomination and leave the process to us. However, in this case results might be slightly inaccurate as we will have to work with average exchange rates for the reported period. If you have information on the exact date of payment for each article you might want to add this information to the `period` column (YYYY-MM-DD) instead of just the year so we can apply exchange rates on a daily basis.
 
