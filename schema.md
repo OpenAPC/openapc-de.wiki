@@ -17,7 +17,7 @@ This is the original data set OpenAPC started with. It collects cost data on Art
 
 ### Mandatory and backup columns
 
-Only the first 5 columns are mandatory in all cases. The 4 columns marked as backup are required **only** if at least one of the articles listed in a contributed table does not have a DOI assigned. In that case, the articles in question have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
+Only the first 5 columns are **mandatory** in all cases. The 4 columns marked as **backup** are required only if at least one of the articles in a contributed table does not have a DOI assigned. In that case, the DOI-less articles (and only those) have to provide these 4 data fields as additional information ([Example](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)). 
 
 |column    |description            | source | required? |
 |:--------------|:-----------------|:--------------------| :----|
@@ -51,10 +51,10 @@ This data set is the newest addition to OpenAPC and collects data on BPCs (Book 
 
 ### Mandatory and backup columns
 
-The first 5 columns are **mandatory** in all cases. The *isbn* column is marked as **backup** and is required if the book does not have a DOI assigned. Since the usage of DOIs is usually not as widespread with books as it is with journal articles, we make two additional recommendations when contributing data:
+The first 5 columns are **mandatory** in all cases. The *isbn* column is marked as **backup** and is required if the book does not have a DOI assigned. Since the usage of DOIs is not as widespread with books as it is with journal articles, we make two additional recommendations when contributing data:
 
-* The *book_title* column is marked **recommended**. It is not strictly necessary, but if you happen to have access to that kind of information in your data, it could be helpful to add it.
-* Books can have a variety of ISBNs, depending on the publication form (hardcover, softcover, PDF, epub...). If your data includes fields for more than one ISBN type, we recommend to include them all. It is not required to name the additional columns accordingly, some generic schema (isbn_1, isbn_2...) will do.
+* The *book_title* column is marked **recommended**. It is not strictly necessary, but if you happen to have access to that kind of information, it could be helpful to add it to the table.
+* Books can have a variety of ISBNs, depending on the publication form (hardcover, softcover, PDF, epub...). If your original data provides fields for more than one ISBN type, we recommend to include them all. It is not required to name the additional columns accordingly, some generic schema (isbn_1, isbn_2...) will do.
 
 
 
@@ -73,6 +73,41 @@ The first 5 columns are **mandatory** in all cases. The *isbn* column is marked 
 | license_ref | License under which the book has been published | CrossRef | no |
 | indexed_in_crossref | indicates if the work is registered with the DOI agency CrossRef (TRUE/FALSE)| CrossRef | no |
 | doab | Indicates if the book is listed in the Directory of Open Access Books (TRUE/FALSE) | DOAJ | no |
+
+## Transformative Agreements data set
+
+* Publication type: Journal articles
+* Cost data: No (per-publication optional in some cases, see below)
+* [CSV file](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv)
+* [Treemap visualisation](https://treemaps.intact-project.org/apcdata/transformative-agreements/)
+
+The Transformative Agreements (TA) data set contains metadata on OA journal articles which were not paid for with APCs, but published under transformative agreements instead. These kind of contracts are concluded with publishers and usually involve larger bodies like research organisations (e.g. Max Planck Society) or national consortia (Springer Compact agreements) as contract partners. Cost and payment modalities can differ a lot and are usually results of individual negotiations, which means that it is often difficult to assign a per-publication price tag. Consequently, most records in the data set do not include cost information and the *euro* field is not mandatory.
+
+### Mandatory and backup columns
+
+The TA data set consists of 19 fields and is very similar to the OpenAPC data set. It contains an additional column *agreement* denoting the name of the contract the article was published under. DOI registration is an accepted standard for TA articles, thus the "backup" rules of the OpenAPC data set do not apply here.
+
+|column    |description            | source | required? |
+|:--------------|:-----------------|:--------------------| :----|
+| institution  | Top-level organisation the article author is affiliated with | none| mandatory |
+| period  | Year of payment (YYYY) | none | mandatory |
+| euro | Article cost, usually calculated in hindsight on an agreed formula | none | no |
+| doi | Digital Object Identifier | none | mandatory |
+| is_hybrid | Determines if the article has been published in a hybrid journal (TRUE) or in fully/Gold OA journal (FALSE)| none | mandatory |
+| publisher | Name of the publisher the TA was concluded with | CrossRef | no |
+| journal_full_title | Full name of periodical that contains the article | CrossRef | no |
+| issn | International Standard Serial Number | CrossRef | no |
+| issn_print | International Standard Serial Number - print version | CrossRef | no |
+| issn_electronic | International Standard Serial Number - electronic version | CrossRef | no |
+| issn_l  | Linking International Standard Serial Number | ISSN International Centre | no
+| license_ref | License under which the article has been published | CrossRef | no |
+| indexed_in_crossref | indicates if the contribution is registered with the DOI agency CrossRef (TRUE/FALSE)| CrossRef | no |
+| pmid  | id for metadata records indexed in Europe Pubmed Central (Europe PMC) | Europe PMC | no |
+| pmcid | id for articles available in Europe PubMed Central full text collection | Europe PMC | no |
+| ut | Web of Science unique item id | Web of Science | no |
+| url | URL to article if no DOI is available (not used) | none | no |  
+| doaj | Indicates if the journal is indexed in the Directory of Open Access Journals (TRUE/FALSE) | DOAJ | no |
+| agreement | Name of the transformative agreement the article was published under | none | no
 
 ## Related Work
 
