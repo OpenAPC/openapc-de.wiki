@@ -34,7 +34,7 @@ Your submitted CSV file should conform to a certain data schema to ensure it pro
 
 If you want to provide cost data on both publication types, we recommend to submit two different tables.
 
-[This contribution](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) from Leipzig University is an example of a table which conforms to the schema.
+[This contribution](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) from Leipzig University is an example of a table which conforms to the data schema for articles.
 
 ## Definition of costs
 
