@@ -19,7 +19,7 @@ Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfü
 
 ## Datenschema
 
-Das Datenschema für Artikel aus Transformationsverträgen entspricht dem bekannten OpenAPC-Datenschema. Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
+Das Datenschema für Artikel aus Transformationsverträgen entspricht weitestgehend dem bekannten OpenAPC-Datenschema. Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
 
 Eine Übersicht des Open-APC-Datenschemas ist [hier](https://github.com/OpenAPC/openapc-de/wiki/schema#openapc-data-set) zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
 
@@ -39,15 +39,21 @@ Folgende Variablen sind obligatorisch:
 
 ### Optionale Felder
 
-Wir gehen davon aus, dass es im Rahmen von Transformationsverträgen keine Artikel ohne DOI geben wird, daher müssen keine zusätzlichen Daten angegeben werden.
+`opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der Wiley-Einzelnachweisrechnung handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden.
 
 ## Zusammensetzung der gemeldeten Kosten aus dem DEAL-Wiley-Transformationsvertrag
 
-Um das Meldeaufkommen zu minimieren, können die **Daten für die Artikel in Wiley-OA-Zeitschriften** mit den Daten aus den Open-Access-Publikationsfonds zu den üblichen Zeiten an OpenAPC in einer csv- Datei bzw. Tabelle oder via GitHub übermittelt werden. Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete Betrag auch für Artikel in Wiley-OA-Zeitschriften gemäß den bisherigen OpenAPC-Regeln zusammensetzen (Bruttobetrag für den Artikel, keine eventuellen zusätzlichen Kostenpunkte, keine „Freiartikel“).
+### Gold OA
 
-Die **Kosten pro Artikel in Wiley-Hybrid-Zeitschriften** (PAR Fees) wird von den teilnehmenden Einrichtungen kalkulatorisch ermittelt. Dazu wird die an den Subskriptionsausgaben orientierte Vorauszahlungsumme durch die von der MPDL Services GmbH in der entsprechenden Vergleichsrechnung ausgewiesenen Artikelanzahl in Wiley-Hybrid-Zeitschriften geteilt, um die durchschnittlichen Kosten pro Artikel in Wiley-Hybrid-Zeitschriften zu berechnen (Summe der jährlichen Vorausszahlung / Anzahl der Artikel in Wiley-Hybrid-Zeitschriften mit acceptance date in dem Jahr). Auch diese Informationen können zusammen mit den o.g. Daten in einer csv- Datei bzw. Tabelle oder via GitHub an OpenAPC übermittelt. Für die Daten in DEAL-Wiley-Hybrid-Zeitschriften ist das Feld `is_hybrid` auf TRUE zu setzen, so dass diese Daten dann automatisch in den Datensatz für Transformationsverträge geschrieben werden.
+Um das Meldeaufkommen zu minimieren, können die **Daten für die Artikel in Wiley-OA-Zeitschriften** mit den Daten aus den Open-Access-Publikationsfonds zu den üblichen Zeiten an OpenAPC in einer csv- Datei bzw. Excel-Tabelle oder via GitHub übermittelt werden. Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete Betrag auch für Artikel in Wiley-OA-Zeitschriften gemäß den bisherigen OpenAPC-Regeln zusammensetzen (Bruttobetrag für den Artikel, keine eventuellen zusätzlichen Kostenpunkte, keine „Freiartikel“).
 
-Bei der Kalkulation ist zu beachten, dass der DEAL-Vertrag ein **Opt Out** für Open Access vorsieht, d.h. Autor_innen können sich dafür entscheiden, Veröffentlichungen in hybriden Wiley-Zeitschriften nicht OA zu stellen. Diese Artikel werden in der Folge nicht im Wiley-Dashboard angezeigt, fließen aber dennoch in die Berechnung der PAR Fees mit ein. Es empfiehlt sich daher, bei der Meldung **nicht auf die Daten des Dashboard** zurückzugreifen, sondern zunächst abzuwarten, bis die Vergleichsrechnungen der MDPL Services GmbH vorliegen, wo auch die entsprechenden Opt-Out-Artikel inkludiert sein sollten. Einrichtungen, die ihre DEAL-Daten bereits auf Grundlage des Dashboard an OpenAPC gemeldet haben, können gerne zu einem späteren Zeitpunkt eine entsprechende Korrekturmeldung nachreichen.
+### Hybrid OA
+
+Die Kosten pro Artikel in Wiley-Hybrid-Zeitschriften (PAR Fees) werden von den teilnehmenden Einrichtungen kalkulatorisch ermittelt. Dazu wird die an den Subskriptionsausgaben orientierte Vorauszahlungsumme durch die Artikelanzahl in Wiley-Hybrid-Zeitschriften geteilt, um die durchschnittlichen Kosten pro Artikel in Wiley-Hybrid-Zeitschriften zu berechnen (Summe der jährlichen Vorausszahlung / Anzahl der Artikel in Wiley-Hybrid-Zeitschriften mit acceptance date im entsprechenden Jahr). Für die Daten in DEAL-Wiley-Hybrid-Zeitschriften ist das Feld `is_hybrid` auf TRUE zu setzen.
+
+Bei der Kalkulation ist zu beachten, dass der DEAL-Vertrag ein _Opt Out_ für Open Access vorsieht, d.h. Autor_innen können sich dafür entscheiden, Veröffentlichungen in hybriden Wiley-Zeitschriften nicht OA zu stellen. **Diese Artikel werden nicht im Wiley-Dashboard angezeigt, fließen aber dennoch in die Berechnung der PAR Fees mit ein!** Für die Meldung sollte daher nicht auf die Daten des Dashboards zurückgegriffen werden. Maßgeblich sind stattdessen die Vergleichsrechnungen der MDPL Services GmbH ("Publikationsanzahlbasierte Abrechung"), die ab Oktober 2020 erstmals an die Einrichtungen versendet wurden und auch die entsprechenden Opt-Out-Artikel auflisten. Diese Artikel sollten bei der Meldung an OpenAPC explizit gekennzeichnet werden, entweder durch Einfügen eines zusätzlichen Felds `opt_out` (siehe oben) oder durch Meldung der Opt-In/Opt-Out-Artikel in zwei getrennten Tabellen. 
+
+Einrichtungen, die ihre DEAL-Daten im Jahresverlauf 2020 bereits auf Grundlage des Dashboard an OpenAPC gemeldet haben, sollten nach Möglichkeit eine Korrekturmeldung nach dem oben beschriebenen Schema vornehmen.
 
 Das Jahr 2019 stellt insofern eine Sondersituation dar, da die Vorauszahlung zur DEAL-Teilnahme an den Subskriptionsausgaben für das **gesamte Jahr** orientiert war, die Möglichkeit des Publizierens in Wiley-Hybrid-Zeitschriften aber erst ab der **zweiten Jahreshälfte** 2019 möglich war. Im Einklang mit Appendix E des [DEAL-Wiley-Vertrags](https://doi.org/10.17617/2.3027595), der für die erste Jahreshälfte 2019 die Zahlung einer **interim read fee** vorsieht, und um die Vergleichbarkeit der kalkulierten Durchschnittkosten pro Artikel mit den Folgejahren 2020 und 2021 zu gewährleisten, melden die teilnehmenden Einrichtungen für 2019 zwar die gesamte Vorauszahlungssumme, diese wird aber zentral von OpenAPC für die Darstellung der durchschnittlichen Artikelkosten in 2019 halbiert.    
 
