@@ -1,3 +1,8 @@
+## Einleitung
+
+Im Vergleich zu APCs in Open-Access- sowie in Hybrid-Zeitschriften gibt es für Kosten, die für Artikel im Rahmen von Transformationsverträgen anfallen, noch keine etablierten Melderoutinen. OpenAPC hat im Rahmen des INTACT-Projekts für Daten aus Transformationsverträgen bereits einen zusätzlichen [Datensatz](https://github.com/OpenAPC/openapc-de/tree/master/data/transformative_agreements) geschaffen ([Visualisierung](https://treemaps.intact-project.org/apcdata/transformative-agreements/)), allerdings beinhalten bislang nur wenige vom FWF gemeldete Daten Kosteninformationen. Im Zuge der letzten Förderphase durch das BMBF hat OpenAPC ab 2020 damit begonnen, Artikel aus Transformationsverträgen mit Kosteninformationen pro Artikel und teilnehmender Institution zu verzeichnen.
+Dies steht im Einklang mit aktuellen Empfehlungen ([Expert Group to the European Commission](https://doi.org/10.2777/836532), [European University Association](https://eua.eu/component/attachments/attachments.html?id=358), [Coalition S / Plan S](https://www.coalition-s.org/principles-and-implementation/)), die die Notwendigkeit von Kostentransparenz auch in Transformationsverträgen betonen. Zudem sind Kostendaten für die Transformation von Erwerbungsbudgets und die Entwicklung von Kostenverteilungsmodellen auf lokaler und nationaler Ebene relevant. Mit dem DEAL-Wiley-Abschluss liegt erstmals ein flächendeckender Transformationsvertrag in Deutschland vor.
+
 
 ## Mindestanforderung
 
@@ -6,22 +11,17 @@
 * Es ist sichergestellt, dass die Daten unter einer [Open-Data-Commons](http://opendatacommons.org/)-Lizenz öffentlich verfügbar und nachnutzbar sind.
 * Eine Ansprechpartnerin oder ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
 
-## Datensatz
-
-Im Vergleich zu APCs in Open-Access- sowie in Hybrid-Zeitschriften gibt es für Kosten, die für Artikel im Rahmen von Transformationsverträgen anfallen, noch keine etablierten Melderoutinen. OpenAPC hat im Rahmen des INTACT-Projekts für Daten aus Transformationsverträgen bereits einen zusätzlichen [Datensatz](https://github.com/OpenAPC/openapc-de/tree/master/data/transformative_agreements) geschaffen ([Visualisierung](https://treemaps.intact-project.org/apcdata/transformative-agreements/)), allerdings beinhalten bislang nur wenige vom FWF gemeldete Daten Kosteninformationen. Im Zuge der aktuellen Förderphase durch das BMBF beabsichtigt OpenAPC, ab 2020 Artikel aus Transformationsverträgen mit Kosteninformationen pro Artikel und teilnehmender Institution zu verzeichnen.
-Dies steht im Einklang mit aktuellen Empfehlungen ([Expert Group to the European Commission](https://doi.org/10.2777/836532), [European University Association](https://eua.eu/component/attachments/attachments.html?id=358), [Coalition S / Plan S](https://www.coalition-s.org/principles-and-implementation/)), die die Notwendigkeit von Kostentransparenz auch in Transformationsverträgen betonen. Zudem sind Kostendaten für die Transformation von Erwerbungsbudgets und die Entwicklung von Kostenverteilungsmodellen auf lokaler und nationaler Ebene relevant. Mit dem DEAL-Wiley-Abschluss liegt erstmals ein flächendeckender Transformationsvertrag in Deutschland vor.
-
 Der Datensatz für Transformationsverträge wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt, da die MPDL Services GmbH die an DEAL teilnehmenden Einrichtungen bislang nicht durch eine zentrale Datenlieferung unterstützen will. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) oder dem [DOAJ](https://doaj.org/) werden weitere Felder automatisch ausgefüllt.
 
-Wie auf den [Open-Access-Tagen 2019](https://zenodo.org/record/3472208#.XihMkSNCe70) diskutiert, werden die Daten aus den DEAL-Wiley-Hybridzeitschriften im Datensatz für Transformationsverträge verzeichnet, die Daten für DEAL-Wiley-Open-Access-Zeitschriften im OpenAPC-Kerndatensatz. Dies trägt dem Umstand Rechnung, dass APCs und PAR Fees unterschiedlich sind. Verbindendes Element ist jedoch, dass sie jeweils (Durchschnitts-) Kosten pro Artikel repräsentieren. 
+Wie auf den [Open-Access-Tagen 2019](https://doi.org/10.5281/zenodo.3472207) diskutiert, werden die Daten aus den DEAL-Wiley-Hybridzeitschriften im Datensatz für Transformationsverträge verzeichnet, die Daten für DEAL-Wiley-Open-Access-Zeitschriften im OpenAPC-Kerndatensatz. Dies trägt dem Umstand Rechnung, dass APCs und PAR Fees unterschiedlich sind. Verbindendes Element ist jedoch, dass sie jeweils (Durchschnitts-) Kosten pro Artikel repräsentieren. 
 
-Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfügbar gemacht. Zusätzlich werden die institutionell gemeldeten Kostendaten für DEAL-Wiley-Open-Access-Zeitschriften und DEAL-Wiley-Hybrid-Zeitschriften zusammen in einer speziellen [treemap](https://treemaps.intact-project.org/apcdata/deal-wiley/) visualisiert. 
+Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über GitHub verfügbar gemacht. Zusätzlich werden die institutionell gemeldeten Kostendaten für DEAL-Wiley-Open-Access-Zeitschriften und DEAL-Wiley-Hybrid-Zeitschriften zusammen in einer speziellen [Treemap](https://treemaps.intact-project.org/apcdata/deal-wiley/) visualisiert. 
 
 ## Datenschema
 
 Das Datenschema für Artikel aus Transformationsverträgen entspricht dem bekannten OpenAPC-Datenschema. Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
 
-Eine Übersicht des Open-APC-Datenschemas ist [hier](https://github.com/OpenAPC/openapc-de/wiki/schema) zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
+Eine Übersicht des Open-APC-Datenschemas ist [hier](https://github.com/OpenAPC/openapc-de/wiki/schema#openapc-data-set) zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
 
 ### Pflichtfelder
 
