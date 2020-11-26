@@ -53,6 +53,22 @@ Die Kosten pro Artikel in Wiley-Hybrid-Zeitschriften (PAR Fees) werden von den t
 
 Bei der Kalkulation ist zu beachten, dass der DEAL-Vertrag ein _Opt Out_ für Open Access vorsieht, d.h. Autor_innen können sich dafür entscheiden, Veröffentlichungen in hybriden Wiley-Zeitschriften nicht OA zu stellen. **Diese Artikel werden nicht im Wiley-Dashboard angezeigt, fließen aber dennoch in die Berechnung der PAR Fees mit ein!** Für die Meldung sollte daher nicht auf die Daten des Dashboards zurückgegriffen werden. Maßgeblich sind stattdessen die Vergleichsrechnungen der MDPL Services GmbH ("Publikationsanzahlbasierte Abrechung"), die ab Oktober 2020 erstmals an die Einrichtungen versendet wurden und auch die entsprechenden Opt-Out-Artikel auflisten. Diese Artikel sollten bei der Meldung an OpenAPC explizit gekennzeichnet werden, entweder durch Einfügen eines zusätzlichen Felds `opt_out` (siehe oben) oder durch Meldung der Opt-In/Opt-Out-Artikel in zwei getrennten Tabellen. 
 
+***
+**Beispielrechnung**
+
+Eine Einrichtung hat für ein gegebenes Jahr eine Vorauszahlung von 150.000€* an Wiley geleistet.
+Gemäß der an der MPDL-Vergleichsrechnung ("Publikationsanzahlbasierte Abrechnung") angehängten Excel-Tabelle ergibt sich, dass an dieser Einrichtung im Berechnungszeitraum 20 Artikel OA ("Opt-In Einzelnachweis") und 5 Artikel non-OA ("Opt-Out Einzelnachweis") in hybriden Zeitschriften publiziert wurden.  
+Die kalkulatorische _Equivalent APC_ ergibt sich nun folgendermaßen:
+
+150.000€ / (20 + 5) = 6.000€
+
+Die Einrichtung annotiert im Folgenden alle Artikel (Opt-In und Opt-Out) mit den errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
+
+*Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit 1,19 multipliziert werden!
+
+***
+
+
 Einrichtungen, die ihre DEAL-Daten im Jahresverlauf 2020 bereits auf Grundlage des Dashboards an OpenAPC gemeldet haben, sollten nach Möglichkeit eine Korrekturmeldung nach dem oben beschriebenen Schema vornehmen.
 
 Das Jahr 2019 stellt insofern eine Sondersituation dar, da die Vorauszahlung zur DEAL-Teilnahme an den Subskriptionsausgaben für das **gesamte Jahr** orientiert war, die Möglichkeit des Publizierens in Wiley-Hybrid-Zeitschriften aber erst ab der **zweiten Jahreshälfte** 2019 möglich war. Im Einklang mit Appendix E des [DEAL-Wiley-Vertrags](https://doi.org/10.17617/2.3027595), der für die erste Jahreshälfte 2019 die Zahlung einer **interim read fee** vorsieht, und um die Vergleichbarkeit der kalkulierten Durchschnittkosten pro Artikel mit den Folgejahren 2020 und 2021 zu gewährleisten, melden die teilnehmenden Einrichtungen für 2019 zwar die gesamte Vorauszahlungssumme, diese wird aber zentral von OpenAPC für die Darstellung der durchschnittlichen Artikelkosten in 2019 halbiert.    
