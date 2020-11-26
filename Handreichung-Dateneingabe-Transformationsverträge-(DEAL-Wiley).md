@@ -62,7 +62,7 @@ Die kalkulatorische _Equivalent APC_ ergibt sich nun folgendermaßen:
 
 150.000€ / (20 + 5) = 6.000€
 
-Die Einrichtung annotiert im Folgenden alle Artikel (Opt-In und Opt-Out) mit den errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
+Die Einrichtung annotiert im Folgenden alle Artikel (Opt-In und Opt-Out) mit dem errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
 
 *Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit 1,19 multipliziert werden!
 
