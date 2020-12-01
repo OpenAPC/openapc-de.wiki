@@ -31,7 +31,7 @@ Folgende Variablen sind obligatorisch:
 
 `period` &mdash; Jahr der Rechnungsbezahlung
 
-`euro`  &mdash; Rechnungsbetrag, der den Haushalt der bezahlenden Einrichtung belastet.
+`euro`  &mdash; Bei Publikationen in Gold-OA-Zeitschriften ist dies eine APC, die sich gemäß der [üblichen OpenAPC-Regeln](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe#zusammensetzung-der-gemeldeten-kosten) ergibt (der DEAL-Rabatt von 20% sollte entsprechend eingerechnet sein). Bei Publikationen in hybriden Zeitschriften ist hier eine sogenannte _Equivalent APC_ kalkulatorisch zu ermitteln ([siehe unten](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley%29/_edit#hybrid-oa)).
 
 `doi`  &mdash; Digital Object Identifier 
 
@@ -39,7 +39,7 @@ Folgende Variablen sind obligatorisch:
 
 ### Optionale Felder
 
-`opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der Wiley-Einzelnachweisrechnung handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden.
+`opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der Wiley-Einzelnachweisrechnung handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden. Angabe FALSE oder TRUE.
 
 ## Zusammensetzung der gemeldeten Kosten aus dem DEAL-Wiley-Transformationsvertrag
 
@@ -62,7 +62,7 @@ Die kalkulatorische _Equivalent APC_ ergibt sich nun folgendermaßen:
 
 150.000€ / (20 + 5) = 6.000€
 
-Die Einrichtung annotiert im Folgenden alle Artikel (Opt-In und Opt-Out) mit dem errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
+Die Einrichtung annotiert im Folgenden alle hybriden Artikel (Opt-In und Opt-Out) mit dem errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
 
 *Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit 1,19 multipliziert werden!
 
