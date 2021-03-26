@@ -29,7 +29,7 @@ Folgende Variablen sind obligatorisch:
 
 `institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
 
-`period` &mdash; Jahr der Rechnungsbezahlung
+`period` &mdash; Jahr der Veröffentlichung gemäß Wiley-Einzelnachweisrechnung
 
 `euro`  &mdash; Bei Publikationen in Gold-OA-Zeitschriften ist dies eine APC, die sich gemäß der [üblichen OpenAPC-Regeln](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe#zusammensetzung-der-gemeldeten-kosten) ergibt (der DEAL-Rabatt von 20% sollte entsprechend eingerechnet sein). Bei Publikationen in hybriden Zeitschriften ist hier eine sogenannte _Equivalent APC_ kalkulatorisch zu ermitteln ([siehe unten](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-(DEAL-Wiley)#hybrid-oa)).
 
