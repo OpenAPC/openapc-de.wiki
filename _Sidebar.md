@@ -8,7 +8,7 @@
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
 * [[Datenschema (englisch)|schema]]
 * [[Versionierung (englisch)|Releases-and-Versioning]]
-* [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley) Berichtsjahr 2019|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley) Berichtsjahr 2019]] ([[englisch|DEAL-Wiley]])
+* [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]] ([[englisch|DEAL-Wiley]])
 
 ### Technisches
 
