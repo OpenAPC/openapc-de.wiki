@@ -35,27 +35,18 @@ Folgende Variablen sind obligatorisch:
 
 `doi`  &mdash; Digital Object Identifier 
 
-`is_hybrid`  &mdash; Wurde der Artikel in einer Wiley-OA- oder Hybrid-Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
+`is_hybrid`  &mdash; Wurde der Artikel in einer Wiley-/Springer-Nature-OA- oder -Hybrid-Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
 
 ### Optionale Felder
 
 `opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der Wiley-Einzelnachweisrechnung handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden. Angabe FALSE oder TRUE.
 
-## Zusammensetzung der gemeldeten Kosten aus dem DEAL-Wiley-Transformationsvertrag
+## Zusammensetzung der gemeldeten Kosten ...
 
-### Gold OA
+
 
 
 
 
  
-
-
-
-Im DEAL-Vertrag mit Springer-Nature war das hybride Publizieren für das komplette Jahr 2020 möglich, das Publizieren in den Springer-Nature-Open-Access-Zeitschriften ab der zweiten Jahreshälfte.
-
-Für Artikel aus dem DEAL-
-
-
-kommen nun Daten aus dem DEAL-Vertrag mit Springer-Nature hinzu. , der das hybride Publizieren seit dem 01.01.2020 ermöglicht
 
