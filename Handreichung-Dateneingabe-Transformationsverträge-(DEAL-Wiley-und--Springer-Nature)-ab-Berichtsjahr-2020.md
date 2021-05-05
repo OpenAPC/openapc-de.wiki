@@ -1,6 +1,6 @@
 ## Einleitung
 
-Mit der Verzeichnung von Kostendaten aus dem DEAL-Wiley-Vertrag wurde für das Berichtsjahr 2019 erstmalig der Versuch unternommen, reale Artikeldurchschnittskosten für Publikationen in hybriden Zeitschriften innerhalb eines Transformationsvertrags zu berichten, die sich aus der Relation von Publikationsaufkommen zu den DEAL-Vorauszahlungen auf Basis von Subskriptionausgaben ergeben. Herausforderungen für das Einüben des Verfahrens waren der Umgang mit der Halbjährlichkeit des Publizierens in DEAL-Wiley-Hybrid-Zeitschriften bei Vorauszahlung für das gesamte Jahr 2019, der Umgang mit opt-out-Artikeln sowie die spät vorliegenden Vergleichsrechnungen der MPDL Services GmbH. Für DEAL-Springer-Nature 2020 stellt sich die Situation ähnlich dar: Die Halbjährlichkeit betrifft hier allerdings die Artikel in den Open-Access-Zeitschriften, es gibt kostenpflichtige opt-out-Artikel, die Vergleichsrechnungen sind laut HRK-Rundschreiben 08/2021 für das Frühjahr 2021 angekündigt. Für die Verzeichnung der Kostendaten aus dem DEAL-Wiley- und den DEAL-Springer-Nature-Vertrag schlagen wir in Analogie zum letzten Jahr folgendes Verfahren vor:
+Mit der Verzeichnung von Kostendaten aus dem DEAL-Wiley-Vertrag wurde für das Berichtsjahr 2019 erstmalig der Versuch unternommen, reale Artikeldurchschnittskosten für Publikationen in hybriden Zeitschriften innerhalb eines Transformationsvertrags zu berichten, die sich aus der Relation von Publikationsaufkommen zu den DEAL-Vorauszahlungen auf Basis von Subskriptionausgaben ergeben. Herausforderungen für das Einüben des Verfahrens waren der Umgang mit der Halbjährlichkeit des Publizierens in DEAL-Wiley-Hybrid-Zeitschriften bei Vorauszahlung für das gesamte Jahr 2019, der Umgang mit opt-out-Artikeln sowie die spät vorliegenden Vergleichsrechnungen der MPDL Services GmbH. Für DEAL-Springer-Nature 2020 stellt sich die Situation wie folgt dar: Die Halbjährlichkeit betrifft hier die Artikel in den Open-Access-Zeitschriften, es gibt kostenpflichtige opt-out-Artikel, die Vergleichsrechnungen sind laut HRK-Rundschreiben 08/2021 für das Frühjahr 2021 angekündigt. Für die Verzeichnung der Kostendaten für die Hybrid-Zeitschriften aus den DEAL-Verträgen 2020 sieht es jedoch weniger komplex aus als in 2019. In Analogie zum letzten Jahr stellen wir folgendes Verfahren zur Diskussion:
 
 
 ## Mindestanforderung
@@ -14,8 +14,8 @@ Der Datensatz für Transformationsverträge wird aus den verteilten Tabellen der
 
 Im Sinne der Sichtbarkeit und Nachnutzung werden die Datensätze über GitHub verfügbar gemacht. Diskussionspunkte:
 
-* Soll es für Springer-Nature eine gesonderte DEAL-Treemap-Visualisierung geben oder soll es eine Treempa für alle DEAL-Verträge geben?
-* Wie soll mit der Darstellung der Springer-Nature-Artikel 2020 verfahren werden?
+* Soll es für Springer-Nature eine gesonderte DEAL-Treemap-Visualisierung geben oder soll es eine Treemap für alle DEAL-Verträge geben?
+* Wie soll mit der Darstellung der Artikel in den Springer-Nature-OA-Zeitschriften 2020 verfahren werden?
 
 ## Datenschema
 
@@ -39,14 +39,19 @@ Folgende Variablen sind obligatorisch:
 
 ### Optionale Felder
 
-`opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der Wiley-Einzelnachweisrechnung handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden. Angabe FALSE oder TRUE.
+`opt_out` &mdash; Gibt an, ob es sich um einen Opt-Out-Artikel gemäß der der Einzelnachweisrechnung für Wiley oder Springer-Nature handelt. Nur erforderlich, falls alle hybriden DEAL-Artikel in einer gemeinsamen Tabelle übermittelt werden. Angabe FALSE oder TRUE.
 
-## Zusammensetzung der gemeldeten Kosten ...
+## Zusammensetzung der gemeldeten Kosten aus dem DEAL-Transformationsverträgen Wiley und Springer-Nature
 
+### Gold OA
 
+Um das Meldeaufkommen zu minimieren, können die **Daten für die Artikel in Wiley- und Springer-OA-Zeitschriften** mit den Daten aus den Open-Access-Publikationsfonds zu den üblichen Zeiten an OpenAPC in einer csv- Datei bzw. Excel-Tabelle oder via GitHub übermittelt werden. Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete Betrag auch für Artikel in den DEAL-OA-Zeitschriften gemäß den bisherigen OpenAPC-Regeln zusammensetzen (Bruttobetrag für den Artikel, keine eventuellen zusätzlichen Kostenpunkte, keine „Freiartikel“).
 
+### Hybrid OA
 
+Die Kosten pro Artikel in Wiley- und Springer-Nature-Hybrid-Zeitschriften (PAR Fees) werden von den teilnehmenden Einrichtungen kalkulatorisch ermittelt. Dazu wird die jeweils an den Subskriptionsausgaben orientierte Vorauszahlungsumme für den Verlag durch die Artikelanzahl in den jeweiligen Hybrid-Zeitschriften des Verlags geteilt, um die durchschnittlichen Kosten pro Artikel in den Hybrid-Zeitschriften pro Verlag zu berechnen (Summe der jährlichen Vorausszahlung / Anzahl der Artikel in Wiley- oder Springer-Nature-Hybrid-Zeitschriften mit acceptance date im entsprechenden Jahr). Für die Daten in DEAL-Zeitschriften ist das Feld `is_hybrid` auf TRUE zu setzen.
 
+Bei der Kalkulation ist zu beachten, dass die DEAL-Verträge jeweils ein _Opt Out_ für Open Access vorsieht, d.h. Autor_innen können sich dafür entscheiden, Veröffentlichungen in hybriden Wiley-Zeitschriften nicht OA zu stellen. **Diese Artikel werden nicht in den Verlagsdashboards angezeigt, fließen aber dennoch in die Berechnung der PAR Fees mit ein!** Für die Meldung sollte daher nicht auf die Daten des Dashboards zurückgegriffen werden. Maßgeblich sind stattdessen die Vergleichsrechnungen der MDPL Services GmbH ("Publikationsanzahlbasierte Abrechung"), die für das Frühjahr 2021 für das Berichtsjahr 2020 der beiden DEAL-Verträge angekündigt sind. Diese Artikel sollten bei der Meldung an OpenAPC explizit gekennzeichnet werden, entweder durch Einfügen eines zusätzlichen Felds `opt_out` (siehe oben) oder durch Meldung der Opt-In/Opt-Out-Artikel in zwei getrennten Tabellen. 
 
  
 
