@@ -61,6 +61,12 @@ Die kalkulatorische _Equivalent APC_ ergibt sich nun folgendermaßen:
 
 Die Einrichtung annotiert im Folgenden alle hybriden Artikel (Opt-In und Opt-Out) mit dem errechneten Betrag (Spalte `euro` = 6000) und meldet die Daten an OpenAPC. Dabei ist lediglich darauf zu achten, dass die Opt-Out-Artikel identifizierbar bleiben, entweder durch Übermittlung von zwei getrennten Tabellen oder durch Einfügen einer zusätzlichen Spalte `opt_out` mit entsprechender Markierung.
 
+Falls die Einrichtung eine Rückerstattung von der MPDL Services GmbH erhält, muss dieser Wert von der Vorauszahlungssumme subtrahiert werden. Leistet die Einrichtung hingegen eine Nachzahlung, wird der Wert entsprechend addiert. Bei einer hypothetischen Rückerstattung von 77.500€ ergäbe sich beispielsweise:
+
+(150.000€ - 77.500€ ) / (20 + 5) = 2.900€
+
+Optimalerweise sollten die Jahreszahlen daher erst dann gemeldet werden, wenn Klarheit über mögliche Nachzahlungen/Rückerstattungen besteht. Es ist aber auch möglich, diese Anpassungen im Nachhinein zu melden, in diesem Fall genügt eine kurze Nachricht bezüglich der neu errechneten _Equivalent APC_ pro Artikel.
+
 *Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit dem entsprechenden Faktor multipliziert werden (z.B. 1,19 bei einem Mehrwertsteuersatz von 19%).
 
 ***
