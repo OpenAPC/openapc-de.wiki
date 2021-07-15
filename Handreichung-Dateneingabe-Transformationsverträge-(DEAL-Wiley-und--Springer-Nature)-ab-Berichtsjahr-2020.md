@@ -67,7 +67,7 @@ Falls die Einrichtung eine Rückerstattung von der MPDL Services GmbH erhält, m
 
 Optimalerweise sollten die Jahreszahlen daher erst dann gemeldet werden, wenn Klarheit über mögliche Nachzahlungen/Rückerstattungen besteht. Es ist aber auch möglich, diese Anpassungen im Nachhinein zu melden, in diesem Fall genügt eine kurze Nachricht bezüglich der neu errechneten _Equivalent APC_ pro Artikel.
 
-*Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit dem entsprechenden Faktor multipliziert werden (z.B. 1,19 bei einem Mehrwertsteuersatz von 19%).
+*Achtung: Dieser Betrag wird auch in der Vergleichsrechnung ausgewiesen ("PAR-Jahresrechnungsbetrag"), allerdings enthält dieser nicht die von den Institutionen gezahlte Mehrwertsteuer. Falls diese Zahl verwendet wird, muss sie also zuvor noch mit den entsprechendenen Faktoren multipliziert werden (z.B. 1,19 bei einem Mehrwertsteuersatz von 19%).
 
 ***
 
