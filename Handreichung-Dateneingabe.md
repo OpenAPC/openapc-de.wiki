@@ -61,57 +61,25 @@ Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stel
 WICHTIGER HINWEIS: 
 Wir bitten Sie, uns die Daten bei einer Ersteinreichnung nur per Mail zu schicken (Einreichungsweg 1), damit wir direkt eine offizielle Email-Adresse sowie eine Kontaktperson in Ihre Daten einpflegen können. Der Einreichungsweg „Pull Request“ kann ab der zweiten Einreichung genutzt werden, wobei Einreichungen per E-Mail natürlich auch weiterhin gerne vorgenommen werden können. 
 
-### GitHub-Workflow: Hinzufügen einer neuen Institution
+### GitHub-Workflow: Einreichung neuer Daten
 
-Um Daten erstmalig für eine Institution hinzuzufügen, sind die folgenden Schritte nötig:
+Um neue Daten eigenständig auf GitHub hinzuzufügen, sind die folgenden Schritte nötig. Die Anweisungen setzen die Verwendung einer Shell (Kommandozeile) voraus, unter Windows empfiehlt sich die Verwendung von [Git for Windows](https://gitforwindows.org/), das mit **Git BASH** eine entsprechende Umgebung mit vorinstalliertem *git* bereitstellt.
 
-1. [Registrierung](https://github.com/join) auf GitHub (kostenfrei) - der Nutzername sei im Folgenden als `YOURUsername` bezeichnet
-2. Einen [Fork](https://help.github.com/articles/fork-a-repo) des Original-OpenAPC-Repositorys unter ihrem Benutzerkonto erstellen
-3. Lokale Kopie (clone) des Forks auf ihrem Rechner anlegen
-4. Neuen Ordner für die Institution im Verzeichnis `data` anlegen
-5. Dateien in diesem Ordner ablegen
-6. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
-7. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
-
-Nach der Registrierung und dem Fork führen sie die Schritte 3-6 auf ihrem lokalen Rechner folgendermaßen durch:
-
-Erstellen einer lokale Kopie:
-
+1. Legen Sie einen [Account](https://github.com/join) auf GitHub an (kostenfrei), sofern noch nicht vorhanden. Der Nutzername sei im Folgenden als `YOURUsername` bezeichnet
+2. Erzeugen sie einen [Fork](https://help.github.com/articles/fork-a-repo) des [OpenAPC-Repositorys](https://github.com/OpenAPC/openapc-de) in ihrem Benutzerkonto
+3. Erstellen Sie eine lokalen Kopie (*clone*) des Forks auf ihrem Rechner:
 ```
 $ git clone https://github.com/YOURUsername/openapc-de.git
 ```
-
-Neuen Ordner für ihre Institution hinzufügen:
-
+4. Suchen sie im Unterverzeichnis `data` nach dem Ordner ihrer Einrichtung (Im Folgenden `YOURFolder`). 
+5. Kopieren Sie die Dateien, die Sie neu hinzufügen wollen, in den Ordner.
+6. Fügen Sie die neuen Daten zu git hinzu und veröffentlichen Sie sie anschließend in ihrem Fork auf GitHub:
 ```
-$ cd openapc-de/data
-$ mkdir YOURfolder
-```
-Die `csv`-Tabelle(n) in den Ordner `YOURfolder` kopieren:
-
-```
-$ cp YOURdata.csv openapc-de/data/YOURfolder
-```
-
-Add/Commit durchführen und in GitHub hochladen:
-
-```
-$ git add openapc-de/data/YOURfolder/
-$ git commit -m "APC fees paid at my Institution from 2012 until 2014"
+$ git add openapc-de/data/YOURFolder/
+$ git commit -m "APC fees paid in 2022" (oder eine ähnliche Beschreibung)
 $ git push origin master
 ```
-
-Um die Dateien im letzten Schritt 7 in das OpenAPC-Ausgangsrepository hinzuzufügen, muss ein [Pull Request](https://help.github.com/articles/using-pull-requests) gestellt werden.
-
-
-### GitHub-Workflow: Aktualisieren Ihrer Daten
-
-Um bereits existierende Daten einer Institution zu aktualisieren bzw. zu ergänzen, sind die folgenden Schritte nötig:
-
-1. Lokales Repository auf den aktuellen Stand des Open-APC-Repository bringen (Details dazu [hier](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced))
-2. Daten im Ordner der eigenen Institution verändern
-4. Kopie des lokal veränderten Repository auf GitHub veröffentlichen
-5. per Pull Request die Aufnahme in die Datensammlung der Open APC Initiative beantragen
+7. Stellen Sie einen [Pull Request](https://help.github.com/articles/using-pull-requests), um die Daten dem ursprünglichen OpenAPC-Repository hinzuzufügen. Ein:e Mitarbeiterin:in von OpenAPC wird den Pull Request bei nächster Gelegenheit integrieren, sobald die Daten verarbeitet sind, werden sie regulär per E-Mail benachrichtigt.
 
 
 ## Anreicherung
