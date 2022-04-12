@@ -59,14 +59,14 @@ Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stel
 2. Per Pull Request direkt auf GitHub. Dieser Vorgang wird im Folgenden genauer erläutert. 
 
 WICHTIGER HINWEIS: 
-Wir bitten Sie, uns die Daten bei einer Ersteinreichnung nur per Mail zu schicken (Einreichungsweg 1), damit wir direkt eine offizielle Email-Adresse sowie eine Kontaktperson in Ihre Daten einpflegen können. Der Einreichungsweg „Pull Request“ kann ab der zweiten Einreichung genutzt werden, wobei Einreichungen per E-Mail natürlich auch weiterhin gerne vorgenommen werden können. 
+Wir bitten Sie, uns die Daten bei einer Ersteinreichnung nur per Mail zu schicken (Einreichungsweg 1), damit wir direkt eine offizielle Email-Adresse sowie eine Kontaktperson einpflegen können. Der Einreichungsweg „Pull Request“ kann ab der zweiten Einreichung genutzt werden und ist völlig optional: Sie können uns ihre Daten auch weiterhin jederzeit per E-Mail zukommen lassen. 
 
 ### GitHub-Workflow: Einreichung neuer Daten
 
 Um neue Daten eigenständig auf GitHub hinzuzufügen, sind die folgenden Schritte nötig. Die Anweisungen setzen die Verwendung einer Shell (Kommandozeile) voraus, unter Windows empfiehlt sich die Verwendung von [Git for Windows](https://gitforwindows.org/), das mit **Git BASH** eine entsprechende Umgebung mit vorinstalliertem *git* bereitstellt.
 
-1. Legen Sie einen [Account](https://github.com/join) auf GitHub an (kostenfrei), sofern noch nicht vorhanden. Der Nutzername sei im Folgenden als `YOURUsername` bezeichnet
-2. Erzeugen sie einen [Fork](https://help.github.com/articles/fork-a-repo) des [OpenAPC-Repositorys](https://github.com/OpenAPC/openapc-de) in ihrem Benutzerkonto
+1. Legen Sie einen [Account](https://github.com/join) auf GitHub an (kostenfrei), sofern noch nicht vorhanden. Der Nutzername sei im Folgenden als `YOURUsername` bezeichnet. Für die nachfolgenden Schritte ist es außerdem nötig, einen SSH-Schlüssel zu erzeugen und in ihren GitHub-Account einzutragen, was [hier](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) erläutert wird.
+2. Erzeugen sie einen [Fork](https://help.github.com/articles/fork-a-repo) des [OpenAPC-Repositorys](https://github.com/OpenAPC/openapc-de) in ihrem Benutzerkonto.
 3. Erstellen Sie eine lokalen Kopie (*clone*) des Forks auf ihrem Rechner:
 ```
 $ git clone https://github.com/YOURUsername/openapc-de.git
