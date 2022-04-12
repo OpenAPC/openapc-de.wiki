@@ -53,7 +53,10 @@ As the field name implies, the currency of the reported amount should be Euro (â
 There are two ways to provide OpenAPC with your data:
 
 1. By sending a mail to `openapc at uni-bielefeld.de`
-2. By initiating a _pull request_ on GitHub. This process works as follows:
+2. By initiating a _pull request_ on GitHub. This process is described in detail below.
+
+IMPORTANT NOTE: 
+We kindly ask you to send us data for first-time submissions only by e-mail (submission path 1), so that we can immediately add an official e-mail address as well as a contact person to your profile. The submission by "Pull Request" can be used from the second submission on, however, you are of course very welcome to continue submitting data by e-mail.
 
 ### GitHub workflow: Adding a new institution
 
