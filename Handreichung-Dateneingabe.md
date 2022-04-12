@@ -1,3 +1,8 @@
+## Einleitung
+
+OpenAPC ist ein Open-Data-Projekt zu Open-Access-Publikationsgebühren, bei dem sämtliche Daten von akademischen Einrichtungen oder Förderern auf freiwilliger Basis zur Verfügung gestellt werden. 
+Wenn Sie diese Handreichung lesen, weil Sie in Erwägung ziehen, zum ersten Mal Daten im Namen Ihrer Institution beizusteuern, möchten wir Ihnen bereits im Voraus danken - ohne dieses Engagement könnte unser Projekt nicht bestehen! Bitte nehmen Sie sich etwas Zeit, um sich mit den folgenden Hinweisen vertraut zu machen. Wenn etwas unklar ist, zögern Sie nicht, nachzufragen (entweder über den Issue Tracker oder per Mail). Und das Wichtigste: Ihr Beitrag muss nicht perfekt sein - wir haben langjährige Erfahrung und die technischen Mittel, um viele Probleme auf unserer Seite zu beheben.
+
 
 ## Mindestanforderung
 
@@ -6,57 +11,45 @@
 * Es ist sichergestellt, dass die Daten unter einer [Open-Data-Commons](http://opendatacommons.org/)-Lizenz öffentlich verfügbar und nachnutzbar sind.
 * Eine Ansprechpartnerin oder ein Ansprechpartner an der beisteuernden Einrichtung ist benannt.
 
+## Arten von Kostendaten
+OpenAPC erhebt Kostendaten zu OA-Veröffentlichungen für die folgenden Publikationstypen:
+
+1. Zeitschriftenartikel (Article Processing Charges, APCs)
+2. Monographien (Gesamtbücher) (Book Processing Charges, BPCs)
+
+OA-Gebühren für andere Publikationstypen (z. B. einzelne Buchkapitel oder Konferenzberichte) werden derzeit nicht erhoben.
+
+
 ## Datensatz
 
 Der Datensatz baut auf bereits etablierte Melderoutinen an den einzelnen Einrichtungen im Rahmen der Publikationsfonds auf. Dies gilt insbesondere für Universitäten, die zusätzliche Förderungen durch die DFG im Rahmen des Programms [Open Access Publizieren](http://www.dfg.de/foerderung/programme/infrastruktur/lis/lis_foerderangebote/open_access_publizieren/) erhalten.
 
-Der Datensatz wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt. Um die Ausgaben vergleichbar zu machen, werden die Verlags- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/) oder dem [DOAJ](https://doaj.org) werden weitere Felder automatisch ausgefüllt.
-
-OpenAPC  erfasst  aus  Gründen  der  Einheitlichkeit  ausschließlich  APC-Gebühren, die für Zeitschriftenartikel entrichtet wurden. Andere Publikationstypen wie Konferenzbeiträge oder Buchkapitel werden nicht aufgenommen.
+Der Datensatz wird aus den verteilten Tabellen der beitragenden Einrichtungen zusammengestellt. Um die Ausgaben vergleichbar zu machen, werden die Buch- und Zeitschriftentitelansetzungen mittels automatischer Anreicherungsverfahren durchgeführt (CrossRef). Durch weitere Anreicherung der Nachweise mit Informationen z.B. aus dem disziplinären Repository [Europe PubMed Central](http://europepmc.org/), dem [DOAJ](https://doaj.org) oder dem [DOAB](https://www.doabooks.org/) werden weitere Felder automatisch ausgefüllt.
 
 Im Sinne der Sichtbarkeit und Nachnutzung wird der Datensatz über [GitHub](https://github.com/) verfügbar gemacht.
 
 ## Datenschema
 
-Jede Variable (Pflichtfelder und optionale Felder) bildet eine Spalte, und pro Artikel wird eine Zeile verwendet.
+Ihre übermittelte CSV-Datei sollte einem bestimmten Datenschema entsprechen, um sicherzustellen, dass sie alle von uns benötigten Informationen enthält. Jede Variable (Pflichtfelder und optionale Felder) des Schemas bildet eine Tabellenspalte und pro Artikel/Monographie wird eine Zeile verwendet. Welches Schema zu verwenden ist, hängt von der Art der Kostendaten ab, die Sie einreichen möchten:
 
-Eine Übersicht des Open-APC-Datenschemas ist [[hier|schema]] zu finden. [Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
+* [Datenschema für Artikel (APCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#openapc-data-set) 
+* [Datenschema für Bücher (BPCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
 
-### Pflichtfelder
+Wenn Sie Kostendaten für beide Publikationsarten bereitstellen möchten, empfehlen wir, zwei verschiedene Tabellen einzureichen.
 
-Folgende Variablen sind obligatorisch:
-
-`institution` &mdash; Name der Universität oder außeruniversitären Forschungseinrichtung
-
-`period` &mdash; Jahr der Rechnungsbezahlung
-
-`euro`  &mdash; Rechnungsbetrag, der den Haushalt der bezahlenden Einrichtung belastet.
-
-`doi`  &mdash; Digital Object Identifier 
-
-`is_hybrid`  &mdash; Wurde der Artikel in einer subskriptionspflichtigen Zeitschrift veröffentlicht? Angabe FALSE oder TRUE.
-
-### Optionale Felder
-
-Bei Veröffentlichungen, die über keine **keine DOI** verfügen, sind die folgenden optionalen Felder ebenfalls anzugeben. 
-
-`publisher` &mdash; Verlag
-
-`journal_full_title` &mdash; Titel der Zeitschrift
-
-`issn` &mdash; International Standard Serial Numbers
-
-`url` &mdash; URL zum Artikel
+[Dieser Beitrag](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv) der Universität Leipzig ist ein gutes Beispiel für eine Schema-konforme Einreichung.
 
 ## Zusammensetzung der gemeldeten Kosten
 
 Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete Betrag gemäß folgender Regeln zusammensetzen:
-* Alle gemeldeten APC-Kosten sind grundsätzlich als Bruttowerte aufzufassen, modifizierende Faktoren wie Steuern oder Rabatte sollten in den Betrag inkludiert sein (Oder anders ausgedrückt: Es ist der APC-Betrag maßgeblich, der letztlich den Haushalt einer Institution belastet hat). Diese Einflüsse werden im Datensatz nicht gesondert erfasst, können aber in der Selbstdarstellung der Institution in Form einer README als Teil der Datenbereitstellung näher erläutert werden ([Beispiel](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
-* Zu diesem Prinzip gibt es eine Ausnahme: Falls die Kosten für einen Artikel zwischem mehreren Institutionen aufgeteilt wurden (Splitting), sollte lediglich eine der Einrichtungen den Gesamtbetrag an OpenAPC melden. 
-* Das Bruttoprinzip bezieht sich auschließlich auf die APC-Kosten selbst. Zusätzliche Kostenpunkte wie _submission fees_ oder _page/colour charges_ sollten nicht im gemeldeten Betrag enthalten sein.
+* Alle gemeldeten Kosten sind grundsätzlich als Bruttowerte aufzufassen, modifizierende Faktoren wie Steuern oder Rabatte sollten in den Betrag inkludiert sein (Oder anders ausgedrückt: Es ist der APC-/BPC-Betrag maßgeblich, der letztlich den Haushalt einer Institution belastet hat). Mit Ausnahme des obligatorischen Feldes backlist_oa im BPC-Datensatz werden diese Einflüsse im Datensatz nicht gesondert erfasst , können aber in der Selbstdarstellung der Institution in Form einer README als Teil der Datenbereitstellung näher erläutert werden ([Beispiel](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
+* Falls die Kosten für einen Artikel zwischem mehreren Institutionen aufgeteilt wurden (Splitting), sollte lediglich eine der Einrichtungen den Gesamtbetrag an OpenAPC melden. 
+* Das Bruttoprinzip bezieht sich auschließlich auf die APC-/BPC-Kosten selbst. Zusätzliche Kostenpunkte wie _submission fees_ oder _page/colour charges_ sollten nicht im gemeldeten Betrag enthalten sein.
 * Einige Zeitschriften erheben zusätzliche Gebühren, wenn nachträglich Korrekturen (Corrigenda) für publizierte Artikel veröffentlicht werden. Auch solche Beträge sind nicht Bestandteil einer APC im eigentlichen Sinne und sollten daher weder auf die APC-Kosten aufgeschlagen noch als eigenständige Einheit (falls eine separate DOI vergeben wurde) an OpenAPC gemeldet werden.
 * Es werden nur solche Artikel aufgenommen, die dem "klassischen" APC-Modell entsprechen, d.h. OA-Publikation gegen direkte Zahlung eines Geldbetrags. Artikel aus alternativen Abrechnungsmodellen (z.B. RSC Vouchers/Offsetting-Verträge), bei denen ein Kostenbetrag lediglich a posteriori kalkuliert wurde, sollten keine Berücksichtigung finden.
 * Es sollten nur Artikel mit einem positiven APC-Betrag gemeldet werden, also keine "Freiartikel" mit einem Betrag von 0€, die beispielsweise im Rahmen von Rabatten, für Reviewtätigkeiten oder als Kompensation gewährt werden.
+
+Wie der Name des Feldes bereits ausdrückt, sollte die Währung des gemeldeten Betrags Euro (€) sein. Wenn die Buchhaltung Ihrer Einrichtung auf einer anderen Währung basiert, können Sie die Werte entweder selbst umrechnen (was wir empfehlen) oder die Währungskennung hinzufügen und uns den Vorgang überlassen. In diesem Fall könnten die Ergebnisse jedoch etwas ungenau sein, da wir mit durchschnittlichen Wechselkursen für den Berichtszeitraum arbeiten müssen. Wenn Sie Informationen über das genaue Zahlungsdatum für jeden Artikel haben, empfiehlt es sich, diese Informationen in die Spalte für den Zeitraum einzutragen (JJJJ-MM-TT) anstatt nur das Jahr, damit wir tagesaktuelle Wechselkurse zur Umrechnung verwenden können.
 
 ## Einreichung
 
@@ -64,6 +57,9 @@ Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stel
 
 1. Per Mail an `openapc at uni-bielefeld.de`
 2. Per Pull Request direkt auf GitHub. Dieser Vorgang wird im Folgenden genauer erläutert. 
+
+WICHTIGER HINWEIS: 
+Wir bitten Sie, uns die Daten bei einer Ersteinreichnung nur per Mail zu schicken (Einreichungsweg 1), damit wir direkt eine offizielle Email-Adresse sowie eine Kontaktperson in Ihre Daten einpflegen können. Der Einreichungsweg „Pull Request“ kann ab der zweiten Einreichung genutzt werden, wobei Einreichungen per E-Mail natürlich auch weiterhin gerne vorgenommen werden können. 
 
 ### GitHub-Workflow: Hinzufügen einer neuen Institution
 
