@@ -6,7 +6,7 @@
 * [[Mitmachen|Mitmachen]]
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
-* [[Datenschema (englisch)|schema]]
+* [[Datenschema|schema-de]] ([[englisch|schema]])
 * [[Versionierung (englisch)|Releases-and-Versioning]]
 * [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]] ([[englisch|DEAL-Wiley]])
 * [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020 |Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020]]
