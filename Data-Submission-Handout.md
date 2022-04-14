@@ -56,59 +56,27 @@ There are two ways to provide OpenAPC with your data:
 2. By initiating a _pull request_ on GitHub. This process is described in detail below.
 
 IMPORTANT NOTE: 
-We kindly ask you to send us data for first-time submissions only by e-mail (submission path 1), so that we can immediately add an official e-mail address as well as a contact person to your profile. The submission by "Pull Request" can be used from the second submission on, however, you are of course very welcome to continue submitting data by e-mail.
+We kindly ask you to send us data for first-time submissions only by e-mail (submission path 1), so that we can immediately add an official e-mail address as well as a contact person to your profile. The submission by pull request can be used from the second submission on, however, you are of course very welcome to continue submitting data by e-mail.
 
-### GitHub workflow: Adding a new institution
+### GitHub workflow: Submitting new data
+To add new data to GitHub by yourself, the following steps are required.
+The instructions require the use of a shell (command line), for Windows it is recommended to use [Git for Windows](https://gitforwindows.org/). **Git Bash** is included and provides a proper environment with git pre-installed.
 
-The following steps are required if an institution wants to add data for the first time:
+1. Create an account on GitHub (free of charge), if not already existent. The login name will be referred to as YOURUsername in the following. For the following steps, it is also necessary to create an SSH key and add it to your GitHub account, which is explained [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
-1. [Register](https://github.com/join) a user account on GitHub (if you don't have one already)
-2. Create a [fork](https://help.github.com/articles/fork-a-repo) of the original OpenAPC repository
-3. Clone the fork on your local machine
-4. Create a new folder for your institution in the `data` directory
-5. Copy the data you want to add (tables, README) into the folder
-6. Push your changes back to GitHub
-7. Create a pull request and wait for the OpenAPC maintainer to accept it.
+2. Create a fork of the OpenAPC repository in your user account.
+3. Create a local copy (clone) of the fork on your computer:
+`$ git clone https://github.com/YOURUsername/openapc-de.git`
 
-Steps 3 &mdash; 6 can be executed on your machine as follows (requires a command line environment and a git client):
-
-Create local clone:
-
+4. Search for the folder of your institution in the `data` in the `data`subdirectory (in the following `YOURFolder`).
+5. Copy the files you want to add into the folder.
+6. Add the new data to git and then push it to your fork on GitHub:
 ```
-$ git clone https://github.com/YOURUsername/openapc-de.git
-```
-
-Add a new institutional folder:
-
-```
-$ cd openapc-de/data
-$ mkdir YOURfolder
-```
-Add your `csv`-table(s) and an optional README file to the folder:
-
-```
-$ cp YOURdata.csv openapc-de/data/YOURfolder
-```
-
-Add/commit the data and push it back to GitHub:
-
-```
-$ git add openapc-de/data/YOURfolder/
-$ git commit -m "APC fees paid at my Institution from 2012 until 2014"
+$ git add openapc-de/data/YOURFolder/
+$ git commit -m "APC fees paid in 2022" (or a similar description)
 $ git push origin master
 ```
-
-Finally create a [pull request](https://help.github.com/articles/using-pull-requests) to make it possible for OpenAPC to include your new data.
-
-### GitHub workflow: Updating your data
-
-The following steps are required to add or update data:
-
-1. Sync your fork and your local repository to mirror the current state of the OpenAPC repository ([details](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced))
-2. Make changes to the content of your institutional data folder
-3. Add, commit and push your changes back to GitHub
-5. Create a pull request and wait for the OpenAPC maintainer to accept it.
-
+7. Create a pull request to add the data to the original OpenAPC repository. An OpenAPC staff member will merge the pull request as soon as possible. Once the data is processed, you will be notified by email.
 
 ## Enrichment
 
