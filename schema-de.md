@@ -22,7 +22,7 @@ Nur die ersten 5 Spalten sind immer **Pflichtfelder**. Die 4 als **„Backup“*
 |:--------------|:-----------------|:--------------------| :----|
 institution | übergeordnete Institution, welche die gemeldeten Kosten getragen hat, z.B. "Universität Bielefeld" | none | obligatorisch
 period | Jahr der APC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte Betrag in EURO, inkl. MwSt und zusätzlicher Gebühren | none	| obligatorisch
+euro | der gezahlte Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
 doi | Digital Object Identifier | none | obligatorisch
 is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold Open-Access-Zeitschrift (FALSE) veröffentlicht wurde | none | obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | backup
@@ -61,7 +61,7 @@ Die ersten 5 Spalten sind **Pflichtfelder**. Die Spalte *„isbn“* ist als **�
 |:--------------|:-----------------|:--------------------| :----|
 institution | übergeordnete Institution, welche die gemeldeten Kosten getragen hat ,z.B. "Universität Bielefeld" | none	| obligatorisch
 period | Jahr der BPC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte Betrag in EURO, inkl. MwSt und zusätzlicher Gebühren | none	| obligatorisch
+euro | der gezahlte Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
 doi | Digital Object Identifier | none | obligatorisch
 backlist_oa | Wurde das Buch von Anfang an Open Access veröffentlicht (FALSE) oder war es bereits Teil der Backlist eines Verlags und wurde nachträglich Open Access (TRUE)? | none	| obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | nein
