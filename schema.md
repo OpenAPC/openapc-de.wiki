@@ -72,7 +72,7 @@ The first 5 columns are **mandatory** in all cases. The *isbn* column is marked 
 | isbn_electronic | International Standard Book Number - electronic version | CrossRef | no |
 | license_ref | License under which the book has been published | CrossRef | no |
 | indexed_in_crossref | indicates if the work is registered with the DOI agency CrossRef (TRUE/FALSE)| CrossRef | no |
-| doab | Indicates if the book is listed in the Directory of Open Access Books (TRUE/FALSE) | DOAJ | no |
+| doab | Indicates if the book is listed in the Directory of Open Access Books (TRUE/FALSE) | DOAB | no |
 
 ## Transformative Agreements data set
 
