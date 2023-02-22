@@ -48,6 +48,13 @@ The amount reported in the `euro` field should be calculated according to the fo
 
 As the field name implies, the currency of the reported amount should be Euro (€). If your institution's accounting is based on another currency you can either convert the values yourself (preferable) or add the denomination and leave the process to us. However, in this case results might be slightly inaccurate as we will have to work with average exchange rates for the reported period. If you have information on the exact date of payment for each article you might want to add this information to the `period` column (YYYY-MM-DD) instead of just the year so we can apply exchange rates on a daily basis.
 
+## Data on Transformative Agreements
+
+Articles published under transformative agreements are added to our [Transformative Agreements](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) data set. There are some specifics to be noted here:
+* Cost and payment modalities can differ a lot, therefore most records in the data set do not include cost information and the Euro field is not mandatory within the [TA schema](https://github.com/OpenAPC/openapc-de/wiki/schema-de#datensatz-%C3%BCber-transformationsvereinbarungen-transformative-agreements-ta).
+* For the TA data set, we include only large data submissions provided directly by funders or consortia. Single institutions should not report publications from transformative agreements to OpenAPC.
+* Data from the German [DEAL]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020) agreements with Wiley and Springer Nature is an important exception, as it is provided by participating institutions. [Costs]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020#hybrid-oa) per article in hybrid journals are calculated individually.
+
 ## Submission
 
 There are two ways to provide OpenAPC with your data:
