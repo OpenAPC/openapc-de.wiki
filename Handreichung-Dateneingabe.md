@@ -51,6 +51,13 @@ Um Vergleichbarkeit zu gewährleisten, sollte sich der im Feld `euro` gemeldete 
 
 Wie der Name des Feldes bereits ausdrückt, sollte die Währung des gemeldeten Betrags Euro (€) sein. Wenn die Buchhaltung Ihrer Einrichtung auf einer anderen Währung basiert, können Sie die Werte entweder selbst umrechnen (was wir empfehlen) oder die Währungskennung hinzufügen und uns den Vorgang überlassen. In diesem Fall könnten die Ergebnisse jedoch etwas ungenau sein, da wir mit durchschnittlichen Wechselkursen für den Berichtszeitraum arbeiten müssen. Wenn Sie Informationen über das genaue Zahlungsdatum für jeden Artikel haben, empfiehlt es sich, diese Informationen in die Spalte für den Zeitraum einzutragen (JJJJ-MM-TT) anstatt nur das Jahr, damit wir tagesaktuelle Wechselkurse zur Umrechnung verwenden können.
 
+## Daten aus Transformationsverträgen
+
+Artikel aus Transformationsvereinbarungen werden in dem Datensatz [Transformative Agreements] (https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) aggregiert. Hierfür gilt es einige Besonderheiten zu beachten:
+* Die Konditionen und Berechnungsweisen der Kosten sind sehr unterschiedlich, daher enthalten die meisten Einträge im Datensatz keine Kosteninformationen und das Euro-Feld ist nicht obligatorisch für das [TA-Schema]( https://github.com/OpenAPC/openapc-de/wiki/schema-de#datensatz-%C3%BCber-transformationsvereinbarungen-transformative-agreements-ta).
+* Wir verwenden für den TA-Datensatz nur größere Datenlieferungen, die uns direkt von Förderern oder Konsortien zur Verfügung gestellt werden. Einzelne Einrichtungen sollten keine Publikationen aus Transformationsverträgen an OpenAPC melden.
+* Eine wichtige Ausnahme bilden Daten aus den [DEAL-Verträgen]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020) mit Wiley und Springer Nature, die von den einzelnen Einrichtungen bereitgestellt werden und für die [Kostendaten]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020#hybrid-oa) für hybride Artikel kalkulatorisch ermittelt werden.
+
 ## Einreichung
 
 Ihre CSV-Dateien können sie dem OpenAPC-Projekt auf 2 Arten zur Verfügung stellen:
