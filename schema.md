@@ -23,7 +23,7 @@ Only the first 5 columns are **mandatory** in all cases. The 4 columns marked as
 |:--------------|:-----------------|:--------------------| :----|
 | institution  | Top-level organisation which covered the reported costs, e.g. "Bielefeld University" | none| mandatory |
 | period  | Year of APC payment (YYYY) | none | mandatory |
-| euro | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
+| euro | The amount that was paid in EURO. Includes VAT and any discounts | none | mandatory |
 | doi | Digital Object Identifier | none | mandatory |
 | is_hybrid | Determines if the article has been published in a hybrid journal (TRUE) or in fully/Gold OA journal (FALSE)| none | mandatory |
 | publisher | Name of the publication house that has charged the fee | CrossRef | backup |
@@ -62,7 +62,7 @@ The first 5 columns are **mandatory** in all cases. The *isbn* column is marked 
 |:--------------|:-----------------|:--------------------| :----|
 | institution  | Top-level organisation which covered the reported costs, e.g. "Bielefeld University" | none| mandatory |
 | period  | Year of BPC payment (YYYY) | none | mandatory |
-| euro | The amount that was paid in EURO. Includes VAT and additional fees | none | mandatory |
+| euro | The amount that was paid in EURO. Includes VAT and any discounts | none | mandatory |
 | doi | Digital Object Identifier | none | mandatory |
 | backlist_oa | Was the book published OA in the first place (FALSE) or was it already part of a publisher's backlist and became OA retroactively (TRUE)? | none| mandatory|
 | publisher | Name of the publication house that has charged the fee | CrossRef | no |
