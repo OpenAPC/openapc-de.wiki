@@ -1,16 +1,16 @@
 # OpenAPC Daten-Schemata
 
 Die folgenden Schemata beschreiben die von der OpenAPC-Initiative aggregierten Datensätze. Jede Zeile entspricht einer Spalte in der entsprechenden CSV-Datei. Zurzeit werden 3 Datensätze gepflegt:
-1. OpenAPC-Datensatz (für APCs auf Basis der einzelnen Veröffentlichungen)
+1. APC-Datensatz (für APCs auf Basis der einzelnen Veröffentlichungen)
 2. BPC-Datensatz (für BPCs auf Basis der einzelnen Veröffentlichungen)
 3. Transformative Agreements (TA)-Datensatz (für Zeitschriftenartikel, die unter Transformationsverträgen veröffentlicht wurden und nicht mit regulären APCs bezahlt wurden, wie etwa Springer Compact oder DEAL)
 
-## OpenAPC-Datensatz
+## APC-Datensatz
 
 * Art der Veröffentlichung: Zeitschriftenartikel
 * Kostendaten: pro Publikation, obligatorisch
 * [CSV-Datei](https://github.com/OpenAPC/openapc-de/blob/master/data/apc_de.csv) 
-* [Treemap-Visualisierung](https://treemaps.intact-project.org/apcdata/openapc/) 
+* [Treemap-Visualisierung](https://treemaps.openapc.net/apcdata/openapc/) 
 
 Dies ist der ursprüngliche OpenAPC-Datensatz, hier werden Kostendaten zu Article Processing Charges (APCs) pro Veröffentlichung aggregiert. Er besteht aus 18 Metadatenfeldern, von denen 5 bei der Übermittlung von Daten obligatorisch sind.
 
@@ -20,9 +20,9 @@ Nur die ersten 5 Spalten sind immer **Pflichtfelder**. Die 4 als **„Backup“*
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-institution | übergeordnete Institution, welche die gemeldeten Kosten getragen hat, z.B. "Universität Bielefeld" | none | obligatorisch
+institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind, z.B. "Universität Bielefeld" | none | obligatorisch
 period | Jahr der APC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
+euro | der gezahlte APC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
 doi | Digital Object Identifier | none | obligatorisch
 is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold Open-Access-Zeitschrift (FALSE) veröffentlicht wurde | none | obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | backup
@@ -44,9 +44,9 @@ doaj | zeigt an, ob die Zeitschrift im Directory of Open Access Journals indizie
 * Art der Veröffentlichung: Bücher/Monographien (keine Einzelkapitel)
 * Kostendaten: pro Publikation, obligatorisch
 * [CSV-Datei](https://github.com/OpenAPC/openapc-de/blob/master/data/bpc.csv) 
-* [Treemap-Visualisierung](https://treemaps.intact-project.org/apcdata/bpc/) 
+* [Treemap-Visualisierung](https://treemaps.openapc.net/apcdata/bpc/) 
 
-Dieser Datensatz ist die neueste Ergänzung zu OpenAPC und sammelt Daten zu BPCs (Book Processing Charges). Er besteht aus 13 Feldern, von denen 5 obligatorisch sind.
+Dieser Datensatz sammelt Daten zu BPCs (Book Processing Charges). Er besteht aus 13 Feldern, von denen 5 obligatorisch sind.
 
 ### Obligatorische und zusätzliche Spalten
 
@@ -59,9 +59,9 @@ Die ersten 5 Spalten sind **Pflichtfelder**. Die Spalte *„isbn“* ist als **�
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-institution | übergeordnete Institution, welche die gemeldeten Kosten getragen hat ,z.B. "Universität Bielefeld" | none	| obligatorisch
+institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind,z.B. "Universität Bielefeld" | none	| obligatorisch
 period | Jahr der BPC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
+euro | der gezahlte BPC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
 doi | Digital Object Identifier | none | obligatorisch
 backlist_oa | Wurde das Buch von Anfang an Open Access veröffentlicht (FALSE) oder war es bereits Teil der Backlist eines Verlags und wurde nachträglich Open Access (TRUE)? | none	| obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | nein
@@ -78,7 +78,7 @@ doab | zeigt an, ob das Buch im Directory of Open Access Books indiziert ist (TR
 * Art der Veröffentlichung: Zeitschriftenartikel
 * Kostenangaben: Nein (pro Veröffentlichung in einigen Fällen optional, siehe unten)
 * [CSV-Datei](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) 
-* [Treemap-Visualisierung](https://treemaps.intact-project.org/apcdata/transformative-agreements/) 
+* [Treemap-Visualisierung](https://treemaps.openapc.net/apcdata/transformative-agreements/) 
 
 Der Datensatz Transformative Agreements (TA) enthält Metadaten zu Open-Access-Zeitschriftenartikeln, die nicht mit APCs bezahlt, sondern im Rahmen von Transformationsverträgen veröffentlicht wurden. Diese Art von Verträgen wird mit Verlagen abgeschlossen und bezieht in der Regel größere Einrichtungen wie Forschungsorganisationen (z. B. Max-Planck-Gesellschaft) oder nationale Konsortien als Vertragspartner ein. Die Kosten- und Zahlungsmodelle können sehr unterschiedlich sein und sind in der Regel das Ergebnis individueller Verhandlungen, was bedeutet, dass es oft schwierig ist, einen Preis pro Publikation zu bestimmen. Folglich enthalten die meisten Einträge im Datensatz keine Kosteninformationen und das *Euro-Feld* ist nicht obligatorisch.
 
