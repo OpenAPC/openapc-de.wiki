@@ -18,6 +18,8 @@ Dies ist der ursprüngliche OpenAPC-Datensatz, hier werden Kostendaten zu Articl
 
 Nur die ersten 5 Spalten sind immer **Pflichtfelder**. Die 4 als **„Backup“** gekennzeichneten Spalten sind nur dann erforderlich, wenn mindestens einer der Artikel in einer Beitragstabelle keinen zugewiesenen DOI hat. In diesem Fall müssen die Artikel ohne DOI (und nur diese) diese 4 Datenfelder als zusätzliche Informationen ausweisen ([Beispiel](https://github.com/OpenAPC/openapc-de/blob/2.11.0/data/unileipzig/Transparenz2015_UL.csv)).
 
+Wenn Sie zusätzliche Kosten melden wollen, können Sie entsprechende Datenfelder anhängen. Sie können dies tun, indem Sie Ihre Tabelle um eine Auswahl an Datenfelder aus dem Datensatz „APC-Zusatzkosten“ erweitern.
+
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
 institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind, z.B. "Universität Bielefeld" | none | obligatorisch
@@ -38,6 +40,27 @@ pmcid | ID für Artikel, die in der Volltextsammlung von Europe PubMed Central v
 ut | Web of Science Unique Item ID | Web of Science | nein
 url | URL zum Artikel, wenn kein DOI verfügbar ist | none | backup
 doaj | zeigt an, ob die Zeitschrift im Directory of Open Access Journals indiziert ist (TRUE/FALSE) | DOAJ | nein
+
+## APC-Zusatzkosten-Datensatz
+
+* Art der Veröffentlichung: Zusatzkosten zu Zeitschriftenartikeln
+* Kostendaten: verknüpft mit einzelnen Publikationen, fakultativ
+* [CSV-Datei](https://github.com/OpenAPC/openapc-de/blob/master/data/apc_de_additional_costs.csv)
+* [Treemap-Visualisierung](https://treemaps.openapc.net/apcdata/openapc/additional_costs)
+
+Der Datensatz „APC-Zusatzkosten“ ist nicht als eigenständiger Datensatz angedacht, sondern wird verwendet um den APC-Datensatz mit Zusatzkosten anzureichern. 
+
+|Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
+|:--------------|:-----------------|:--------------------| :----|
+doi | Verknüpfung mit einer existierenden DOI im APC-Datensatz | none | obligatorisch
+colour charge | Zusatzkosten für Farbabbildungen, inkl. MwSt | none | nein
+cover charge | Zusatzkosten für die Präsentation eines Artikels auf dem Zeitschriftencover / Cover-Abbildung, inkl. MwSt | none | nein
+page charge | Zusatzkosten für Überlänge / Überlängenaufschlag, inkl. MwSt | none | nein
+permission | Abdrucklizenz / Gebühren für die Wiederverwendung z.B. einer Abbildung aus einer anderen bereits veröffentlichten Publikation, inkl. MwSt | none | nein
+reprint | Gebühren für den Reprint von Publikationen, inkl. MwSt | none | nein
+submission fee | Gebühr für die Einreichung eines Artikels, inkl. MwSt | none | nein
+payment fee | Zusatzkosten für Transaktionen (Bankgebühren, Aufschlag für Zahlungen per Kredikarte), inkl. MwSt | none | nein
+other | sonstige Zusatzkosten (bspw. Übersetzungsgebühr, Gebühren für Abstracts, etc.), inkl. MwSt | none | nein
 
 ## BPC-Datensatz
 
