@@ -19,6 +19,8 @@ OpenAPC collects cost data on OA publishing for the following publication types:
  
 OA charges for other publication types (like single book chapters or conference proceedings) are not collected at the moment.
 
+For journal articles, you can report additional costs alongside APCs, such as colour, submission or page charges that may be associated with Open Access publications.
+
 ## Data sets
 
 OpenAPC maintains different data sets for accepted publication types, they are composed of all the contributing institutions' distributed tables. Journal/book titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures comparable. Additional metadata is collected from services like [Europe PubMed Central](http://europepmc.org/), the [DOAJ](https://doaj.org) or the [DOAB](https://www.doabooks.org/).
@@ -38,15 +40,25 @@ If you want to provide cost data on both publication types, we recommend to subm
 
 ## Definition of costs
 
+### Open Access publishing charges
+
 The amount reported in the `euro` field should be calculated according to the following policy:
 * All reported publication fees are gross values, modifiers like taxes or discounts should always be included into the amount. Except for the mandatory `backlist_oa` field in the BPC data set, OpenAPC does not explicitly track special circumstances which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders ([Example](https://github.com/OpenAPC/openapc-de/blob/master/data/mpg/README.md)).
-* Only the APC/BPC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* Only the APC/BPC itself should be reported in this field, no additional matters of expense like page/colour charges or submission fees. Additional costs can be reported in separate data fields (see "[APC Additional Costs data set](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set)").
 * If costs for a publication were split between multiple institutions, only one of them should report the full amount to OpenAPC.
 * Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
-* Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract oder paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
+* Only publications which conform to a "standard" APC/BPC model should be reported (Direct payment of money for OA publication). Special rules apply to publications published under transformative agreements (see "[Data from transformative agreements](https://github.com/OpenAPC/openapc-de/wiki/Data-Submission-Handout#data-on-transformative-agreements)").
 * The cost should not be zero. 
 
 As the field name implies, the currency of the reported amount should be Euro (€). If your institution's accounting is based on another currency you can either convert the values yourself (preferable) or add the denomination and leave the process to us. However, in this case results might be slightly inaccurate as we will have to work with average exchange rates for the reported period. If you have information on the exact date of payment for each article you might want to add this information to the `period` column (YYYY-MM-DD) instead of just the year so we can apply exchange rates on a daily basis.
+
+### Additional costs
+
+In 2024, OpenAPC has started to record additional costs for journal articles that may be incurred in addition to APCs. Please note the following points when reporting these costs:
+* Additional cost items should not be included in the Euro data field, but should be reported in separate data fields.
+* The different types of costs that can be reported are based on the definitions of the openCost metadata format: colour charge, cover charge, page charge, permission, reprint, submission fee, payment fee, other. More information on the openCost schema can be found at https://github.com/opencost-de/opencost/tree/main/doc. 
+* As with APCs, additional costs are calculated on a gross basis, i.e. the amounts should include factors such as taxes.
+* These cost types are considered optional and are therefore recorded in a separate data set linked to the main entry of the publication in the APC data set using the DOI as the primary key.
 
 ## Data on Transformative Agreements
 
