@@ -10,6 +10,7 @@
 * [[Versionierung (englisch)|Releases-and-Versioning]]
 * [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]] ([[englisch|DEAL-Wiley]])
 * [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020 |Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020]]
+* [[OAPK-Daten]]
 
 ### Technisches
 
