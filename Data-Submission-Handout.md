@@ -121,4 +121,4 @@ All contributors to OpenAPC will be mentioned [by name](https://github.com/OpenA
 
 ## Reuse
 
-In addition to the dynamically generated [repository front page](https://github.com/OpenAPC/openapc-de) (based on [R Markdown](https://github.com/OpenAPC/openapc-de/blob/master/README.Rmd)) OpenAPC also operates an [OLAP server](http://olap.intact-project.org) for advanced data querying and a site providing [treemap visualisations](http://treemaps.intact-project.org/) of the OpenAPC data.
+In addition to the dynamically generated [repository front page](https://github.com/OpenAPC/openapc-de) (based on [R Markdown](https://github.com/OpenAPC/openapc-de/blob/master/README.Rmd)) OpenAPC also operates an [OLAP server](https://olap.openapc.net/) for advanced data querying and a site providing [treemap visualisations](https://treemaps.openapc.net/) of the OpenAPC data. All data sets and services provided by OpenAPC can be used free of charge.
