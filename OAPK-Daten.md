@@ -30,6 +30,8 @@ Speziell der Transformation der OAPK-Daten dient hingegen das Skript [transform_
 
 Wichtig ist, dass das Skript grundsätzlich mit einer beliebigen Anzahl von übergebenen XML-Dateien aufgerufen werden kann. Informationen beispielsweise zu Verträgen und Publikationen können so miteinander verknüpft werden, auch wenn sie sich in unterschiedlichen Eingabedateien befinden.
 
+Eine semantische Abweichung in den Daten ergibt sich bei der Datumsangabe (Zielfeld *period* im OpenAPC-Datensatz). OpenAPC interpretiert diesen Wert grundsätzlich als das Jahr, in dem die zugrundeliegende Rechnung bezahlt wurde. Diese Information wird allerdings in den OAPK-Daten nicht erhoben: Hier werden als relevante Datumsangaben das Publikationsjahr und das Rechnungsjahr bzw. Lizenzjahr abgefragt. Bei der Übernahme der Daten muss OpenAPC mit einer dieser Angaben arbeiten, eine gewisse Unschärfe ist daher nicht zu vermeiden. Da sich argumentieren lässt, dass der Zeitpunkt der Rechnungszahlung mutmaßlich besser mit dem Zeitpunkt der Rechnungstellung korreliert als dem Datum der Publikation, wird bei der Verarbeitung das OAPK-Feld "Rechnungsjahr / Lizenzjahr" als *period* in OpenAPC übernommen.
+
 ### Filterung von Publikationen
 
 Nicht alle Publikationen, die vom FZJ gemeldet werden, sind zur Übernahme in die OpenAPC-Datensammlungen geeignet. Folgende Punkte stehen einer Aufnahme entgegen und führen dazu, dass die entsprechende Publikation durch das Transformationsskript ausgefiltert wird:
