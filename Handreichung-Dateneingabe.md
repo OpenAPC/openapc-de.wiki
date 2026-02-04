@@ -62,14 +62,15 @@ Im Jahr 2024 hat OpenAPC damit begonnen, zusätzliche Kosten für Zeitschriftena
 * Die möglichen Kostentypen, die gemeldet werden können, basieren auf den Definitionen des entwickelten OpenCost-Metadatenformats: `colour charge`, `cover charge`, `page charge`, `permission`, `reprint`, `submission fee`, `payment fee`, `other`. Weiterführende Informationen und Details zum openCost-Schema unter: https://github.com/opencost-de/opencost/tree/main/doc 
 * Wie für APCs, greift auch bei den Zusatzkosten das Bruttoprinzip, d.h. die Beträge sollten Faktoren wie Steuern enthalten.
 * Diese Kostenarten sind als fakultativ zu betrachten und werden daher in einem separaten Datensatz erfasst, die mit dem Haupteintrag der Publikation im APC-Datensatz verknüpft ist und dabei die DOI als Primärschlüssel verwendet.
+* Diese Kostenarten können auch für Artikel aus Transformationsverträgen (TA-Datensatz) gemeldet werden
 
+## Daten aus Transformationsverträgen und Verlagsvereinbarungen
 
-## Daten aus Transformationsverträgen
-
-Artikel aus Transformationsvereinbarungen werden in dem Datensatz [Transformative Agreements](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) aggregiert. Hierfür gilt es einige Besonderheiten zu beachten:
-* Die Konditionen und Berechnungsweisen der Kosten sind sehr unterschiedlich, daher enthalten die meisten Einträge im Datensatz keine Kosteninformationen und das Euro-Feld ist nicht obligatorisch für das [TA-Schema]( https://github.com/OpenAPC/openapc-de/wiki/schema-de#datensatz-%C3%BCber-transformationsvereinbarungen-transformative-agreements-ta).
-* Wir verwenden für den TA-Datensatz nur größere Datenlieferungen, die uns direkt von Förderern oder Konsortien zur Verfügung gestellt werden. Einzelne Einrichtungen sollten keine Publikationen aus Transformationsverträgen an OpenAPC melden.
-* Eine wichtige Ausnahme bilden Daten aus den [DEAL-Verträgen]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020) mit Wiley und Springer Nature, die von den einzelnen Einrichtungen bereitgestellt werden und für die [Kostendaten]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020#hybrid-oa) für hybride Artikel kalkulatorisch ermittelt werden.
+Artikel aus Transformationsvereinbarungen und Verlagsvereinbarungen werden in dem Datensatz [Transformative Agreements](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) aggregiert. Hierfür gilt es einige Besonderheiten zu beachten:
+* Viele Einträge enthalten keine artikelbasierten Kosten, da Zahlungen häufig über aggregierte Vertragsvereinbarungen (z. B. Publish-and-Read-Komponenten) abgedeckt werden. Das Feld *euro* ist für TA-Artikel daher nicht obligatorisch.
+* Vertragsmetadaten und Kosten für Verlagsvereinbarungen werden zentral im [Vertragsdatensatz](https://github.com/OpenAPC/openapc-de/wiki/schema-de#vertragsdatensatz-contractscsv) gepflegt. Diese Einträge werden bei Bedarf durch OpenAPC mithilfe der Artikeldaten und der ESAC-Registry generiert, es ist daher nicht nötig, uns diese Zeilen zur Verfügung zu stellen.
+* Bei direkter Meldung per E-Mail oder Pull Request auf GitHub übermitteln die Einrichtungen ausschließlich die Artikeldaten mit den im TA-Schema definierten [Pflichtfeldern](https://github.com/OpenAPC/openapc-de/wiki/schema-de#datensatz-%C3%BCber-transformationsvereinbarungen-transformative-agreements-ta). Falls Sie uns zusätzlich Informationen zu den Gesamtkosten eines Vertrags zur Verfügung stellen wollen, können Sie dies formlos zusammen mit der CSV-Datei tun (z.B. im Text der Mail). Die Einarbeitung dieser Zahlen in den Vertragsdatensatz geschieht dann auf Seiten von OpenAPC.
+* Zusätzlich können für TA-Artikel auch Zusatzkosten (z. B. colour charge, page charge) gemeldet werden, sofern sie artikelbasiert sind. Die Meldung erfolgt analog zu APC-Zusatzkosten.
 
 ## Einreichung
 
