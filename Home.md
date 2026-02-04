@@ -1,11 +1,11 @@
-## Projektwiki Offenlegung von Publikationskosten (APC) in Open-Access-Zeitschriften
+## Projektwiki: Offenlegung von Kosten für Open-Access-Publikationen und Verlagsvereinbarungen
 
 
 ### Ziel 
 
 Das Ziel des Vorhabens ist es, 
 
-* einen einrichtungsübergreifenden Datensatz über die Ausgaben der deutschen Wissenschaftseinrichtungen für Veröffentlichungen in reinen Open-Access-Zeitschriften unter verbindlichen Lizenzbedingungen zu veröffentlichen,
+* einrichtungsübergreifende Datensätze über die Ausgaben von Wissenschaftseinrichtungen für Open-Access-Publikationen und Verlagsvereinbarungen unter einer freien Lizenz zu veröffentlichen,
 * die Berichterstattung der Kosten transparent und nachvollziehbar zu gestalten,
 * eine Community-of-Practice für den Umgang mit Publikationskosten an wissenschaftlichen Informationsinfrastrukturen zu bilden.
 
