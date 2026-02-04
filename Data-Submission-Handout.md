@@ -59,13 +59,17 @@ In 2024, OpenAPC has started to record additional costs for journal articles tha
 * The different types of costs that can be reported are based on the definitions of the openCost metadata format: colour charge, cover charge, page charge, permission, reprint, submission fee, payment fee, other. More information on the openCost schema can be found at https://github.com/opencost-de/opencost/tree/main/doc. 
 * As with APCs, additional costs are calculated on a gross basis, i.e. the amounts should include factors such as taxes.
 * These cost types are considered optional and are therefore recorded in a separate data set linked to the main entry of the publication in the APC data set using the DOI as the primary key.
+* These cost types can also be reported for articles under transformative agreements (TA data set)
 
-## Data on Transformative Agreements
+## Data on Transformative and Publishing Agreements
 
-Articles published under transformative agreements are added to our [Transformative Agreements](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) data set. There are some specifics to be noted here:
-* Cost and payment modalities can differ a lot, therefore most records in the data set do not include cost information and the Euro field is not mandatory within the [TA schema](https://github.com/OpenAPC/openapc-de/wiki/schema#transformative-agreements-data-set).
-* For the TA data set, we include only large data submissions provided directly by funders or consortia. Single institutions should not report publications from transformative agreements to OpenAPC.
-* Data from the German [DEAL]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020) agreements with Wiley and Springer Nature is an important exception, as it is provided by participating institutions. [Costs]( https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe-Transformationsvertr%C3%A4ge-%28DEAL-Wiley-und--Springer-Nature%29-ab-Berichtsjahr-2020#hybrid-oa) per article in hybrid journals are calculated individually.
+Articles published under transformative and publishing agreements are added to our [Transformative Agreements](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/transformative_agreements.csv) (TA) data set. There are some specifics to be noted here:
+
+* Many entries do not include cost information at article level because the costs are already covered by an overall contract payment (e.g., publish and read components). Consequently, the euro field is not mandatory for TA articles.
+* In some cases, articles may include article-level charges (e.g., discounted APCs within such agreements). These articles are also recorded in the TA data set, with cost information provided at the article level where available.
+* Contract metadata and costs for publishing agreements are maintained centrally in contracts.csv. When data is provided in the openCost format at both the article and contract levels, the system automatically generates the corresponding entries in the TA and contracts data sets. For direct submissions via e-mail or GitHub pull request, institutions should only provide the article CSV containing the mandatory fields defined in the TA schema (see [TA schema](https://github.com/OpenAPC/openapc-de/wiki/schema-de#obligatorische-und-zus%C3%A4tzliche-spalten-2)). Total contract costs can be included informally alongside the article CSV; submitting a separate contract file is not required.
+* TA articles may also include additional charges (e.g., colour charge, page charge). Reporting of these charges follows the same approach as for additional APC costs.
+
 
 ## Submission
 
