@@ -23,11 +23,11 @@ Wenn Sie zusätzliche Kosten melden wollen, können Sie entsprechende Datenfelde
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind, z.B. "Universität Bielefeld" | none | obligatorisch
-period | Jahr der APC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte APC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
-doi | Digital Object Identifier | none | obligatorisch
-is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold Open-Access-Zeitschrift (FALSE) veröffentlicht wurde | none | obligatorisch
+institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind, z.B. "Universität Bielefeld" | - | obligatorisch
+period | Jahr der APC-Zahlung (YYYY) | - | obligatorisch
+euro | der gezahlte APC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | -	| obligatorisch
+doi | Digital Object Identifier | - | obligatorisch
+is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold Open-Access-Zeitschrift (FALSE) veröffentlicht wurde | - | obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | backup
 journal_full_title | vollständiger Name der Zeitschrift, die den Artikel enthält | CrossRef | backup
 issn | International Standard Serial Number | CrossRef | backup
@@ -39,7 +39,7 @@ indexed_in_crossref | zeigt an, ob der Beitrag bei der DOI-Agentur CrossRef regi
 pmid | ID für Metadatensätze, die in Europe Pubmed Central (Europe PMC) indiziert sind | Europe PMC | nein
 pmcid | ID für Artikel, die in der Volltextsammlung von Europe PubMed Central verfügbar sind | Europe PMC | nein
 ut | Web of Science Unique Item ID | Web of Science | nein
-url | URL zum Artikel, wenn kein DOI verfügbar ist | none | backup
+url | URL zum Artikel, wenn kein DOI verfügbar ist | - | backup
 doaj | zeigt an, ob die Zeitschrift im Directory of Open Access Journals indiziert ist (TRUE/FALSE) | DOAJ | nein
 
 ## Zusatzkosten-Datensatz
@@ -52,15 +52,15 @@ Der Datensatz „Zusatzkosten“ ist nicht als eigenständiger Datensatz angedac
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-doi | Verknüpfung mit einer existierenden DOI im APC-Datensatz | none | obligatorisch
-colour charge | Zusatzkosten für Farbabbildungen, inkl. MwSt | none | nein
-cover charge | Zusatzkosten für die Präsentation eines Artikels auf dem Zeitschriftencover / Cover-Abbildung, inkl. MwSt | none | nein
-page charge | Zusatzkosten für Überlänge / Überlängenaufschlag, inkl. MwSt | none | nein
-permission | Abdrucklizenz / Gebühren für die Wiederverwendung z.B. einer Abbildung aus einer anderen bereits veröffentlichten Publikation, inkl. MwSt | none | nein
-reprint | Gebühren für den Reprint von Publikationen, inkl. MwSt | none | nein
-submission fee | Gebühr für die Einreichung eines Artikels, inkl. MwSt | none | nein
-payment fee | Zusatzkosten für Transaktionen (Bankgebühren, Aufschlag für Zahlungen per Kredikarte), inkl. MwSt | none | nein
-other | sonstige Zusatzkosten (bspw. Übersetzungsgebühr, Gebühren für Abstracts, etc.), inkl. MwSt | none | nein
+doi | Verknüpfung mit einer existierenden DOI im APC-Datensatz | - | obligatorisch
+colour charge | Zusatzkosten für Farbabbildungen, inkl. MwSt | - | nein
+cover charge | Zusatzkosten für die Präsentation eines Artikels auf dem Zeitschriftencover / Cover-Abbildung, inkl. MwSt | - | nein
+page charge | Zusatzkosten für Überlänge / Überlängenaufschlag, inkl. MwSt | - | nein
+permission | Abdrucklizenz / Gebühren für die Wiederverwendung z.B. einer Abbildung aus einer anderen bereits veröffentlichten Publikation, inkl. MwSt | - | nein
+reprint | Gebühren für den Reprint von Publikationen, inkl. MwSt | - | nein
+submission fee | Gebühr für die Einreichung eines Artikels, inkl. MwSt | - | nein
+payment fee | Zusatzkosten für Transaktionen (Bankgebühren, Aufschlag für Zahlungen per Kredikarte), inkl. MwSt | - | nein
+other | sonstige Zusatzkosten (bspw. Übersetzungsgebühr, Gebühren für Abstracts, etc.), inkl. MwSt | - | nein
 
 ## BPC-Datensatz
 
@@ -82,11 +82,11 @@ Die ersten 5 Spalten sind **Pflichtfelder**. Die Spalte *„isbn“* ist als **�
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind,z.B. "Universität Bielefeld" | none	| obligatorisch
-period | Jahr der BPC-Zahlung (YYYY) | none | obligatorisch
-euro | der gezahlte BPC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | none	| obligatorisch
-doi | Digital Object Identifier | none | obligatorisch
-backlist_oa | Wurde das Buch von Anfang an Open Access veröffentlicht (FALSE) oder war es bereits Teil der Backlist eines Verlags und wurde nachträglich Open Access (TRUE)? | none	| obligatorisch
+institution | übergeordnete Institution, welcher die gemeldeten Kosten zugeordnet sind,z.B. "Universität Bielefeld" | -	| obligatorisch
+period | Jahr der BPC-Zahlung (YYYY) | - | obligatorisch
+euro | der gezahlte BPC-Betrag in EURO, inkl. MwSt und eventueller Rabatte | -	| obligatorisch
+doi | Digital Object Identifier | - | obligatorisch
+backlist_oa | Wurde das Buch von Anfang an Open Access veröffentlicht (FALSE) oder war es bereits Teil der Backlist eines Verlags und wurde nachträglich Open Access (TRUE)? | -	| obligatorisch
 publisher | Name des Verlags, der die Gebühr erhoben hat | CrossRef | nein
 book_title | Titel der Monographie | CrossRef | empfohlen
 isbn | International Standard Book Number | CrossRef | backup
@@ -110,16 +110,16 @@ Die Kosten- und Zahlungsmodelle können sehr unterschiedlich sein. Der TA-Datens
 
 ### Obligatorische und zusätzliche Spalten
 
-Der TA-Datensatz besteht aus 19 Feldern und ist dem OpenAPC-Datensatz sehr ähnlich. Er enthält eine zusätzliche Spalte *Vereinbarung*, die den Namen des Vertrags angibt, unter dem der Artikel veröffentlicht wurde. Die DOI-Registrierung ist ein akzeptierter Standard für TA-Artikel, so dass die "Backup"-Regeln des OpenAPC-Datensatzes hier nicht gelten.
+Da die DOI-Registrierung von Artikeln bei Verlagsvereinbarungen ein akzeptierter Standard ist, gilt die "Backup"-Regel des OpenAPC-Datensatzes hier nicht. Alle Einträge im TA-Datensatz *müssen* daher eine gültige DOI haben.
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-institution | übergeordnete Institution, zu welcher der Autor des Artikels gehört | none | obligatorisch 
-period | Jahr der Zahlung (YYYY) | none | obligatorisch
-euro| Artikelkosten, die in der Regel im Nachhinein anhand einer vereinbarten Formel berechnet werden | none | nein
-doi | Digital Object Identifier | none | obligatorisch
-is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold OA-Zeitschrift (FALSE) veröffentlicht wurde | none | obligatorisch
-opt_out | Gibt an, ob es sich um einen Opt-Out-Artikel (TRUE) handelt oder nicht (FALSE) | none | obligatorisch
+institution | übergeordnete Institution, zu welcher der Autor des Artikels gehört | - | obligatorisch 
+period | Jahr der Zahlung (YYYY) | - | obligatorisch
+euro| Artikelkosten, die in der Regel im Nachhinein anhand einer vereinbarten Formel berechnet werden | - | nein
+doi | Digital Object Identifier | - | obligatorisch
+is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold OA-Zeitschrift (FALSE) veröffentlicht wurde | - | obligatorisch
+opt_out | Gibt an, ob es sich um einen Opt-Out-Artikel (TRUE) handelt oder nicht (FALSE) | - | obligatorisch
 publisher | Name des Verlags, mit dem die TA abgeschlossen wurde | CrossRef | nein
 journal_full_title | vollständiger Name der Zeitschrift, die den Artikel enthält | CrossRef | nein
 issn | International Standard Serial Number | CrossRef | nein
@@ -131,10 +131,10 @@ indexed_in_crossref | zeigt an, ob der Beitrag bei der DOI-Agentur CrossRef regi
 pmid | ID für Metadatensätze, die in Europe Pubmed Central (Europe PMC) indiziert sind | Europe PMC | nein
 pmcid | ID für Artikel, die in der Volltextsammlung von Europe PubMed Central verfügbar sind | Europe PMC | nein
 ut | Web of Science Unique Item ID | Web of Science | nein
-url | URL zum Artikel, wenn kein DOI verfügbar ist | none | nein
+url | URL zum Artikel, wenn kein DOI verfügbar ist | - | nein
 doaj | zeigt an, ob die Zeitschrift im Directory of Open Access Journals indiziert ist (TRUE/FALSE) | DOAJ | nein
-agreement | ESAC-ID (bevorzugt) oder alternativ ein sprechender Agreement-Name | none | obligatorisch
-group_id | Verknüpfung mit Einträgen in der contracts.csv; besteht aus der Kombination institution_ror + esac_id (alternativ: Agreement-Name) + period | none (wird durch OpenAPC automatisch generiert) | nein
+agreement | ESAC-ID (bevorzugt) oder alternativ ein sprechender Agreement-Name | - | obligatorisch
+group_id | Verknüpfung mit Einträgen in der contracts.csv; besteht aus der Kombination institution_ror + esac_id (alternativ: Agreement-Name) + period | - (wird durch OpenAPC automatisch generiert) | nein
 
 Wenn Sie zusätzliche Kosten melden wollen, können Sie entsprechende Datenfelder anhängen. Sie können dies tun, indem Sie Ihre Tabelle um eine Auswahl an Datenfelder aus dem Datensatz „Zusatzkosten“ erweitern.
 
@@ -148,15 +148,15 @@ Der Vertrags-Datensatz enthält Metadaten und Kosteninformationen zu Transformat
 
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
-| institution    | Zuordnung zum berichtenden Partner (z. B. Universität oder Konsortium) | none | ja |
-| consortium| Name des Konsortiums, falls Vertrag über ein Konsortium abgeschlossen wurde | none | nein |
-| contract_name | Sprechender Name des Vertrags | none | ja |
-| identifier | Optionaler Vertrags-Identifier (z. B. ESAC-ID) | none | nein |
-| period_from | Beginn des Lizenzzeitraums (Jahr) | none | ja |
-| period_to | Ende des Lizenzzeitraums (Jahr) | none | ja |
-| cost_type | Art der Kostenangabe gemäß [openCost-Vokabular](https://github.com/opencost-de/opencost/tree/main/doc) ( Publish, Read, Publish and Read, Service Fee) | none | nein |
-| euro | Betrag für den jeweiligen Kostentyp | none | nein |
-| group_id | Eindeutiger Schlüssel zur Verknüpfung mit Artikeln im TA-Datensatz | none (wird durch OpenAPC automatisch generiert) | ja |  
+| institution    | Zuordnung zum berichtenden Partner (z. B. Universität oder Konsortium) | - | ja |
+| consortium| Name des Konsortiums, falls Vertrag über ein Konsortium abgeschlossen wurde | ggf. ESAC-Registry | nein |
+| contract_name | Sprechender Name des Vertrags | ggf. ESAC-Registry | ja |
+| identifier | Optionaler Vertrags-Identifier (z. B. ESAC-ID) | - | nein |
+| period_from | Beginn des Lizenzzeitraums (Jahr) | - | ja |
+| period_to | Ende des Lizenzzeitraums (Jahr) | - | ja |
+| cost_type | Art der Kostenangabe gemäß [openCost-Vokabular](https://github.com/opencost-de/opencost/tree/main/doc) (Publish, Read, Publish and Read, Service Fee) | - | nein |
+| euro | Betrag für den jeweiligen Kostentyp | - | nein |
+| group_id | Eindeutiger Schlüssel zur Verknüpfung mit Artikeln im TA-Datensatz | - (wird durch OpenAPC automatisch generiert) | ja |  
 
 ### Hinweise:
 
