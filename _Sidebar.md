@@ -2,13 +2,13 @@
 
 ### Dokumentation
 
-* [[Handreichung Dateneingabe|Handreichung-Dateneingabe]] ([[englisch|Data-Submission-Handout]])
+* [[Handreichung Dateneingabe|Handreichung-Dateneingabe]] ([[english|Data-Submission-Handout]])
 * [[Mitmachen|Mitmachen]]
 * [[Daten zitieren|Zitierung]]
 * [[Protokolle und Arbeitsstände|Interne Protokolle]]
 * [[Datenschema|schema-de]] ([[englisch|schema]])
 * [[Versionierung (englisch)|Releases-and-Versioning]]
-* [[Handreichung Dateneingabe Transformationsverträge]]
+* [[Handreichung Dateneingabe Transformationsverträge]] ([[english|Data-Submission-Handout:-Transformative-Agreements]])
 * [[OAPK-Daten]]
 
 ### Technisches
@@ -18,7 +18,7 @@
 
 ### Veraltete Dokumente
 
-* [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]] ([[englisch|DEAL-Wiley]])
+* [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley)|Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley)]] ([[english|DEAL-Wiley]])
 * [[Handreichung Dateneingabe Transformationsverträge (DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020 |Handreichung-Dateneingabe-Transformationsverträge-(DEAL-Wiley und -Springer-Nature) ab Berichtsjahr 2020]]
 
 
