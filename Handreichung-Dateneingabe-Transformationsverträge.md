@@ -1,75 +1,51 @@
+## Wichtige Vorbemerkung
+
+Bei der Erfassung von Kosten- und Publikationsdaten zu Transformationsverträgen interagiert OpenAPC bevorzugt direkt mit Konsortialpartnern oder Aggregatoren, um die entsprechenden Daten in einheitlicher Form für alle am Vertrag beteiligten Einrichtungen gesammelt zu verarbeiten. Als Einrichtung sollten Sie daher eine Direktmeldung an OpenAPC im Sinne diese Handreichung nur dann in Erwägung ziehen, wenn eine dieser Bedingungen zutrifft:
+
+* Der Vertrag wurde direkt mit einem Anbieter ohne Beteiligung eines Konsortiums geschlossen.
+* Das Konsortium lehnt eine aggregierte Übermittlung an OpenAPC ab und besteht auf Individualmeldungen durch Einrichtungen (z.B. bei DEAL)
+* Ihre Einrichtung nimmt an einem speziellen Berichts- oder Aggregationsprozess nicht teil, der die betreffenden Daten an OpenAPC übermitteln würde (z.B. OAPK-Reporting an das Forschungszentrum Jülich)
+
 ## Einleitung
 
 Der TA-Datensatz erfasst Artikel, die im Rahmen von Transformationsverträgen und Verlagsvereinbarungen veröffentlicht werden, und ermöglicht damit die systematische Verknüpfung von Publikationen mit den entsprechenden Vertragsinformationen. Historisch wurden für hybride DEAL-Verträge sogenannte Equivalent APCs (EAPCs) manuell durch die Einrichtungen berechnet, während für Artikel aus anderen Verträgen aufgrund der unterschiedlichen Zahlungsmodalitäten keine EAPCs ermittelt wurden.
 
 Mit OpenAPC v5 (02/2026) wird die Erfassung und Verarbeitung dieser Daten deutlich flexibler: Bislang war die OpenAPC-Datensammlung vollständig artikelbasiert, d. h. Verträge konnten nur indirekt über die unter ihnen veröffentlichten Artikel dargestellt werden. Der neu eingeführte [Vertragsdatensatz](https://github.com/OpenAPC/openapc-de/wiki/schema-de#vertragsdatensatz-contractscsv) erlaubt die zentrale Erfassung von Vertragsmetadaten und Kosteninformationen auf Vertragsebene. OpenAPC orientiert sich dabei am [openCost-Schema für Verträge](https://github.com/opencost-de/opencost/tree/main/doc#data-schema-for-contractstransformative-agreements-opencostcontract). Artikel aus den jeweiligen Verträgen werden über eine *group_id*, eine eindeutige Kennung, die Artikel mit einem Vertrag verbindet, automatisch mit den entsprechenden Vertragseinträgen verknüpft.
 
-Die Berechnung potentieller EAPCs geschieht seitdem automatisiert im Backend des [Treemaps-Servers](https://treemaps.openapc.net/), Einrichtungen müssen EAPCs somit nicht mehr selbst berechnen.
-
 Darüber hinaus werden Gold-OA-Artikel, die Bestandteil eines Vertrags sind (z. B. DEAL), künftig nicht mehr im APC-, sondern direkt im TA-Datensatz geführt. Der APC-Datensatz enthält künftig ausschließlich Artikel, die eigenständig mit APCs bezahlt wurden und keiner vertraglichen Vereinbarung zugeordnet werden können.
 Diese Neuerungen reduzieren den manuellen Aufwand für die Einrichtungen erheblich, verbessern die Konsistenz der Daten und ermöglichen eine flexiblere Darstellung von Kosten und Vertragsinformationen – insbesondere bei Verträgen mit gemischten Zahlungsmodellen oder unterschiedlichen Publikationsarten.
 
-### Mindestanforderungen zur Datenreichung
+### Allgemeine Regeln zur Datenreichung
 
-Mit dem Wechsel zu OpenAPC v5 können Einrichtungen Artikel aus Transformationsverträgen und Verlagsvereinbarungen in einheitlicher Form melden und dabei Kostendaten sowohl auf Artikel- als auch auf Vertragsebene angeben. Dabei gilt:
+Seit dem Wechsel zu OpenAPC v5 können Einrichtungen Artikel aus Transformationsverträgen und Verlagsvereinbarungen in einheitlicher Form melden und dabei Kostendaten sowohl auf Artikel- als auch auf Vertragsebene angeben. Dabei gelten grundsätzlich dieselben Regeln wie bei der herkömmlichen Meldung von APC-Daten:
     
-* Die Daten müssen alle relevanten Pflichtfelder gemäß TA-Schema enthalten (siehe [TA-Datenschema](https://github.com/OpenAPC/openapc-de/wiki/schema-de#obligatorische-und-zus%C3%A4tzliche-spalten-2)).
 * Die Bereitstellung erfolgt in maschinenlesbarer Form, bevorzugt als CSV-Datei per E-Mail oder über GitHub (als Pull Request).
-* Kostendaten auf Artikelebeen werden wie gewohnt im Feld *euro* zeilenweise angegeben. Kostendaten auf Vertragsebene hingegen sollten formlos zusammen mit der Artikel-CSV übermittelt werden; eine separate Vertragsdatei durch die Einrichtung ist nicht erforderlich. OpenAPC übernimmt die Erstellung der benötigten Einträge im Vertragsdatensatz und ggf. die Eintragung der übermittelten Vertragskosten.
-* Die Daten müssen unter einer Open-Data-Commons-Lizenz öffentlich verfügbar und nachnutzbar sein.
+* Die Daten müssen unter einer Open-Data-Commons-Lizenz öffentlich verfügbar und nachnutzbar sein (durch Übermittlung stimmt die Einrichtung dieser Bedingung konkludent zu).
 * Eine Kontaktperson pro Einrichtung wird empfohlen, entfällt jedoch, wenn die Einrichtung bereits regulär an OpenAPC teilnimmt.
 
-### Datenschema und Pflichtfelder
+### Spezielle Regeln zur Einreichung von TA-Daten
 
-Die Artikel im TA-Datensatz folgen weitgehend dem bekannten APC-Datenschema. Jede Variable entspricht einer Spalte, pro Artikel wird eine Zeile verwendet. Die Zuordnung der Artikel zu Verträgen erfolgt über eine Verknüpfung mit dem neuen Vertragsdatensatz ([contracts.csv](https://github.com/OpenAPC/openapc-de/blob/master/data/transformative_agreements/contracts.csv)).
+* Die Daten müssen dem aktualisierten TA-Schema entsprechen und alle relevanten Pflichtfelder enthalten (siehe [TA-Datenschema](https://github.com/OpenAPC/openapc-de/wiki/schema-de#obligatorische-und-zus%C3%A4tzliche-spalten-2)). Das TA-Schema entspricht weitestgehend dem bekannten Schema für APC-Kostendaten, hat aber einige Besonderheiten, die im Folgenden erläutert werden:
 
-Wichtige Unterschiede zum APC-Datensatz:
-* Der TA-Datensatz enthält Artikel mit und ohne individuelle Kosten.
-* Artikel werden über das neue Feld *group_id* mit den entsprechenden Einträgen in der contracts.csv verknüpft. 
+- Feld **opt-out**: Bei einigen Verträgen ist ein Opt-Out-Mechanismus vorgesehen, durch den Autor:innen Artikel aus dem Vertrag ausnehmen können (üblicherweise mit der Konsequenz, dass die Publikation dann im Closed Access verbleibt). Solche Artikel können ebenfalls gemeldet werden und sollten dann in dieser Spalte mit dem Wert *TRUE* gekennzeichnet werden, alle anderen Artikel erhalten den Wert *FALSE*. Die Spalte ist formal als obligatorisch gekennzeichnet, kann aber der Einfachheit halber weggelassen werden, falls Ihre Datenlieferung keine Opt-Out-Artikel enthält oder der entsprechende Vertrag einen solchen Mechanismus nicht vorsieht. OpenAPC wird in diesem Fall für alle Artikel den Standardwert *FALSE* ansetzen.
 
-### Erfassung und Zusammensetzung der Kosten
+- Feld **agreement**: Hier muss eine eindeutige Bezeichnung für den Vertrag eingetragen werden, aus dem der Artikel stammt, wobei zwei Varianten möglich sind:
+  - Der bevorzugte Wert ist ein persistenter Identifikator im Form einer ESAC-ID. Sie sollten daher, sofern noch nicht bekannt, in der [ESAC-Registry](https://esac-initiative.org/about/transformative-agreements/agreement-registry/) nachschlagen, ob der Vertrag dort bereits verzeichnet ist. Falls das der Fall, sollte unbedingt die dort vergebenen ID verwendet werden (In der Registry selbst als *Agreement ID* bezeichnet)
+  - Ist der Vertrag nicht in der ESAC-Registry eingetragen, müssen Sie selbst eine Benennung vornehmen, wobei diese möglichst eindeutig sein sollte. OpenAPC empfiehlt zu diesem Zweck folgendes Namensschema: "*Verlagsname* (*Konsortium bzw. Einrichtung*) *Startjahr-Endjahr*". Existierende Beispiele aus dem Datensatz wären etwa "Hogrefe (SUB Göttingen) 2021-2023" oder "Sage (BSB) 2021-2023". Bei Folgemeldungen von Daten für denselben Vertrag sollte diese Ansetzung unbedingt beibehalten werden.
 
-Die Kosteninformationen im TA-Datensatz werden auf zwei Ebenen abgebildet:
+#### Kostendaten
 
-#### 1. Artikelbasierte Kosten
-Artikel mit bekannten individuellen Kosten (z. B. rabattierte APCs) werden direkt im Feld *euro* erfasst. Dies betrifft insbesondere Gold-OA-Artikel aus DEAL-Verträgen oder einzelne Hybrid-Artikel mit nachweisbaren Kosten.
+Bei der Verzeichnung der Kostendaten sind zwei Fälle zu unterscheiden:
 
-#### 2. Vertragsbasierte Kosten
-Artikel, deren Kosten über die zugehörigen Verträge in der contracts.csv abgegolten werden, erhalten im Feld euro den Wert NA. Die contracts.csv enthält alle relevanten Metadaten und Kosteninformationen auf Vertragsebene.
+1) Die Kosten können direkt einer Publikationen zugeordnet werden. Das ist beispielsweise der Fall, wenn es sich um reguläre APCs handelt (Beispiel: Gold-OA-Artikel unter DEAL) oder im allgemeineren Sinne eine direkte Kostenzuordnung zu einer Artikel-DOI vorliegt, die auf einer Rechnung explizit ausgewiesen wurde (Beispiel: Cell Press/Lancet-Artikel im Elsevier-DEAL). In diesen Fällen sollten die Kosten wie gehabt direkt beim betreffenden Artikel im Feld *euro* vermerkt werden. Es gelten die [üblichen Regeln](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe#open-access-publikationsgeb%C3%BChren) zum Umgang mit Rabatten/Mehrwertsteuer etc.
 
-Die Verknüpfung zwischen Artikeln und Verträgen erfolgt über die *group_id*, die eine eindeutige Zuordnung sicherstellt. Auf dieser Basis übernimmt das Daten-Backend des Treemap-Servers die automatisierte Berechnung von Equivalent APCs (EAPCs). In der Treemap-Visualisierung können sowohl artikelbasierte Kosten als auch die automatisch berechneten EAPCs angezeigt werden.
+2) Die Kosten wurden pauschal für einen Vertragszeitraum in Rechnung gestellt, ohne dass sie explizit bestimmten Publikationen zugewiesen wurden. In diesen Fällen sollte der euro-Wert bei den betreffenden Artikeln auf *NA* gesetzt werden. Die Kostendaten auf Vertragsebene können in diesem Fall zusammen mit den Artikeln übermittelt werden (z.B. formlos im Mailtext oder in einer separaten Tabelle, hier kann als Vorlage das Format des [Vertragsdatensatzes](https://github.com/OpenAPC/openapc-de/wiki/schema-de#vertragsdatensatz-contractscsv) verwendet werden). OpenAPC übernimmt das Einpflegen der benötigten Einträge im Vertragsdatensatz und ggf. die Eintragung der übermittelten Vertragskosten.
 
-### Pflichtfelder
+Folgende Punkte sind in diesem Zusammenhang relevant:
 
-* institution — Name der Universität oder außeruniversitären Forschungseinrichtung
-* period — Jahresangabe des Veröffentlichungsdatums (acceptance date)
-* doi — Digital Object Identifier
-* is_hybrid — Kennzeichnung, ob der Artikel in einer Hybrid- oder OA-Zeitschrift veröffentlicht wurde (TRUE/FALSE)
-* agreement — Verknüpfung mit einem Vertrag im contracts.csv; entweder ESAC-ID oder sprechender Vertragsname
-* opt_out — Kennzeichnung von Opt-Out-Artikeln; falls nicht vorhanden, wird beim Anreichern automatisch auf FALSE gesetzt.
+* Es ist möglich, die beiden oben genannten Prinzipien innerhalb einer Datenmeldung zu mischen, es kann also gleichzeitig Kosten auf Artikelebene und Kosten auf Vertragsebene geben. Bei der Erstellung der Meldung ist in solchen Fällen natürlich darauf zu achten, dass nicht fälschlicherweise Kosten doppelt zugewiesen werden.
+* Es können Kosten für einen Vertrag gemeldet werden, ohne dass gleichzeitig ein zugehöriger Artikel-Datensatz eingereicht wird. In diesem Fall ist lediglich darauf zu achten, dass die als erforderlich gekennzeichneten Felder im Vertragsdatensatz übermittelt werden (siehe oben).
+* Ebenso ist es umgekehrt möglich, Publikationen zu einem Vertrag zu melden, ohne gleichzeitig Kostendaten zu übermitteln (weder auf Publikations- noch auf Vertragsebene).
+* Zu allen Vertragspublikationen (egal ob mit oder ohne *euro*-Wert) können optional [Zusatzkosten](https://github.com/OpenAPC/openapc-de/wiki/Handreichung-Dateneingabe#zusatzkosten) wie etwa *Page Charges* oder *Submission Fees* übermittelt werden. Die Eintragung geschieht wie im verlinkten Text beschrieben analog durch das Hinzufügen weiterer Tabellenspalten in der Artikeltabelle.
 
-### Optionale Felder
-* Zusatzkosten (colour charge, page charge etc.) können angegeben werden, sofern sie artikelbasiert sind.
-
-### Vertragsdaten (contracts.csv)
-
-Metadaten und Kosteninformationen zu Transformationsverträgen und Verlagsvereinbarungen werden zentral im Vertragsdatensatz. Dort werden folgende Felder erfasst:
-* institution — Zuordnung zum berichtenden Partner 
-* contract_name — Sprechender Name des Vertrags
-* identifier — optionaler Vertrags-Identifier (z. B. ESAC-ID)
-* period_from / period_to — Zeitraum, auf den sich die jeweilige Kostenangabe bezieht (Lizenzjahr innerhalb eines Vertrags)
-* cost_type — Art der Kostenangabe gemäß openCost-Vokabular
-* euro — Betrag für den jeweiligen Kostentyp
-* group_id — eindeutiger Schlüssel zur Verknüpfung von Vertrags- und Artikeldaten
-
-Vertragskosten werden in der contracts.csv kostentypbezogen erfasst. Enthält eine Rechnung für ein Lizenz- bzw. Vertragsjahr mehrere Kostenkomponenten (z. B. Publish- und Read-Anteile), wird jede Komponente in einer eigenen Zeile abgebildet. Die Einträge unterscheiden sich dabei ausschließlich in den Feldern cost_type und euro, während die übrigen Vertragsmetadaten identisch bleiben.
-
-### Direkte Meldung ohne separate Vertragsdatei
-
-Bei direkter Meldung von TA-Artikeln per CSV-Datei (z. B. per E-Mail oder Pull Request) müssen Einrichtungen keine separate Vertragsdatei einreichen.
-Vertragsbezogene Angaben können in diesem Fall formlos gemeinsam mit der Artikel-CSV übermittelt werden. Dazu zählen insbesondere
-* die eindeutige Benennung des zugrunde liegenden Vertrags (z. B. Vertragsname und/oder ESAC-ID),
-* der Zeitraum, auf den sich die Kostenangaben beziehen (Lizenzjahr), sowie
-* die zugehörigen Kosten nach Kostentyp (z. B. getrennte Beträge für unterschiedliche Kostenkomponenten).
-
-Es kann vorkommen, dass Einrichtungen Artikel aus Verträgen melden, ohne konkrete Kosteninformationen (weder auf Artikelebene noch auf Vertragsebene) bereitzustellen. Auch in diesen Fällen werden die Publikationen erfasst, sodass OpenAPC die bibliographischen Metadaten dokumentiert und die Anzahl der unter einem bestimmten Vertrag veröffentlichten Artikel erfasst werden kann. In der contracts.csv werden solche Verträge dennoch mit einem Eintrag verzeichnet; die Felder cost_type und euro enthalten in diesem Fall den Wert „NA“.
+Gemeldete Kosten auf Vertragsebene werden bei der Visualisierung in den [OpenAPC-Treemaps](https://treemaps.openapc.net/apcdata/ta-euro/) gleichmäßig auf alle untergeordneten Publikationen verteilt, die selbst keine Kosten tragen (*euro*=*NA*). Dies realisiert das in der Einleitung beschriebene EAPC-Prinzip und dient der besseren Vergleichbarkeit zwischen pauschal abgerechneten Publikationen und solchen, die mit klassischen APCs bezahlt wurden. In der Treemap ist eine Unterscheidung zwischen den beiden Typen über die Filterung des *Cost Type* möglich (*APC* vs. *Equivalent APC*).
