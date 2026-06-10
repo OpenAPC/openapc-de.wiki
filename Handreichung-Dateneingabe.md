@@ -35,8 +35,8 @@ Im Sinne der Sichtbarkeit und Nachnutzung werden die Datensätze über [GitHub](
 
 Ihre übermittelte CSV-Datei sollte einem bestimmten Datenschema entsprechen, um sicherzustellen, dass sie alle von uns benötigten Informationen enthält. Jede Variable (Pflichtfelder und optionale Felder) des Schemas bildet eine Tabellenspalte und pro Artikel/Monographie wird eine Zeile verwendet. Welches Schema zu verwenden ist, hängt von der Art der Kostendaten ab, die Sie einreichen möchten:
 
-* [Datenschema für Artikel (APCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#openapc-data-set) 
-* [Datenschema für Bücher (BPCs)](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
+* [Datenschema für Artikel (APCs)](https://github.com/OpenAPC/openapc-de/wiki/schema-de#apc-datensatz) 
+* [Datenschema für Bücher (BPCs)](https://github.com/OpenAPC/openapc-de/wiki/schema-de#bpc-datensatz) 
 
 Wenn Sie Kostendaten für beide Publikationsarten bereitstellen möchten, empfehlen wir, zwei verschiedene Tabellen einzureichen.
 
