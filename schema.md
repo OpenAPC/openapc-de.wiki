@@ -117,7 +117,7 @@ Since DOI registration is an accepted standard for TA articles, the "backup" rul
 |column    |description            | source | required? |
 |:--------------|:-----------------|:--------------------| :----|
 | institution  | Top-level organisation the article author is affiliated with | - | mandatory |
-| period  | Year of payment (YYYY) | - | mandatory |
+| period  | Licensing year of the associated contract record in contracts.csv (YYYY) | - | mandatory |
 | euro | Article cost, usually calculated in hindsight on an agreed formula | - | no |
 | doi | Digital Object Identifier | - | mandatory |
 | is_hybrid | Determines if the article has been published in a hybrid journal (TRUE) or in fully/Gold OA journal (FALSE)| - | mandatory |
