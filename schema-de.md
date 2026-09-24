@@ -115,7 +115,7 @@ Da die DOI-Registrierung von Artikeln bei Verlagsvereinbarungen ein akzeptierter
 |Spalte	   |Beschreibung	|Quelle	| Erforderlich? |
 |:--------------|:-----------------|:--------------------| :----|
 institution | übergeordnete Institution, zu welcher der Autor des Artikels gehört | - | obligatorisch 
-period | Jahr der Zahlung (YYYY) | - | obligatorisch
+period | Lizenzjahr des zugehörigen Vertragseintrags in der contracts.csv (YYYY) | - | obligatorisch
 euro| Artikelkosten, die in der Regel im Nachhinein anhand einer vereinbarten Formel berechnet werden | - | nein
 doi | Digital Object Identifier | - | obligatorisch
 is_hybrid | zeigt an, ob der Artikel in einer hybriden Zeitschrift (TRUE) oder in einer vollständigen/Gold OA-Zeitschrift (FALSE) veröffentlicht wurde | - | obligatorisch
